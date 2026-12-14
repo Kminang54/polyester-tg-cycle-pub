@@ -1,0 +1,14 @@
+{
+  "mode": "grind",
+  "ran_at": "2026-12-14T18:41:08.031Z",
+  "ok": 0,
+  "total": 1,
+  "results": {
+    "1": {
+      "index": 1,
+      "ok": false,
+      "step": "exception",
+      "error": "Cannot read properties of undefined (reading 'price')"
+    }
+  }
+}
