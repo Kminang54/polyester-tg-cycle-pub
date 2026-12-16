@@ -1,0 +1,1008 @@
+{
+  "mode": "trade",
+  "ran_at": "2026-12-16T01:20:45.629Z",
+  "ok": 5,
+  "total": 5,
+  "results": {
+    "1": {
+      "index": 1,
+      "address": "0xd62E4085CA6785a5B2c5C82EDbdfaB99eeF90906",
+      "ok": true,
+      "account_id": "LjPZqSmbR6q",
+      "equity_before_usd": 0.081027909,
+      "equity_after_usd": 0.079673193,
+      "usdt_before": 1518.508369806467,
+      "usdt_after": 1812.2222326532758,
+      "ltc_after": 43.39425301,
+      "volume_usd_est": 77500,
+      "legs": [
+        {
+          "round": 1,
+          "buy_order_id": "15607278431808085255",
+          "sell_order_id": "12460733928870203250",
+          "bought_scaled": "2912733500"
+        },
+        {
+          "round": 2,
+          "buy_order_id": "5020851136905404572",
+          "sell_order_id": "1801061348857927923",
+          "bought_scaled": "2912733500"
+        },
+        {
+          "round": 3,
+          "buy_order_id": "3194118711254015097",
+          "sell_order_id": "12585196409033031313",
+          "bought_scaled": "2912733500"
+        },
+        {
+          "round": 4,
+          "buy_order_id": "8500181777842550172",
+          "sell_order_id": "12684619711397005854",
+          "bought_scaled": "2912054200"
+        },
+        {
+          "round": 5,
+          "buy_order_id": "14515385616587303014",
+          "sell_order_id": "9397048143864049663",
+          "bought_scaled": "2912054200"
+        },
+        {
+          "round": 6,
+          "buy_order_id": "15993095908320942388",
+          "sell_order_id": "7088373013487238292",
+          "bought_scaled": "2917497300"
+        },
+        {
+          "round": 7,
+          "buy_order_id": "1136755958145980110",
+          "sell_order_id": "13430062407839500161",
+          "bought_scaled": "2918179100"
+        },
+        {
+          "round": 8,
+          "buy_order_id": "6164524309850059700",
+          "sell_order_id": "13179799892617777757",
+          "bought_scaled": "2917497300"
+        },
+        {
+          "round": 9,
+          "buy_order_id": "168816518343245146",
+          "sell_order_id": "2430266823518133343",
+          "bought_scaled": "2920909600"
+        },
+        {
+          "round": 10,
+          "buy_order_id": "15618475487297714382",
+          "sell_order_id": "15846505800481072487",
+          "bought_scaled": "2920226500"
+        },
+        {
+          "round": 11,
+          "buy_order_id": "76588912150448788",
+          "sell_order_id": "6675732580158001910",
+          "bought_scaled": "2920226500"
+        },
+        {
+          "round": 12,
+          "buy_order_id": "4475205023434228111",
+          "sell_order_id": "11719845407824083893",
+          "bought_scaled": "2920226500"
+        },
+        {
+          "round": 13,
+          "buy_order_id": "16959097207350433260",
+          "sell_order_id": "5665586450116072367",
+          "bought_scaled": "2922960800"
+        },
+        {
+          "round": 14,
+          "buy_order_id": "17605337072831688661",
+          "sell_order_id": "15354095592852069122",
+          "bought_scaled": "2922960800"
+        },
+        {
+          "round": 15,
+          "buy_order_id": "51428490464249343",
+          "sell_order_id": "4975480640628020269",
+          "bought_scaled": "2924329900"
+        },
+        {
+          "round": 16,
+          "buy_order_id": "3689114635483037332",
+          "sell_order_id": "15932739737924618677",
+          "bought_scaled": "2927071900"
+        },
+        {
+          "round": 17,
+          "buy_order_id": "1929050276985298726",
+          "sell_order_id": "14750248070551520781",
+          "bought_scaled": "2927071900"
+        },
+        {
+          "round": 18,
+          "buy_order_id": "11060770943308418510",
+          "sell_order_id": "8702547882882326629",
+          "bought_scaled": "2927758200"
+        },
+        {
+          "round": 19,
+          "buy_order_id": "5841354577932705764",
+          "sell_order_id": "5220876187694112843",
+          "bought_scaled": "2929131700"
+        },
+        {
+          "round": 20,
+          "buy_order_id": "4900031072037868448",
+          "sell_order_id": "7955834166051837146",
+          "bought_scaled": "2931882700"
+        },
+        {
+          "round": 21,
+          "buy_order_id": "8684160851460171267",
+          "sell_order_id": "3707266022639501935",
+          "bought_scaled": "2932571300"
+        },
+        {
+          "round": 22,
+          "buy_order_id": "12634583550889011882",
+          "sell_order_id": "9151863750253828699",
+          "bought_scaled": "2933949400"
+        },
+        {
+          "round": 23,
+          "buy_order_id": "16128118396378324531",
+          "sell_order_id": "11747035048677075018",
+          "bought_scaled": "2931882700"
+        },
+        {
+          "round": 24,
+          "buy_order_id": "9569131081913375256",
+          "sell_order_id": "1042544907758400411",
+          "bought_scaled": "2931882700"
+        },
+        {
+          "round": 25,
+          "buy_order_id": "6234488905285475359",
+          "sell_order_id": "390673067637060465",
+          "bought_scaled": "2933260200"
+        },
+        {
+          "round": 26,
+          "buy_order_id": "5689219653700941353",
+          "sell_order_id": "14798790317411458348",
+          "bought_scaled": "2936018900"
+        },
+        {
+          "round": 27,
+          "buy_order_id": "13457808575338432030",
+          "sell_order_id": "2704422007977235032",
+          "bought_scaled": "2933949400"
+        },
+        {
+          "round": 28,
+          "buy_order_id": "3187360561559638104",
+          "sell_order_id": "7103390005101624643",
+          "bought_scaled": "2934638900"
+        },
+        {
+          "round": 29,
+          "buy_order_id": "8460466930907185854",
+          "sell_order_id": "12719432703914615528",
+          "bought_scaled": "2935328800"
+        },
+        {
+          "round": 30,
+          "buy_order_id": "8888393466949431851",
+          "sell_order_id": "1797599695462234667",
+          "bought_scaled": "2933260200"
+        },
+        {
+          "round": 31,
+          "buy_order_id": "2069576086942706615",
+          "sell_order_id": "18416460586675997016",
+          "bought_scaled": "2933260200"
+        }
+      ]
+    },
+    "2": {
+      "index": 2,
+      "address": "0x0a5D5cc5D62415deF8393ca07c8aab3DeBE3bb07",
+      "ok": true,
+      "account_id": "Wxe4NWQCfw9",
+      "equity_before_usd": 0.080669143,
+      "equity_after_usd": 0.079618871,
+      "usdt_before": 1317.3857976607399,
+      "usdt_after": 1612.3051758137979,
+      "ltc_after": 47.96572601,
+      "volume_usd_est": 77500,
+      "legs": [
+        {
+          "round": 1,
+          "buy_order_id": "2823331915892901756",
+          "sell_order_id": "3882689569299094142",
+          "bought_scaled": "2929131700"
+        },
+        {
+          "round": 2,
+          "buy_order_id": "7884330954498699100",
+          "sell_order_id": "6902931491199991250",
+          "bought_scaled": "2925014900"
+        },
+        {
+          "round": 3,
+          "buy_order_id": "3427739148370209640",
+          "sell_order_id": "16106474972123814571",
+          "bought_scaled": "2927071900"
+        },
+        {
+          "round": 4,
+          "buy_order_id": "17885584923402840287",
+          "sell_order_id": "11502645530311027924",
+          "bought_scaled": "2926385900"
+        },
+        {
+          "round": 5,
+          "buy_order_id": "4517084880832662180",
+          "sell_order_id": "13231245021979327405",
+          "bought_scaled": "2922960800"
+        },
+        {
+          "round": 6,
+          "buy_order_id": "1147132268486239038",
+          "sell_order_id": "2550029422006405360",
+          "bought_scaled": "2924329900"
+        },
+        {
+          "round": 7,
+          "buy_order_id": "10246676507054690489",
+          "sell_order_id": "10135733121173306808",
+          "bought_scaled": "2926385900"
+        },
+        {
+          "round": 8,
+          "buy_order_id": "16033042477087990899",
+          "sell_order_id": "13695276926576185883",
+          "bought_scaled": "2924329900"
+        },
+        {
+          "round": 9,
+          "buy_order_id": "8935342846624387813",
+          "sell_order_id": "6563097399961296492",
+          "bought_scaled": "2923645200"
+        },
+        {
+          "round": 10,
+          "buy_order_id": "3224622473250957236",
+          "sell_order_id": "15288284377384758003",
+          "bought_scaled": "2925700200"
+        },
+        {
+          "round": 11,
+          "buy_order_id": "4122024872828412994",
+          "sell_order_id": "7574422396662914592",
+          "bought_scaled": "2926385900"
+        },
+        {
+          "round": 12,
+          "buy_order_id": "16264198354462841192",
+          "sell_order_id": "146475357142373950",
+          "bought_scaled": "2926385900"
+        },
+        {
+          "round": 13,
+          "buy_order_id": "16801477916928808048",
+          "sell_order_id": "12098337009394338191",
+          "bought_scaled": "2927758200"
+        },
+        {
+          "round": 14,
+          "buy_order_id": "5154390727207349859",
+          "sell_order_id": "18372206798777018014",
+          "bought_scaled": "2929131700"
+        },
+        {
+          "round": 15,
+          "buy_order_id": "18340510504468652947",
+          "sell_order_id": "17735866452781453831",
+          "bought_scaled": "2930506600"
+        },
+        {
+          "round": 16,
+          "buy_order_id": "7536825700363621388",
+          "sell_order_id": "8642233251090755097",
+          "bought_scaled": "2928444800"
+        },
+        {
+          "round": 17,
+          "buy_order_id": "6114837621447091652",
+          "sell_order_id": "11242571545969433405",
+          "bought_scaled": "2928444800"
+        },
+        {
+          "round": 18,
+          "buy_order_id": "5360951336026318730",
+          "sell_order_id": "17582436811257715117",
+          "bought_scaled": "2928444800"
+        },
+        {
+          "round": 19,
+          "buy_order_id": "2596065206279222494",
+          "sell_order_id": "13792160715279036430",
+          "bought_scaled": "2929131700"
+        },
+        {
+          "round": 20,
+          "buy_order_id": "14173083311126454259",
+          "sell_order_id": "2908295932172749073",
+          "bought_scaled": "2928444800"
+        },
+        {
+          "round": 21,
+          "buy_order_id": "3596645536128235992",
+          "sell_order_id": "8388203474554167200",
+          "bought_scaled": "2927071900"
+        },
+        {
+          "round": 22,
+          "buy_order_id": "4217862691088320894",
+          "sell_order_id": "516839696954915943",
+          "bought_scaled": "2928444800"
+        },
+        {
+          "round": 23,
+          "buy_order_id": "11994492100814522470",
+          "sell_order_id": "14157312772085638342",
+          "bought_scaled": "2927758200"
+        },
+        {
+          "round": 24,
+          "buy_order_id": "16296406801833467445",
+          "sell_order_id": "16208695567032781164",
+          "bought_scaled": "2927758200"
+        },
+        {
+          "round": 25,
+          "buy_order_id": "295796132492609156",
+          "sell_order_id": "15132155785467447866",
+          "bought_scaled": "2929131700"
+        },
+        {
+          "round": 26,
+          "buy_order_id": "6771669980612870320",
+          "sell_order_id": "8350911768038494492",
+          "bought_scaled": "2929131700"
+        },
+        {
+          "round": 27,
+          "buy_order_id": "2561111111665682802",
+          "sell_order_id": "6990914605723021680",
+          "bought_scaled": "2929131700"
+        },
+        {
+          "round": 28,
+          "buy_order_id": "13723647722363456857",
+          "sell_order_id": "13683026390055486750",
+          "bought_scaled": "2925014900"
+        },
+        {
+          "round": 29,
+          "buy_order_id": "12013718614120443065",
+          "sell_order_id": "15858915101562672087",
+          "bought_scaled": "2925700200"
+        },
+        {
+          "round": 30,
+          "buy_order_id": "13845658502883354732",
+          "sell_order_id": "4524877076857189851",
+          "bought_scaled": "2926385900"
+        },
+        {
+          "round": 31,
+          "buy_order_id": "4122154899255840123",
+          "sell_order_id": "14166213801261540283",
+          "bought_scaled": "2926385900"
+        }
+      ]
+    },
+    "3": {
+      "index": 3,
+      "address": "0x2286380fD2C480c6d04b2401877b0fFF14f31E93",
+      "ok": true,
+      "account_id": "ERtZiyXpLvR",
+      "equity_before_usd": 0.076505109,
+      "equity_after_usd": 0.075399999,
+      "usdt_before": 1182.9761948024957,
+      "usdt_after": 2854.220495787673,
+      "ltc_after": 7.60812501,
+      "volume_usd_est": 77500,
+      "legs": [
+        {
+          "round": 1,
+          "buy_order_id": "11981138718097625616",
+          "sell_order_id": "13561199527899925565",
+          "bought_scaled": "2926385900"
+        },
+        {
+          "round": 2,
+          "buy_order_id": "5521729001491636280",
+          "sell_order_id": "1939627939005963572",
+          "bought_scaled": "2926385900"
+        },
+        {
+          "round": 3,
+          "buy_order_id": "4721963773907021102",
+          "sell_order_id": "9845800969706278562",
+          "bought_scaled": "2926385900"
+        },
+        {
+          "round": 4,
+          "buy_order_id": "13858874134111339964",
+          "sell_order_id": "3976214776194297818",
+          "bought_scaled": "2927758200"
+        },
+        {
+          "round": 5,
+          "buy_order_id": "8039201248335131086",
+          "sell_order_id": "16534665516981975704",
+          "bought_scaled": "2928444800"
+        },
+        {
+          "round": 6,
+          "buy_order_id": "5146020150525734044",
+          "sell_order_id": "9919249509643320799",
+          "bought_scaled": "2926385900"
+        },
+        {
+          "round": 7,
+          "buy_order_id": "12885322664930508998",
+          "sell_order_id": "6042337586163221491",
+          "bought_scaled": "2926385900"
+        },
+        {
+          "round": 8,
+          "buy_order_id": "4274278827458590728",
+          "sell_order_id": "1756248943800494854",
+          "bought_scaled": "2926385900"
+        },
+        {
+          "round": 9,
+          "buy_order_id": "15327336886295934593",
+          "sell_order_id": "2361124485420342743",
+          "bought_scaled": "2927071900"
+        },
+        {
+          "round": 10,
+          "buy_order_id": "4481614515954636995",
+          "sell_order_id": "12748858990862208906",
+          "bought_scaled": "2927071900"
+        },
+        {
+          "round": 11,
+          "buy_order_id": "18142062095827012872",
+          "sell_order_id": "15395388246173431676",
+          "bought_scaled": "2927758200"
+        },
+        {
+          "round": 12,
+          "buy_order_id": "3708709217864085592",
+          "sell_order_id": "489099629327168141",
+          "bought_scaled": "2927758200"
+        },
+        {
+          "round": 13,
+          "buy_order_id": "6474253624108438728",
+          "sell_order_id": "12362984661288038761",
+          "bought_scaled": "2927758200"
+        },
+        {
+          "round": 14,
+          "buy_order_id": "13828867047035961904",
+          "sell_order_id": "5595138275533978338",
+          "bought_scaled": "2926385900"
+        },
+        {
+          "round": 15,
+          "buy_order_id": "788196340180721464",
+          "sell_order_id": "1814492969426460466",
+          "bought_scaled": "2925700200"
+        },
+        {
+          "round": 16,
+          "buy_order_id": "10423684902924372835",
+          "sell_order_id": "4165957838408336446",
+          "bought_scaled": "2923645200"
+        },
+        {
+          "round": 17,
+          "buy_order_id": "14480304853863427730",
+          "sell_order_id": "1201057869875325833",
+          "bought_scaled": "2924329900"
+        },
+        {
+          "round": 18,
+          "buy_order_id": "1692846267120697651",
+          "sell_order_id": "12906032285570328364",
+          "bought_scaled": "2927071900"
+        },
+        {
+          "round": 19,
+          "buy_order_id": "15676025360495595568",
+          "sell_order_id": "16126503052681290231",
+          "bought_scaled": "2927071900"
+        },
+        {
+          "round": 20,
+          "buy_order_id": "15959901314450885233",
+          "sell_order_id": "2678455390083614608",
+          "bought_scaled": "2927758200"
+        },
+        {
+          "round": 21,
+          "buy_order_id": "9179862698984264931",
+          "sell_order_id": "5703748073988908658",
+          "bought_scaled": "2926385900"
+        },
+        {
+          "round": 22,
+          "buy_order_id": "7143017203439362799",
+          "sell_order_id": "455169873995748245",
+          "bought_scaled": "2927758200"
+        },
+        {
+          "round": 23,
+          "buy_order_id": "9766997452161219103",
+          "sell_order_id": "7682402906500499860",
+          "bought_scaled": "2927758200"
+        },
+        {
+          "round": 24,
+          "buy_order_id": "8422716288570589853",
+          "sell_order_id": "16606761418550873161",
+          "bought_scaled": "2927071900"
+        },
+        {
+          "round": 25,
+          "buy_order_id": "16810871853226708034",
+          "sell_order_id": "9188480853993871840",
+          "bought_scaled": "2927758200"
+        },
+        {
+          "round": 26,
+          "buy_order_id": "4759584623625871816",
+          "sell_order_id": "9301118193388968992",
+          "bought_scaled": "2926385900"
+        },
+        {
+          "round": 27,
+          "buy_order_id": "8497471414112318421",
+          "sell_order_id": "10105769355169242263",
+          "bought_scaled": "2926385900"
+        },
+        {
+          "round": 28,
+          "buy_order_id": "7057973094712483312",
+          "sell_order_id": "14414198186781748708",
+          "bought_scaled": "2925700200"
+        },
+        {
+          "round": 29,
+          "buy_order_id": "11163738780676219551",
+          "sell_order_id": "11862050178606504257",
+          "bought_scaled": "2927071900"
+        },
+        {
+          "round": 30,
+          "buy_order_id": "17726151957280021262",
+          "sell_order_id": "14944953302501504557",
+          "bought_scaled": "2929131700"
+        },
+        {
+          "round": 31,
+          "buy_order_id": "69728597918615523",
+          "sell_order_id": "8446941864273105342",
+          "bought_scaled": "2931194500"
+        }
+      ]
+    },
+    "4": {
+      "index": 4,
+      "address": "0x3b3Fa29CBcC9C70EB5A513d90CCD902FF47Ad754",
+      "ok": true,
+      "account_id": "7PdvhT4TzCc",
+      "equity_before_usd": 0.075552748,
+      "equity_after_usd": 0.074581573,
+      "usdt_before": 2622.1909208507927,
+      "usdt_after": 2355.8221967699615,
+      "ltc_after": 17.670123009999998,
+      "volume_usd_est": 77500,
+      "legs": [
+        {
+          "round": 1,
+          "buy_order_id": "12176902277484090528",
+          "sell_order_id": "11326294274578718418",
+          "bought_scaled": "2933260200"
+        },
+        {
+          "round": 2,
+          "buy_order_id": "17310307513145861178",
+          "sell_order_id": "8299292621788104930",
+          "bought_scaled": "2931882700"
+        },
+        {
+          "round": 3,
+          "buy_order_id": "6087964035651766996",
+          "sell_order_id": "286981019475414630",
+          "bought_scaled": "2932571300"
+        },
+        {
+          "round": 4,
+          "buy_order_id": "7470730508397013284",
+          "sell_order_id": "2041073997657997819",
+          "bought_scaled": "2931194500"
+        },
+        {
+          "round": 5,
+          "buy_order_id": "3804207710070695353",
+          "sell_order_id": "4189554131314515800",
+          "bought_scaled": "2931882700"
+        },
+        {
+          "round": 6,
+          "buy_order_id": "11744615152628662743",
+          "sell_order_id": "15594184692012606035",
+          "bought_scaled": "2932571300"
+        },
+        {
+          "round": 7,
+          "buy_order_id": "15865073508639170269",
+          "sell_order_id": "250519747064518358",
+          "bought_scaled": "2932571300"
+        },
+        {
+          "round": 8,
+          "buy_order_id": "2796541523556395018",
+          "sell_order_id": "1429930523298308298",
+          "bought_scaled": "2932571300"
+        },
+        {
+          "round": 9,
+          "buy_order_id": "2113610713410460106",
+          "sell_order_id": "868122140544040060",
+          "bought_scaled": "2934638900"
+        },
+        {
+          "round": 10,
+          "buy_order_id": "18216285789578582433",
+          "sell_order_id": "11447078562600141733",
+          "bought_scaled": "2933949400"
+        },
+        {
+          "round": 11,
+          "buy_order_id": "5261161165953476695",
+          "sell_order_id": "10092904994591915089",
+          "bought_scaled": "2935328800"
+        },
+        {
+          "round": 12,
+          "buy_order_id": "15326019465278274322",
+          "sell_order_id": "688307726228514857",
+          "bought_scaled": "2936018900"
+        },
+        {
+          "round": 13,
+          "buy_order_id": "13710650873254375003",
+          "sell_order_id": "12638880457740276031",
+          "bought_scaled": "2936018900"
+        },
+        {
+          "round": 14,
+          "buy_order_id": "13879420085904505631",
+          "sell_order_id": "6733909996321168571",
+          "bought_scaled": "2935328800"
+        },
+        {
+          "round": 15,
+          "buy_order_id": "1935284557682922511",
+          "sell_order_id": "6478221050639375523",
+          "bought_scaled": "2936018900"
+        },
+        {
+          "round": 16,
+          "buy_order_id": "17401156489733147493",
+          "sell_order_id": "18119508443349517703",
+          "bought_scaled": "2933260200"
+        },
+        {
+          "round": 17,
+          "buy_order_id": "738360353060610037",
+          "sell_order_id": "13865466030054189800",
+          "bought_scaled": "2933260200"
+        },
+        {
+          "round": 18,
+          "buy_order_id": "4753487179592062309",
+          "sell_order_id": "2177144442765629031",
+          "bought_scaled": "2933260200"
+        },
+        {
+          "round": 19,
+          "buy_order_id": "11282784589253239532",
+          "sell_order_id": "3048533681403043267",
+          "bought_scaled": "2932571300"
+        },
+        {
+          "round": 20,
+          "buy_order_id": "10434484002384153393",
+          "sell_order_id": "12463817898058513050",
+          "bought_scaled": "2931194500"
+        },
+        {
+          "round": 21,
+          "buy_order_id": "18075908826301891650",
+          "sell_order_id": "3282872422366926902",
+          "bought_scaled": "2930506600"
+        },
+        {
+          "round": 22,
+          "buy_order_id": "11435302545053124368",
+          "sell_order_id": "15839001906581926091",
+          "bought_scaled": "2929131700"
+        },
+        {
+          "round": 23,
+          "buy_order_id": "4245974748037140763",
+          "sell_order_id": "16593682318945922712",
+          "bought_scaled": "2924329900"
+        },
+        {
+          "round": 24,
+          "buy_order_id": "14377913114557706811",
+          "sell_order_id": "9523423304733465090",
+          "bought_scaled": "2923645200"
+        },
+        {
+          "round": 25,
+          "buy_order_id": "13305428911615233527",
+          "sell_order_id": "11480366408381988560",
+          "bought_scaled": "2922960800"
+        },
+        {
+          "round": 26,
+          "buy_order_id": "2566546381042483098",
+          "sell_order_id": "4205173048432292783",
+          "bought_scaled": "2924329900"
+        },
+        {
+          "round": 27,
+          "buy_order_id": "8040063781979843740",
+          "sell_order_id": "15725986361973360981",
+          "bought_scaled": "2926385900"
+        },
+        {
+          "round": 28,
+          "buy_order_id": "6819039745326410119",
+          "sell_order_id": "2438472756132334920",
+          "bought_scaled": "2926385900"
+        },
+        {
+          "round": 29,
+          "buy_order_id": "13263367514869985784",
+          "sell_order_id": "3215393933060030379",
+          "bought_scaled": "2926385900"
+        },
+        {
+          "round": 30,
+          "buy_order_id": "9190118317376388092",
+          "sell_order_id": "10311733274953416366",
+          "bought_scaled": "2926385900"
+        },
+        {
+          "round": 31,
+          "buy_order_id": "6629998433215186766",
+          "sell_order_id": "13749160124030401836",
+          "bought_scaled": "2925014900"
+        }
+      ]
+    },
+    "5": {
+      "index": 5,
+      "address": "0xe04fA3033b71867dFCc4B1B26bDbD657A5F89Bc0",
+      "ok": true,
+      "account_id": "M847wRzYiWP",
+      "equity_before_usd": 0.075035945,
+      "equity_after_usd": 0.074085928,
+      "usdt_before": 2691.429293616347,
+      "usdt_after": 2419.6924076738487,
+      "ltc_after": 14.709968009999999,
+      "volume_usd_est": 77500,
+      "legs": [
+        {
+          "round": 1,
+          "buy_order_id": "10463076563861840904",
+          "sell_order_id": "6589336144278959225",
+          "bought_scaled": "2924329900"
+        },
+        {
+          "round": 2,
+          "buy_order_id": "4261772892793036076",
+          "sell_order_id": "14980015766106883329",
+          "bought_scaled": "2925014900"
+        },
+        {
+          "round": 3,
+          "buy_order_id": "15250003573088862622",
+          "sell_order_id": "454884440239481354",
+          "bought_scaled": "2924329900"
+        },
+        {
+          "round": 4,
+          "buy_order_id": "4384981490862848231",
+          "sell_order_id": "8163545812640516958",
+          "bought_scaled": "2922960800"
+        },
+        {
+          "round": 5,
+          "buy_order_id": "1268286030754071309",
+          "sell_order_id": "4071506232494988497",
+          "bought_scaled": "2921593000"
+        },
+        {
+          "round": 6,
+          "buy_order_id": "1602272288760049542",
+          "sell_order_id": "4004711947868759620",
+          "bought_scaled": "2920909600"
+        },
+        {
+          "round": 7,
+          "buy_order_id": "15634814391930418176",
+          "sell_order_id": "1364408256546758165",
+          "bought_scaled": "2922960800"
+        },
+        {
+          "round": 8,
+          "buy_order_id": "9343441736771050508",
+          "sell_order_id": "10094798915638356321",
+          "bought_scaled": "2918861300"
+        },
+        {
+          "round": 9,
+          "buy_order_id": "17369205726933368250",
+          "sell_order_id": "6911948749546596850",
+          "bought_scaled": "2916815800"
+        },
+        {
+          "round": 10,
+          "buy_order_id": "14080023251464193358",
+          "sell_order_id": "16097796991596524682",
+          "bought_scaled": "2916815800"
+        },
+        {
+          "round": 11,
+          "buy_order_id": "11951348481620422251",
+          "sell_order_id": "3033646887604745846",
+          "bought_scaled": "2916134600"
+        },
+        {
+          "round": 12,
+          "buy_order_id": "364745076763914480",
+          "sell_order_id": "3906333511242364203",
+          "bought_scaled": "2914773200"
+        },
+        {
+          "round": 13,
+          "buy_order_id": "2867655741448625550",
+          "sell_order_id": "12432742671730166683",
+          "bought_scaled": "2914773200"
+        },
+        {
+          "round": 14,
+          "buy_order_id": "9828617628258226174",
+          "sell_order_id": "12827736303693299754",
+          "bought_scaled": "2912733500"
+        },
+        {
+          "round": 15,
+          "buy_order_id": "2255177923820628177",
+          "sell_order_id": "9277145132087949089",
+          "bought_scaled": "2912733500"
+        },
+        {
+          "round": 16,
+          "buy_order_id": "10882631694043466174",
+          "sell_order_id": "4049589584635642310",
+          "bought_scaled": "2912733500"
+        },
+        {
+          "round": 17,
+          "buy_order_id": "9543300688368490650",
+          "sell_order_id": "9679711215739333609",
+          "bought_scaled": "2912054200"
+        },
+        {
+          "round": 18,
+          "buy_order_id": "4632426542229648809",
+          "sell_order_id": "14048694646335302804",
+          "bought_scaled": "2914773200"
+        },
+        {
+          "round": 19,
+          "buy_order_id": "18397666588003634596",
+          "sell_order_id": "1076274481625182741",
+          "bought_scaled": "2916134600"
+        },
+        {
+          "round": 20,
+          "buy_order_id": "17192017036044641362",
+          "sell_order_id": "4680352275353419302",
+          "bought_scaled": "2916815800"
+        },
+        {
+          "round": 21,
+          "buy_order_id": "9408576806631234203",
+          "sell_order_id": "2442128674958904832",
+          "bought_scaled": "2916815800"
+        },
+        {
+          "round": 22,
+          "buy_order_id": "15177226080071554448",
+          "sell_order_id": "4744450446451079247",
+          "bought_scaled": "2916815800"
+        },
+        {
+          "round": 23,
+          "buy_order_id": "2228290138337943981",
+          "sell_order_id": "1279991517272629608",
+          "bought_scaled": "2918179100"
+        },
+        {
+          "round": 24,
+          "buy_order_id": "2591327321587242884",
+          "sell_order_id": "12320258275386829298",
+          "bought_scaled": "2916815800"
+        },
+        {
+          "round": 25,
+          "buy_order_id": "2659288850740195849",
+          "sell_order_id": "6748731042122889050",
+          "bought_scaled": "2914773200"
+        },
+        {
+          "round": 26,
+          "buy_order_id": "3077133040099523407",
+          "sell_order_id": "10848168126407462516",
+          "bought_scaled": "2914773200"
+        },
+        {
+          "round": 27,
+          "buy_order_id": "17771270518893529483",
+          "sell_order_id": "17790189133489723079",
+          "bought_scaled": "2916134600"
+        },
+        {
+          "round": 28,
+          "buy_order_id": "8058913967338736252",
+          "sell_order_id": "11491628612383904609",
+          "bought_scaled": "2914093000"
+        },
+        {
+          "round": 29,
+          "buy_order_id": "9654346322780892047",
+          "sell_order_id": "8209115141772803230",
+          "bought_scaled": "2912733500"
+        },
+        {
+          "round": 30,
+          "buy_order_id": "15120390091771503415",
+          "sell_order_id": "3072055027281323532",
+          "bought_scaled": "2912733500"
+        },
+        {
+          "round": 31,
+          "buy_order_id": "3630521919545025248",
+          "sell_order_id": "7535249326301810565",
+          "bought_scaled": "2912733500"
+        }
+      ]
+    }
+  }
+}
