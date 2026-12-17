@@ -1,0 +1,628 @@
+{
+  "mode": "discord-finish",
+  "ran_at": "2026-12-17T00:41:44.145Z",
+  "ok": 20,
+  "total": 20,
+  "results": {
+    "1": {
+      "index": 1,
+      "address": "0xd62E4085CA6785a5B2c5C82EDbdfaB99eeF90906",
+      "ok": true,
+      "account_id": "LjPZqSmbR6q",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_ce57f230cc53e0d2eaa3375690fc7351",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "DOGE",
+            "amount_e18": null
+          },
+          {
+            "asset": "SHIB",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "2": {
+      "index": 2,
+      "address": "0x0a5D5cc5D62415deF8393ca07c8aab3DeBE3bb07",
+      "ok": true,
+      "account_id": "Wxe4NWQCfw9",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_21a00fa1ae5834ad26def1e006a882e5",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "DOGE",
+            "amount_e18": null
+          },
+          {
+            "asset": "SHIB",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "3": {
+      "index": 3,
+      "address": "0x2286380fD2C480c6d04b2401877b0fFF14f31E93",
+      "ok": true,
+      "account_id": "ERtZiyXpLvR",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_3131f375ece8f470495b0aa3a41a5344",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "DOGE",
+            "amount_e18": null
+          },
+          {
+            "asset": "SHIB",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "4": {
+      "index": 4,
+      "address": "0x3b3Fa29CBcC9C70EB5A513d90CCD902FF47Ad754",
+      "ok": true,
+      "account_id": "7PdvhT4TzCc",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_12aabcd3b99e3b4845d80c45bf9969e6",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "DOGE",
+            "amount_e18": null
+          },
+          {
+            "asset": "SHIB",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "5": {
+      "index": 5,
+      "address": "0xe04fA3033b71867dFCc4B1B26bDbD657A5F89Bc0",
+      "ok": true,
+      "account_id": "M847wRzYiWP",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_bd8771fc00faedc6f480514978b21ab7",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "DOGE",
+            "amount_e18": null
+          },
+          {
+            "asset": "SHIB",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "6": {
+      "index": 6,
+      "address": "0xA5600c61b51713D7D24f88fCD16ea47fac670e4E",
+      "ok": true,
+      "account_id": "jA54kMgNwT7",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_044c9d0aa68a334ce5d2cbed9454d2ad",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "DOGE",
+            "amount_e18": null
+          },
+          {
+            "asset": "SHIB",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "7": {
+      "index": 7,
+      "address": "0x69525c83E3D4C0b5492570120175dd0dfA670B2f",
+      "ok": true,
+      "account_id": "TXcdTfDdo1m",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_baa34ba3bdf114e716f80faa1c6b1178",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "DOGE",
+            "amount_e18": null
+          },
+          {
+            "asset": "SHIB",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "8": {
+      "index": 8,
+      "address": "0xdaf4b464755D2ebdFefCB1fF8F8163F11Aad7f68",
+      "ok": true,
+      "account_id": "JakfHyKpi1u",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_c81b79ff127fa0570ad2f795d92f69b4",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "DOGE",
+            "amount_e18": null
+          },
+          {
+            "asset": "SHIB",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "9": {
+      "index": 9,
+      "address": "0x1eEb4e5ed193a3BF9B24CbFc24063e4193b82530",
+      "ok": true,
+      "account_id": "8YWL5548oFX",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_c9a2fbaa7729bd0129867ffe782fc04d",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "DOGE",
+            "amount_e18": null
+          },
+          {
+            "asset": "SHIB",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "10": {
+      "index": 10,
+      "address": "0xc13D27AE5d63cF3357DB47141f1dc8C1e99dEdB9",
+      "ok": true,
+      "account_id": "jhkYghNkfDJ",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_6169ddfff663389f86ae37077a2155d8",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "DOGE",
+            "amount_e18": null
+          },
+          {
+            "asset": "SHIB",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "11": {
+      "index": 11,
+      "address": "0x2CD7aA528966645e9452FFefd01cEA9Cf1DE74B8",
+      "ok": true,
+      "account_id": "RFmPTmgE7da",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_c75f4df14abbb73afdb0272b5a7cec42",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "DOGE",
+            "amount_e18": null
+          },
+          {
+            "asset": "SHIB",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "12": {
+      "index": 12,
+      "address": "0x6Df8309c91A6fc8c8C896f4C5283c27a34cfcF5F",
+      "ok": true,
+      "account_id": "5hkLaQDwiUe",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_e209ecf196d6551240459e980b94ba21",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "DOGE",
+            "amount_e18": null
+          },
+          {
+            "asset": "SHIB",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "13": {
+      "index": 13,
+      "address": "0x46Ff3dA55f292e5A4051b96518ccd8a66Cd255D5",
+      "ok": true,
+      "account_id": "Lw2JC5SHkaS",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_9665eb0d40363ec5b810dc8175b9c84d",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "DOGE",
+            "amount_e18": null
+          },
+          {
+            "asset": "SHIB",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "14": {
+      "index": 14,
+      "address": "0x4926a511B20ee9E65A694F19170196e4d9772f53",
+      "ok": true,
+      "account_id": "3nyfQ3rDDJr",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_d6b15590d9b7078ab73ed02b9c59d4ed",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "DOGE",
+            "amount_e18": null
+          },
+          {
+            "asset": "SHIB",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "15": {
+      "index": 15,
+      "address": "0x1c6677637f8951d4C4Cec76325Ec5641b7d668DE",
+      "ok": true,
+      "account_id": "WiRWokL6nSP",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_ef945fada7df3adc3e672bd2dab1981a",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "DOGE",
+            "amount_e18": null
+          },
+          {
+            "asset": "SHIB",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "16": {
+      "index": 16,
+      "address": "0xFF5692049b1B32d3fFaa95939CA6A26E796c0398",
+      "ok": true,
+      "account_id": "8ZJ1X8pjkQo",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_70fd03e8573e3a4004d4b4ac5956996a",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "DOGE",
+            "amount_e18": null
+          },
+          {
+            "asset": "SHIB",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "17": {
+      "index": 17,
+      "address": "0x800b518437169b014C94ab5FE0862DEEC1f844d2",
+      "ok": true,
+      "account_id": "4Ciq9EUQZTH",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_03afb1f45823fd952bee7f2c5b9041e5",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "DOGE",
+            "amount_e18": null
+          },
+          {
+            "asset": "SHIB",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "18": {
+      "index": 18,
+      "address": "0x48EA49AAEf6D09A959FDB824c9b53DCf7adEa3Bf",
+      "ok": true,
+      "account_id": "WvEeXgSdAdi",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_ae0df8f1d3f2cd85c585a2aa8bb38358",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "DOGE",
+            "amount_e18": null
+          },
+          {
+            "asset": "SHIB",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "19": {
+      "index": 19,
+      "address": "0x48398B5202f1C84A5CFe1f8439004Eea32031E54",
+      "ok": true,
+      "account_id": "4uCgW4xVhns",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_3194c6552579800fddda5deb80180dd0",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "DOGE",
+            "amount_e18": null
+          },
+          {
+            "asset": "SHIB",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "20": {
+      "index": 20,
+      "address": "0x1fe0a331f2837319D0c9A4cabE1E73e6bad84906",
+      "ok": true,
+      "account_id": "GMKXSXXu23N",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_4e072d9efdcff31a94e982a78113e8d4",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "DOGE",
+            "amount_e18": null
+          },
+          {
+            "asset": "SHIB",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    }
+  }
+}
