@@ -1,0 +1,628 @@
+{
+  "mode": "discord-finish",
+  "ran_at": "2026-12-18T00:40:30.734Z",
+  "ok": 20,
+  "total": 20,
+  "results": {
+    "1": {
+      "index": 1,
+      "address": "0xd62E4085CA6785a5B2c5C82EDbdfaB99eeF90906",
+      "ok": true,
+      "account_id": "LjPZqSmbR6q",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_0cf17e36b37bfaeaed02f39292628587",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "AVAX",
+            "amount_e18": null
+          },
+          {
+            "asset": "POL",
+            "amount_e18": null
+          },
+          {
+            "asset": "LTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "2": {
+      "index": 2,
+      "address": "0x0a5D5cc5D62415deF8393ca07c8aab3DeBE3bb07",
+      "ok": true,
+      "account_id": "Wxe4NWQCfw9",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_99a48c2298fd8c8e85167d44657f86ab",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "AVAX",
+            "amount_e18": null
+          },
+          {
+            "asset": "POL",
+            "amount_e18": null
+          },
+          {
+            "asset": "LTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "3": {
+      "index": 3,
+      "address": "0x2286380fD2C480c6d04b2401877b0fFF14f31E93",
+      "ok": true,
+      "account_id": "ERtZiyXpLvR",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_ee3e4a5eeb53385467f0cd41c0e0b273",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "AVAX",
+            "amount_e18": null
+          },
+          {
+            "asset": "POL",
+            "amount_e18": null
+          },
+          {
+            "asset": "LTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "4": {
+      "index": 4,
+      "address": "0x3b3Fa29CBcC9C70EB5A513d90CCD902FF47Ad754",
+      "ok": true,
+      "account_id": "7PdvhT4TzCc",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_7913bf5369a42e70a7651c84b30d368f",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "AVAX",
+            "amount_e18": null
+          },
+          {
+            "asset": "POL",
+            "amount_e18": null
+          },
+          {
+            "asset": "LTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "5": {
+      "index": 5,
+      "address": "0xe04fA3033b71867dFCc4B1B26bDbD657A5F89Bc0",
+      "ok": true,
+      "account_id": "M847wRzYiWP",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_b9cc7f1248582a663aa311b9aca50ed6",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "AVAX",
+            "amount_e18": null
+          },
+          {
+            "asset": "POL",
+            "amount_e18": null
+          },
+          {
+            "asset": "LTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "6": {
+      "index": 6,
+      "address": "0xA5600c61b51713D7D24f88fCD16ea47fac670e4E",
+      "ok": true,
+      "account_id": "jA54kMgNwT7",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_b0109f6640a8d24c64dcb1a49754ac1d",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "AVAX",
+            "amount_e18": null
+          },
+          {
+            "asset": "POL",
+            "amount_e18": null
+          },
+          {
+            "asset": "LTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "7": {
+      "index": 7,
+      "address": "0x69525c83E3D4C0b5492570120175dd0dfA670B2f",
+      "ok": true,
+      "account_id": "TXcdTfDdo1m",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_829f67e98931546b003c0aeb539d9e0a",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "AVAX",
+            "amount_e18": null
+          },
+          {
+            "asset": "POL",
+            "amount_e18": null
+          },
+          {
+            "asset": "LTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "8": {
+      "index": 8,
+      "address": "0xdaf4b464755D2ebdFefCB1fF8F8163F11Aad7f68",
+      "ok": true,
+      "account_id": "JakfHyKpi1u",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_e2fd069d7fb0b373ddbc527424c76c98",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "AVAX",
+            "amount_e18": null
+          },
+          {
+            "asset": "POL",
+            "amount_e18": null
+          },
+          {
+            "asset": "LTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "9": {
+      "index": 9,
+      "address": "0x1eEb4e5ed193a3BF9B24CbFc24063e4193b82530",
+      "ok": true,
+      "account_id": "8YWL5548oFX",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_a626311d09ed7c33984f195fabe904db",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "AVAX",
+            "amount_e18": null
+          },
+          {
+            "asset": "POL",
+            "amount_e18": null
+          },
+          {
+            "asset": "LTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "10": {
+      "index": 10,
+      "address": "0xc13D27AE5d63cF3357DB47141f1dc8C1e99dEdB9",
+      "ok": true,
+      "account_id": "jhkYghNkfDJ",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_2a7aead1e6c7d844320e7f736dd4b474",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "AVAX",
+            "amount_e18": null
+          },
+          {
+            "asset": "POL",
+            "amount_e18": null
+          },
+          {
+            "asset": "LTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "11": {
+      "index": 11,
+      "address": "0x2CD7aA528966645e9452FFefd01cEA9Cf1DE74B8",
+      "ok": true,
+      "account_id": "RFmPTmgE7da",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_a2d91af3869d06b09cebd73544a3dbeb",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "AVAX",
+            "amount_e18": null
+          },
+          {
+            "asset": "POL",
+            "amount_e18": null
+          },
+          {
+            "asset": "LTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "12": {
+      "index": 12,
+      "address": "0x6Df8309c91A6fc8c8C896f4C5283c27a34cfcF5F",
+      "ok": true,
+      "account_id": "5hkLaQDwiUe",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_95d0da41b42b4a727cdfd2b84391d3ca",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "AVAX",
+            "amount_e18": null
+          },
+          {
+            "asset": "POL",
+            "amount_e18": null
+          },
+          {
+            "asset": "LTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "13": {
+      "index": 13,
+      "address": "0x46Ff3dA55f292e5A4051b96518ccd8a66Cd255D5",
+      "ok": true,
+      "account_id": "Lw2JC5SHkaS",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_d7b218e8e1a60579f4540c08f56012f6",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "AVAX",
+            "amount_e18": null
+          },
+          {
+            "asset": "POL",
+            "amount_e18": null
+          },
+          {
+            "asset": "LTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "14": {
+      "index": 14,
+      "address": "0x4926a511B20ee9E65A694F19170196e4d9772f53",
+      "ok": true,
+      "account_id": "3nyfQ3rDDJr",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_63b5a262d9b78d5c655db4574abe7a3f",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "AVAX",
+            "amount_e18": null
+          },
+          {
+            "asset": "POL",
+            "amount_e18": null
+          },
+          {
+            "asset": "LTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "15": {
+      "index": 15,
+      "address": "0x1c6677637f8951d4C4Cec76325Ec5641b7d668DE",
+      "ok": true,
+      "account_id": "WiRWokL6nSP",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_178ac1b92ccbf7883b597b2a2a90a9a2",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "AVAX",
+            "amount_e18": null
+          },
+          {
+            "asset": "POL",
+            "amount_e18": null
+          },
+          {
+            "asset": "LTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "16": {
+      "index": 16,
+      "address": "0xFF5692049b1B32d3fFaa95939CA6A26E796c0398",
+      "ok": true,
+      "account_id": "8ZJ1X8pjkQo",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_93b47b6930e43c580412a598d659dac3",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "AVAX",
+            "amount_e18": null
+          },
+          {
+            "asset": "POL",
+            "amount_e18": null
+          },
+          {
+            "asset": "LTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "17": {
+      "index": 17,
+      "address": "0x800b518437169b014C94ab5FE0862DEEC1f844d2",
+      "ok": true,
+      "account_id": "4Ciq9EUQZTH",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_25d069af941a9b0b805eb64f17a7d9e3",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "AVAX",
+            "amount_e18": null
+          },
+          {
+            "asset": "POL",
+            "amount_e18": null
+          },
+          {
+            "asset": "LTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "18": {
+      "index": 18,
+      "address": "0x48EA49AAEf6D09A959FDB824c9b53DCf7adEa3Bf",
+      "ok": true,
+      "account_id": "WvEeXgSdAdi",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_706fc673679d667763637ea12961a198",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "AVAX",
+            "amount_e18": null
+          },
+          {
+            "asset": "POL",
+            "amount_e18": null
+          },
+          {
+            "asset": "LTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "19": {
+      "index": 19,
+      "address": "0x48398B5202f1C84A5CFe1f8439004Eea32031E54",
+      "ok": true,
+      "account_id": "4uCgW4xVhns",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_7ec2974b27c069b57ee2859a444943c2",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "AVAX",
+            "amount_e18": null
+          },
+          {
+            "asset": "POL",
+            "amount_e18": null
+          },
+          {
+            "asset": "LTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "20": {
+      "index": 20,
+      "address": "0x1fe0a331f2837319D0c9A4cabE1E73e6bad84906",
+      "ok": true,
+      "account_id": "GMKXSXXu23N",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_4076f35deec12da4bd2f82d1c7b1b3f5",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "AVAX",
+            "amount_e18": null
+          },
+          {
+            "asset": "POL",
+            "amount_e18": null
+          },
+          {
+            "asset": "LTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    }
+  }
+}
