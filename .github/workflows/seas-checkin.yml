@@ -1,0 +1,45 @@
+name: seas-checkin
+on:
+  workflow_dispatch:
+    inputs:
+      from:
+        description: "akun mulai (1-250)"
+        required: true
+        default: "1"
+      to:
+        description: "akun selesai (1-250)"
+        required: true
+        default: "1"
+      status_only:
+        description: "status saja tanpa POST (true/false)"
+        required: false
+        default: "false"
+jobs:
+  checkin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: decrypt bundle
+        env:
+          SEAS_PASSPHRASE: ${{ secrets.POLYESTER_PASSPHRASE }}
+        run: |
+          printf '%s' "$SEAS_PASSPHRASE" > /tmp/seas-key
+          mkdir -p /tmp/seas
+          openssl enc -d -aes-256-cbc -pbkdf2 -pass file:/tmp/seas-key -in seas/bundle.tar.enc | tar -xf - -C /tmp/seas
+          ls -la /tmp/seas
+      - name: install deps
+        working-directory: seas
+        run: npm install --no-audit --no-fund
+      - name: checkin
+        env:
+          SEAS_KEY_FILE: /tmp/seas-key
+          SEAS_ENC_FILE: /tmp/seas/nilly-wallet.txt.enc
+          SEAS_STATE_FILE: /tmp/seas/state.json
+        run: |
+          EXTRA=""
+          if [ "${{ inputs.status_only }}" = "true" ]; then EXTRA="--status-only"; fi
+          node seas/seas_daily.mjs --from "${{ inputs.from }}" --to "${{ inputs.to }}" --delay 5000 $EXTRA
