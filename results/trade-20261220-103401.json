@@ -1,0 +1,1948 @@
+{
+  "mode": "grind",
+  "ran_at": "2026-12-20T10:34:00.610Z",
+  "ok": 1,
+  "total": 1,
+  "results": {
+    "13": {
+      "index": 13,
+      "address": "0x46Ff3dA55f292e5A4051b96518ccd8a66Cd255D5",
+      "ok": true,
+      "account_id": "Lw2JC5SHkaS",
+      "mode_rounds": 200,
+      "buy_usd": 1750,
+      "pre_sell": {
+        "ok": true,
+        "order_id": "1748099876871001486",
+        "price": 42.77,
+        "cum_qty_scaled": "1111273700",
+        "avg_price_ticks": "42770000000",
+        "fee_total": {
+          "amountE18": {}
+        },
+        "attempts": [
+          {
+            "attempt": 1,
+            "price": 42.77,
+            "order_id": "1748099876871001486",
+            "state": "filled",
+            "status": "FILLED",
+            "cum_qty_scaled": "1111273700",
+            "wait_ms": 15982,
+            "avg_price_ticks": "42770000000",
+            "fee_total": {
+              "amountE18": {}
+            }
+          }
+        ],
+        "leg_ms": 16450
+      },
+      "equity_before_usd": 0.079378824,
+      "equity_after_usd": null,
+      "usdt_before": 1600.164370943934,
+      "usdt_after": null,
+      "ltc_after": null,
+      "volume_usd_est": 87827.67,
+      "avg_round_ms": 63209,
+      "legs": [
+        {
+          "round": 1,
+          "buy_order_id": "10516645261784054122",
+          "sell_order_ids": [
+            "6154694060138277493"
+          ],
+          "buy_price": 42.76,
+          "sell_price": 42.76,
+          "qty": 15.326012,
+          "buy_notional": 655.34027312,
+          "sell_notional": 655.34027312,
+          "buy_ms": 64468,
+          "sell_ms": 76688,
+          "round_ms": 141156,
+          "buy_partial": true,
+          "buy_fee_total": {
+            "amountE18": {
+              "lo": "262136109248000000"
+            },
+            "qtyScaled": "1532601200"
+          },
+          "sell_fee_totals": [
+            {
+              "amountE18": {
+                "lo": "262136109248000000"
+              },
+              "qtyScaled": "1532601200"
+            }
+          ],
+          "buy_attempts": 1,
+          "sell_attempts": 2,
+          "buy_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.76,
+              "order_id": "10516645261784054122",
+              "state": "timeout",
+              "status": "WORKING",
+              "cum_qty_scaled": "1532601200",
+              "wait_ms": 63442,
+              "avg_price_ticks": "42760000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "262136109248000000"
+                },
+                "qtyScaled": "1532601200"
+              },
+              "cancel_status": 200,
+              "after_cancel_state": "terminal",
+              "after_cancel_cum": "1532601200"
+            }
+          ],
+          "sell_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.78,
+              "order_id": "709822001240836241",
+              "state": "timeout",
+              "status": "WORKING",
+              "cum_qty_scaled": "0",
+              "wait_ms": 64633,
+              "avg_price_ticks": null,
+              "fee_total": {
+                "amountE18": {}
+              },
+              "cancel_status": 200,
+              "after_cancel_state": "terminal",
+              "after_cancel_cum": "0"
+            },
+            {
+              "attempt": 2,
+              "price": 42.76,
+              "order_id": "6154694060138277493",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "1532601200",
+              "wait_ms": 10666,
+              "avg_price_ticks": "42760000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "262136109248000000"
+                },
+                "qtyScaled": "1532601200"
+              }
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "buy_order_id": "12291497466102454874",
+          "sell_order_ids": [
+            "337125705498914716"
+          ],
+          "buy_price": 42.76,
+          "sell_price": 42.78,
+          "qty": 40.926099,
+          "buy_notional": 1749.9999932399999,
+          "sell_notional": 1750.81851522,
+          "buy_ms": 5915,
+          "sell_ms": 21648,
+          "round_ms": 27563,
+          "buy_partial": false,
+          "buy_fee_total": {
+            "amountE18": {
+              "lo": "699999997296000000"
+            },
+            "qtyScaled": "4092609900"
+          },
+          "sell_fee_totals": [
+            {
+              "amountE18": {
+                "lo": "700327406088000000"
+              },
+              "qtyScaled": "4092609900"
+            }
+          ],
+          "buy_attempts": 1,
+          "sell_attempts": 1,
+          "buy_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.76,
+              "order_id": "12291497466102454874",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4092609900",
+              "wait_ms": 5445,
+              "avg_price_ticks": "42760000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "699999997296000000"
+                },
+                "qtyScaled": "4092609900"
+              }
+            }
+          ],
+          "sell_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.78,
+              "order_id": "337125705498914716",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4092609900",
+              "wait_ms": 21151,
+              "avg_price_ticks": "42780000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "700327406088000000"
+                },
+                "qtyScaled": "4092609900"
+              }
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "buy_order_id": "4971974162315984625",
+          "sell_order_ids": [
+            "1042645089760525870"
+          ],
+          "buy_price": 42.78,
+          "sell_price": 42.8,
+          "qty": 40.906965,
+          "buy_notional": 1749.9999627,
+          "sell_notional": 1750.818102,
+          "buy_ms": 5924,
+          "sell_ms": 11151,
+          "round_ms": 17075,
+          "buy_partial": false,
+          "buy_fee_total": {
+            "amountE18": {
+              "lo": "699999985080000000"
+            },
+            "qtyScaled": "4090696500"
+          },
+          "sell_fee_totals": [
+            {
+              "amountE18": {
+                "lo": "700327240800000000"
+              },
+              "qtyScaled": "4090696500"
+            }
+          ],
+          "buy_attempts": 1,
+          "sell_attempts": 1,
+          "buy_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.78,
+              "order_id": "4971974162315984625",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4090696500",
+              "wait_ms": 5456,
+              "avg_price_ticks": "42780000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "699999985080000000"
+                },
+                "qtyScaled": "4090696500"
+              }
+            }
+          ],
+          "sell_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.8,
+              "order_id": "1042645089760525870",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4090696500",
+              "wait_ms": 10683,
+              "avg_price_ticks": "42800000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "700327240800000000"
+                },
+                "qtyScaled": "4090696500"
+              }
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "buy_order_id": "14400427972650904760",
+          "sell_order_ids": [
+            "5991415461419482586"
+          ],
+          "buy_price": 42.79,
+          "sell_price": 42.8,
+          "qty": 40.897405,
+          "buy_notional": 1749.99995995,
+          "sell_notional": 1750.4089339999998,
+          "buy_ms": 11149,
+          "sell_ms": 37281,
+          "round_ms": 48430,
+          "buy_partial": false,
+          "buy_fee_total": {
+            "amountE18": {
+              "lo": "699999983980000000"
+            },
+            "qtyScaled": "4089740500"
+          },
+          "sell_fee_totals": [
+            {
+              "amountE18": {
+                "lo": "700163573600000000"
+              },
+              "qtyScaled": "4089740500"
+            }
+          ],
+          "buy_attempts": 1,
+          "sell_attempts": 1,
+          "buy_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.79,
+              "order_id": "14400427972650904760",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4089740500",
+              "wait_ms": 10652,
+              "avg_price_ticks": "42790000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "699999983980000000"
+                },
+                "qtyScaled": "4089740500"
+              }
+            }
+          ],
+          "sell_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.8,
+              "order_id": "5991415461419482586",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4089740500",
+              "wait_ms": 36816,
+              "avg_price_ticks": "42800000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "700163573600000000"
+                },
+                "qtyScaled": "4089740500"
+              }
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "buy_order_id": "191833395983006902",
+          "sell_order_ids": [
+            "145430113665354264"
+          ],
+          "buy_price": 42.79,
+          "sell_price": 42.76,
+          "qty": 40.897405,
+          "buy_notional": 1749.99995995,
+          "sell_notional": 1748.7730377999999,
+          "buy_ms": 47731,
+          "sell_ms": 74899,
+          "round_ms": 122630,
+          "buy_partial": false,
+          "buy_fee_total": {
+            "amountE18": {
+              "lo": "699999983980000000"
+            },
+            "qtyScaled": "4089740500"
+          },
+          "sell_fee_totals": [
+            {
+              "amountE18": {
+                "lo": "699509215120000000"
+              },
+              "qtyScaled": "4089740500"
+            }
+          ],
+          "buy_attempts": 1,
+          "sell_attempts": 2,
+          "buy_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.79,
+              "order_id": "191833395983006902",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4089740500",
+              "wait_ms": 47240,
+              "avg_price_ticks": "42790000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "699999983980000000"
+                },
+                "qtyScaled": "4089740500"
+              }
+            }
+          ],
+          "sell_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.81,
+              "order_id": "617319087608567166",
+              "state": "timeout",
+              "status": "WORKING",
+              "cum_qty_scaled": "0",
+              "wait_ms": 62890,
+              "avg_price_ticks": null,
+              "fee_total": {
+                "amountE18": {}
+              },
+              "cancel_status": 200,
+              "after_cancel_state": "terminal",
+              "after_cancel_cum": "0"
+            },
+            {
+              "attempt": 2,
+              "price": 42.76,
+              "order_id": "145430113665354264",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4089740500",
+              "wait_ms": 10648,
+              "avg_price_ticks": "42760000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "699509215120000000"
+                },
+                "qtyScaled": "4089740500"
+              }
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "buy_order_id": "8049421723250628808",
+          "sell_order_ids": [
+            "15272774239689149068"
+          ],
+          "buy_price": 42.73,
+          "sell_price": 42.71,
+          "qty": 40.954832,
+          "buy_notional": 1749.99997136,
+          "sell_notional": 1749.1808747200002,
+          "buy_ms": 5998,
+          "sell_ms": 5941,
+          "round_ms": 11939,
+          "buy_partial": false,
+          "buy_fee_total": {
+            "amountE18": {
+              "lo": "699999988544000000"
+            },
+            "qtyScaled": "4095483200"
+          },
+          "sell_fee_totals": [
+            {
+              "amountE18": {
+                "lo": "699672349888000000"
+              },
+              "qtyScaled": "4095483200"
+            }
+          ],
+          "buy_attempts": 1,
+          "sell_attempts": 1,
+          "buy_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.73,
+              "order_id": "8049421723250628808",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4095483200",
+              "wait_ms": 5545,
+              "avg_price_ticks": "42730000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "699999988544000000"
+                },
+                "qtyScaled": "4095483200"
+              }
+            }
+          ],
+          "sell_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.71,
+              "order_id": "15272774239689149068",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4095483200",
+              "wait_ms": 5429,
+              "avg_price_ticks": "42710000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "699672349888000000"
+                },
+                "qtyScaled": "4095483200"
+              }
+            }
+          ]
+        },
+        {
+          "round": 7,
+          "buy_order_id": "1511356692746417665",
+          "sell_order_ids": [
+            "5804679523948102003"
+          ],
+          "buy_price": 42.7,
+          "sell_price": 42.71,
+          "qty": 40.983606,
+          "buy_notional": 1749.9999762000002,
+          "sell_notional": 1750.40981226,
+          "buy_ms": 11201,
+          "sell_ms": 11172,
+          "round_ms": 22373,
+          "buy_partial": false,
+          "buy_fee_total": {
+            "amountE18": {
+              "lo": "699999990480000000"
+            },
+            "qtyScaled": "4098360600"
+          },
+          "sell_fee_totals": [
+            {
+              "amountE18": {
+                "lo": "700163924904000000"
+              },
+              "qtyScaled": "4098360600"
+            }
+          ],
+          "buy_attempts": 1,
+          "sell_attempts": 1,
+          "buy_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.7,
+              "order_id": "1511356692746417665",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4098360600",
+              "wait_ms": 10751,
+              "avg_price_ticks": "42700000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "699999990480000000"
+                },
+                "qtyScaled": "4098360600"
+              }
+            }
+          ],
+          "sell_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.71,
+              "order_id": "5804679523948102003",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4098360600",
+              "wait_ms": 10693,
+              "avg_price_ticks": "42710000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "700163924904000000"
+                },
+                "qtyScaled": "4098360600"
+              }
+            }
+          ]
+        },
+        {
+          "round": 8,
+          "buy_order_id": "16863661352987108321",
+          "sell_order_ids": [
+            "15570683444401592"
+          ],
+          "buy_price": 42.69,
+          "sell_price": 42.71,
+          "qty": 40.993206,
+          "buy_notional": 1749.99996414,
+          "sell_notional": 1750.8198282600001,
+          "buy_ms": 5897,
+          "sell_ms": 11543,
+          "round_ms": 17440,
+          "buy_partial": false,
+          "buy_fee_total": {
+            "amountE18": {
+              "lo": "688910079912000000"
+            },
+            "qtyScaled": "4034376200"
+          },
+          "sell_fee_totals": [
+            {
+              "amountE18": {}
+            }
+          ],
+          "buy_attempts": 1,
+          "sell_attempts": 1,
+          "buy_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.69,
+              "order_id": "16863661352987108321",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4099320600",
+              "wait_ms": 5451,
+              "avg_price_ticks": "42690000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "688910079912000000"
+                },
+                "qtyScaled": "4034376200"
+              }
+            }
+          ],
+          "sell_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.71,
+              "order_id": "15570683444401592",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4099320600",
+              "wait_ms": 11089,
+              "avg_price_ticks": "42710000000",
+              "fee_total": {
+                "amountE18": {}
+              }
+            }
+          ]
+        },
+        {
+          "round": 9,
+          "buy_order_id": "7171162722236002781",
+          "sell_order_ids": [
+            "8497251228118989838"
+          ],
+          "buy_price": 42.71,
+          "sell_price": 42.68,
+          "qty": 40.97401,
+          "buy_notional": 1749.9999671,
+          "sell_notional": 1748.7707467999999,
+          "buy_ms": 5930,
+          "sell_ms": 95736,
+          "round_ms": 101666,
+          "buy_partial": false,
+          "buy_fee_total": {
+            "amountE18": {
+              "lo": "699999986840000000"
+            },
+            "qtyScaled": "4097401000"
+          },
+          "sell_fee_totals": [
+            {
+              "amountE18": {
+                "lo": "699508298720000000"
+              },
+              "qtyScaled": "4097401000"
+            }
+          ],
+          "buy_attempts": 1,
+          "sell_attempts": 2,
+          "buy_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.71,
+              "order_id": "7171162722236002781",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4097401000",
+              "wait_ms": 5438,
+              "avg_price_ticks": "42710000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "699999986840000000"
+                },
+                "qtyScaled": "4097401000"
+              }
+            }
+          ],
+          "sell_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.71,
+              "order_id": "8525075172535112554",
+              "state": "timeout",
+              "status": "WORKING",
+              "cum_qty_scaled": "0",
+              "wait_ms": 62801,
+              "avg_price_ticks": null,
+              "fee_total": {
+                "amountE18": {}
+              },
+              "cancel_status": 200,
+              "after_cancel_state": "terminal",
+              "after_cancel_cum": "0"
+            },
+            {
+              "attempt": 2,
+              "price": 42.68,
+              "order_id": "8497251228118989838",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4097401000",
+              "wait_ms": 31561,
+              "avg_price_ticks": "42680000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "699508298720000000"
+                },
+                "qtyScaled": "4097401000"
+              }
+            }
+          ]
+        },
+        {
+          "round": 10,
+          "buy_order_id": "9337427349149831040",
+          "sell_order_ids": [
+            "9444020789989976051"
+          ],
+          "buy_price": 42.67,
+          "sell_price": 42.67,
+          "qty": 41.01242,
+          "buy_notional": 1749.9999614,
+          "sell_notional": 1749.9999614,
+          "buy_ms": 11217,
+          "sell_ms": 5930,
+          "round_ms": 17147,
+          "buy_partial": false,
+          "buy_fee_total": {
+            "amountE18": {
+              "lo": "699999984560000000"
+            },
+            "qtyScaled": "4101242000"
+          },
+          "sell_fee_totals": [
+            {
+              "amountE18": {
+                "lo": "699999984560000000"
+              },
+              "qtyScaled": "4101242000"
+            }
+          ],
+          "buy_attempts": 1,
+          "sell_attempts": 1,
+          "buy_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.67,
+              "order_id": "9337427349149831040",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4101242000",
+              "wait_ms": 10758,
+              "avg_price_ticks": "42670000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "699999984560000000"
+                },
+                "qtyScaled": "4101242000"
+              }
+            }
+          ],
+          "sell_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.67,
+              "order_id": "9444020789989976051",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4101242000",
+              "wait_ms": 5450,
+              "avg_price_ticks": "42670000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "699999984560000000"
+                },
+                "qtyScaled": "4101242000"
+              }
+            }
+          ]
+        },
+        {
+          "round": 11,
+          "buy_order_id": "9216698628925864084",
+          "sell_order_ids": [
+            "3331221346338006503"
+          ],
+          "buy_price": 42.65,
+          "sell_price": 42.62,
+          "qty": 41.031652,
+          "buy_notional": 1749.9999578,
+          "sell_notional": 1748.76900824,
+          "buy_ms": 58236,
+          "sell_ms": 95763,
+          "round_ms": 153999,
+          "buy_partial": false,
+          "buy_fee_total": {
+            "amountE18": {
+              "lo": "699999983120000000"
+            },
+            "qtyScaled": "4103165200"
+          },
+          "sell_fee_totals": [
+            {
+              "amountE18": {
+                "lo": "699507603296000000"
+              },
+              "qtyScaled": "4103165200"
+            }
+          ],
+          "buy_attempts": 1,
+          "sell_attempts": 2,
+          "buy_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.65,
+              "order_id": "9216698628925864084",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4103165200",
+              "wait_ms": 57732,
+              "avg_price_ticks": "42650000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "699999983120000000"
+                },
+                "qtyScaled": "4103165200"
+              }
+            }
+          ],
+          "sell_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.66,
+              "order_id": "15705438072853527507",
+              "state": "timeout",
+              "status": "WORKING",
+              "cum_qty_scaled": "0",
+              "wait_ms": 62775,
+              "avg_price_ticks": null,
+              "fee_total": {
+                "amountE18": {}
+              },
+              "cancel_status": 200,
+              "after_cancel_state": "terminal",
+              "after_cancel_cum": "0"
+            },
+            {
+              "attempt": 2,
+              "price": 42.62,
+              "order_id": "3331221346338006503",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4103165200",
+              "wait_ms": 31568,
+              "avg_price_ticks": "42620000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "699507603296000000"
+                },
+                "qtyScaled": "4103165200"
+              }
+            }
+          ]
+        },
+        {
+          "round": 12,
+          "buy_order_id": "15428961869734173997",
+          "sell_order_ids": [
+            "13753712951630804161"
+          ],
+          "buy_price": 42.61,
+          "sell_price": 42.63,
+          "qty": 41.070171,
+          "buy_notional": 1749.9999863100002,
+          "sell_notional": 1750.8213897300002,
+          "buy_ms": 42682,
+          "sell_ms": 42594,
+          "round_ms": 85276,
+          "buy_partial": false,
+          "buy_fee_total": {
+            "amountE18": {
+              "lo": "487045969288000000"
+            },
+            "qtyScaled": "2857580200"
+          },
+          "sell_fee_totals": [
+            {
+              "amountE18": {
+                "lo": "700328555892000000"
+              },
+              "qtyScaled": "4107017100"
+            }
+          ],
+          "buy_attempts": 1,
+          "sell_attempts": 1,
+          "buy_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.61,
+              "order_id": "15428961869734173997",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4107017100",
+              "wait_ms": 42230,
+              "avg_price_ticks": "42610000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "487045969288000000"
+                },
+                "qtyScaled": "2857580200"
+              }
+            }
+          ],
+          "sell_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.63,
+              "order_id": "13753712951630804161",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4107017100",
+              "wait_ms": 42101,
+              "avg_price_ticks": "42630000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "700328555892000000"
+                },
+                "qtyScaled": "4107017100"
+              }
+            }
+          ]
+        },
+        {
+          "round": 13,
+          "buy_order_id": "12323849682160029290",
+          "sell_order_ids": [
+            "15934179935931462754"
+          ],
+          "buy_price": 42.62,
+          "sell_price": 42.63,
+          "qty": 41.060534,
+          "buy_notional": 1749.9999590799998,
+          "sell_notional": 1750.41056442,
+          "buy_ms": 42539,
+          "sell_ms": 6240,
+          "round_ms": 48779,
+          "buy_partial": false,
+          "buy_fee_total": {
+            "amountE18": {
+              "lo": "699999983632000000"
+            },
+            "qtyScaled": "4106053400"
+          },
+          "sell_fee_totals": [
+            {
+              "amountE18": {
+                "lo": "700164225768000000"
+              },
+              "qtyScaled": "4106053400"
+            }
+          ],
+          "buy_attempts": 1,
+          "sell_attempts": 1,
+          "buy_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.62,
+              "order_id": "12323849682160029290",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4106053400",
+              "wait_ms": 42051,
+              "avg_price_ticks": "42620000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "699999983632000000"
+                },
+                "qtyScaled": "4106053400"
+              }
+            }
+          ],
+          "sell_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.63,
+              "order_id": "15934179935931462754",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4106053400",
+              "wait_ms": 5596,
+              "avg_price_ticks": "42630000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "700164225768000000"
+                },
+                "qtyScaled": "4106053400"
+              }
+            }
+          ]
+        },
+        {
+          "round": 14,
+          "buy_order_id": "10537133041563086482",
+          "sell_order_ids": [
+            "18190862825441789086"
+          ],
+          "buy_price": 42.62,
+          "sell_price": 42.63,
+          "qty": 41.060534,
+          "buy_notional": 1749.9999590799998,
+          "sell_notional": 1750.41056442,
+          "buy_ms": 16379,
+          "sell_ms": 26815,
+          "round_ms": 43194,
+          "buy_partial": false,
+          "buy_fee_total": {
+            "amountE18": {
+              "lo": "699999983632000000"
+            },
+            "qtyScaled": "4106053400"
+          },
+          "sell_fee_totals": [
+            {
+              "amountE18": {
+                "lo": "700164225768000000"
+              },
+              "qtyScaled": "4106053400"
+            }
+          ],
+          "buy_attempts": 1,
+          "sell_attempts": 1,
+          "buy_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.62,
+              "order_id": "10537133041563086482",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4106053400",
+              "wait_ms": 15898,
+              "avg_price_ticks": "42620000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "699999983632000000"
+                },
+                "qtyScaled": "4106053400"
+              }
+            }
+          ],
+          "sell_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.63,
+              "order_id": "18190862825441789086",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4106053400",
+              "wait_ms": 26330,
+              "avg_price_ticks": "42630000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "700164225768000000"
+                },
+                "qtyScaled": "4106053400"
+              }
+            }
+          ]
+        },
+        {
+          "round": 15,
+          "buy_order_id": "5966619364701834555",
+          "sell_order_ids": [
+            "5892833102480357769"
+          ],
+          "buy_price": 42.65,
+          "sell_price": 42.64,
+          "qty": 41.031652,
+          "buy_notional": 1749.9999578,
+          "sell_notional": 1749.58964128,
+          "buy_ms": 69620,
+          "sell_ms": 74801,
+          "round_ms": 144421,
+          "buy_partial": false,
+          "buy_fee_total": {
+            "amountE18": {
+              "lo": "699999983120000000"
+            },
+            "qtyScaled": "4103165200"
+          },
+          "sell_fee_totals": [
+            {
+              "amountE18": {
+                "lo": "699835856512000000"
+              },
+              "qtyScaled": "4103165200"
+            }
+          ],
+          "buy_attempts": 2,
+          "sell_attempts": 2,
+          "buy_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.62,
+              "order_id": "14161958734396295648",
+              "state": "timeout",
+              "status": "WORKING",
+              "cum_qty_scaled": "0",
+              "wait_ms": 62800,
+              "avg_price_ticks": null,
+              "fee_total": {
+                "amountE18": {}
+              },
+              "cancel_status": 200,
+              "after_cancel_state": "terminal",
+              "after_cancel_cum": "0"
+            },
+            {
+              "attempt": 2,
+              "price": 42.65,
+              "order_id": "5966619364701834555",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4103165200",
+              "wait_ms": 5442,
+              "avg_price_ticks": "42650000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "699999983120000000"
+                },
+                "qtyScaled": "4103165200"
+              }
+            }
+          ],
+          "sell_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.66,
+              "order_id": "17722572297777049361",
+              "state": "timeout",
+              "status": "WORKING",
+              "cum_qty_scaled": "0",
+              "wait_ms": 62748,
+              "avg_price_ticks": null,
+              "fee_total": {
+                "amountE18": {}
+              },
+              "cancel_status": 200,
+              "after_cancel_state": "terminal",
+              "after_cancel_cum": "0"
+            },
+            {
+              "attempt": 2,
+              "price": 42.64,
+              "order_id": "5892833102480357769",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4103165200",
+              "wait_ms": 10690,
+              "avg_price_ticks": "42640000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "699835856512000000"
+                },
+                "qtyScaled": "4103165200"
+              }
+            }
+          ]
+        },
+        {
+          "round": 16,
+          "buy_order_id": "11914625089046062163",
+          "sell_order_ids": [
+            "8593226517049897604"
+          ],
+          "buy_price": 42.64,
+          "sell_price": 42.65,
+          "qty": 41.041275,
+          "buy_notional": 1749.999966,
+          "sell_notional": 1750.4103787499998,
+          "buy_ms": 80447,
+          "sell_ms": 70188,
+          "round_ms": 150635,
+          "buy_partial": false,
+          "buy_fee_total": {
+            "amountE18": {}
+          },
+          "sell_fee_totals": [
+            {
+              "amountE18": {
+                "lo": "700164151500000000"
+              },
+              "qtyScaled": "4104127500"
+            }
+          ],
+          "buy_attempts": 2,
+          "sell_attempts": 2,
+          "buy_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.63,
+              "order_id": "11040795865591075756",
+              "state": "timeout",
+              "status": "WORKING",
+              "cum_qty_scaled": "0",
+              "wait_ms": 62884,
+              "avg_price_ticks": null,
+              "fee_total": {
+                "amountE18": {}
+              },
+              "cancel_status": 200,
+              "after_cancel_state": "terminal",
+              "after_cancel_cum": "0"
+            },
+            {
+              "attempt": 2,
+              "price": 42.64,
+              "order_id": "11914625089046062163",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4104127500",
+              "wait_ms": 16182,
+              "avg_price_ticks": "42640000000",
+              "fee_total": {
+                "amountE18": {}
+              }
+            }
+          ],
+          "sell_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.67,
+              "order_id": "2982707467189734160",
+              "state": "timeout",
+              "status": "WORKING",
+              "cum_qty_scaled": "0",
+              "wait_ms": 63230,
+              "avg_price_ticks": null,
+              "fee_total": {
+                "amountE18": {}
+              },
+              "cancel_status": 200,
+              "after_cancel_state": "terminal",
+              "after_cancel_cum": "0"
+            },
+            {
+              "attempt": 2,
+              "price": 42.65,
+              "order_id": "8593226517049897604",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4104127500",
+              "wait_ms": 5555,
+              "avg_price_ticks": "42650000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "700164151500000000"
+                },
+                "qtyScaled": "4104127500"
+              }
+            }
+          ]
+        },
+        {
+          "round": 17,
+          "buy_order_id": "10858802765521857922",
+          "sell_order_ids": [
+            "6847892114420820204"
+          ],
+          "buy_price": 42.64,
+          "sell_price": 42.65,
+          "qty": 41.041275,
+          "buy_notional": 1749.999966,
+          "sell_notional": 1750.4103787499998,
+          "buy_ms": 5911,
+          "sell_ms": 5960,
+          "round_ms": 11871,
+          "buy_partial": false,
+          "buy_fee_total": {
+            "amountE18": {
+              "lo": "699999986400000000"
+            },
+            "qtyScaled": "4104127500"
+          },
+          "sell_fee_totals": [
+            {
+              "amountE18": {
+                "lo": "700164151500000000"
+              },
+              "qtyScaled": "4104127500"
+            }
+          ],
+          "buy_attempts": 1,
+          "sell_attempts": 1,
+          "buy_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.64,
+              "order_id": "10858802765521857922",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4104127500",
+              "wait_ms": 5450,
+              "avg_price_ticks": "42640000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "699999986400000000"
+                },
+                "qtyScaled": "4104127500"
+              }
+            }
+          ],
+          "sell_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.65,
+              "order_id": "6847892114420820204",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4104127500",
+              "wait_ms": 5467,
+              "avg_price_ticks": "42650000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "700164151500000000"
+                },
+                "qtyScaled": "4104127500"
+              }
+            }
+          ]
+        },
+        {
+          "round": 18,
+          "buy_order_id": "1225831380519844488",
+          "sell_order_ids": [
+            "8934118722595113305"
+          ],
+          "buy_price": 42.63,
+          "sell_price": 42.64,
+          "qty": 41.050903,
+          "buy_notional": 1749.99999489,
+          "sell_notional": 1750.4105039199999,
+          "buy_ms": 22008,
+          "sell_ms": 8406,
+          "round_ms": 30414,
+          "buy_partial": false,
+          "buy_fee_total": {
+            "amountE18": {
+              "lo": "699999997956000000"
+            },
+            "qtyScaled": "4105090300"
+          },
+          "sell_fee_totals": [
+            {
+              "amountE18": {
+                "lo": "700164201568000000"
+              },
+              "qtyScaled": "4105090300"
+            }
+          ],
+          "buy_attempts": 1,
+          "sell_attempts": 1,
+          "buy_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.63,
+              "order_id": "1225831380519844488",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4105090300",
+              "wait_ms": 21535,
+              "avg_price_ticks": "42630000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "699999997956000000"
+                },
+                "qtyScaled": "4105090300"
+              }
+            }
+          ],
+          "sell_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.64,
+              "order_id": "8934118722595113305",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4105090300",
+              "wait_ms": 7936,
+              "avg_price_ticks": "42640000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "700164201568000000"
+                },
+                "qtyScaled": "4105090300"
+              }
+            }
+          ]
+        },
+        {
+          "round": 19,
+          "buy_order_id": "7395379280303285918",
+          "sell_order_ids": [
+            "17881863470898608925"
+          ],
+          "buy_price": 42.63,
+          "sell_price": 42.64,
+          "qty": 41.050903,
+          "buy_notional": 1749.99999489,
+          "sell_notional": 1750.4105039199999,
+          "buy_ms": 22483,
+          "sell_ms": 17367,
+          "round_ms": 39850,
+          "buy_partial": false,
+          "buy_fee_total": {
+            "amountE18": {
+              "lo": "699999997956000000"
+            },
+            "qtyScaled": "4105090300"
+          },
+          "sell_fee_totals": [
+            {
+              "amountE18": {
+                "lo": "700164201568000000"
+              },
+              "qtyScaled": "4105090300"
+            }
+          ],
+          "buy_attempts": 1,
+          "sell_attempts": 1,
+          "buy_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.63,
+              "order_id": "7395379280303285918",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4105090300",
+              "wait_ms": 22003,
+              "avg_price_ticks": "42630000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "699999997956000000"
+                },
+                "qtyScaled": "4105090300"
+              }
+            }
+          ],
+          "sell_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.64,
+              "order_id": "17881863470898608925",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4105090300",
+              "wait_ms": 16888,
+              "avg_price_ticks": "42640000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "700164201568000000"
+                },
+                "qtyScaled": "4105090300"
+              }
+            }
+          ]
+        },
+        {
+          "round": 20,
+          "buy_order_id": "3318403449727165811",
+          "sell_order_ids": [
+            "2494672593648656220"
+          ],
+          "buy_price": 42.63,
+          "sell_price": 42.64,
+          "qty": 41.050903,
+          "buy_notional": 1749.99999489,
+          "sell_notional": 1750.4105039199999,
+          "buy_ms": 6086,
+          "sell_ms": 22341,
+          "round_ms": 28427,
+          "buy_partial": false,
+          "buy_fee_total": {
+            "amountE18": {
+              "lo": "699999997956000000"
+            },
+            "qtyScaled": "4105090300"
+          },
+          "sell_fee_totals": [
+            {
+              "amountE18": {
+                "lo": "700164201568000000"
+              },
+              "qtyScaled": "4105090300"
+            }
+          ],
+          "buy_attempts": 1,
+          "sell_attempts": 1,
+          "buy_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.63,
+              "order_id": "3318403449727165811",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4105090300",
+              "wait_ms": 5631,
+              "avg_price_ticks": "42630000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "699999997956000000"
+                },
+                "qtyScaled": "4105090300"
+              }
+            }
+          ],
+          "sell_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.64,
+              "order_id": "2494672593648656220",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4105090300",
+              "wait_ms": 21832,
+              "avg_price_ticks": "42640000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "700164201568000000"
+                },
+                "qtyScaled": "4105090300"
+              }
+            }
+          ]
+        },
+        {
+          "round": 21,
+          "buy_order_id": "5931942945947006375",
+          "sell_order_ids": [
+            "2928759691156369218"
+          ],
+          "buy_price": 42.62,
+          "sell_price": 42.63,
+          "qty": 41.060534,
+          "buy_notional": 1749.9999590799998,
+          "sell_notional": 1750.41056442,
+          "buy_ms": 32447,
+          "sell_ms": 5918,
+          "round_ms": 38365,
+          "buy_partial": false,
+          "buy_fee_total": {
+            "amountE18": {
+              "lo": "699999983632000000"
+            },
+            "qtyScaled": "4106053400"
+          },
+          "sell_fee_totals": [
+            {
+              "amountE18": {
+                "lo": "700164225768000000"
+              },
+              "qtyScaled": "4106053400"
+            }
+          ],
+          "buy_attempts": 1,
+          "sell_attempts": 1,
+          "buy_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.62,
+              "order_id": "5931942945947006375",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4106053400",
+              "wait_ms": 31982,
+              "avg_price_ticks": "42620000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "699999983632000000"
+                },
+                "qtyScaled": "4106053400"
+              }
+            }
+          ],
+          "sell_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.63,
+              "order_id": "2928759691156369218",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4106053400",
+              "wait_ms": 5466,
+              "avg_price_ticks": "42630000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "700164225768000000"
+                },
+                "qtyScaled": "4106053400"
+              }
+            }
+          ]
+        },
+        {
+          "round": 22,
+          "buy_order_id": "5935466601888388045",
+          "sell_order_ids": [
+            "7233804038385707027"
+          ],
+          "buy_price": 42.63,
+          "sell_price": 42.62,
+          "qty": 41.050903,
+          "buy_notional": 1749.99999489,
+          "sell_notional": 1749.5894858599997,
+          "buy_ms": 7187,
+          "sell_ms": 77345,
+          "round_ms": 84532,
+          "buy_partial": false,
+          "buy_fee_total": {
+            "amountE18": {
+              "lo": "699999997956000000"
+            },
+            "qtyScaled": "4105090300"
+          },
+          "sell_fee_totals": [
+            {
+              "amountE18": {
+                "lo": "699835794344000000"
+              },
+              "qtyScaled": "4105090300"
+            }
+          ],
+          "buy_attempts": 1,
+          "sell_attempts": 2,
+          "buy_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.63,
+              "order_id": "5935466601888388045",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4105090300",
+              "wait_ms": 6723,
+              "avg_price_ticks": "42630000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "699999997956000000"
+                },
+                "qtyScaled": "4105090300"
+              }
+            }
+          ],
+          "sell_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.64,
+              "order_id": "6515796242060591622",
+              "state": "timeout",
+              "status": "WORKING",
+              "cum_qty_scaled": "0",
+              "wait_ms": 60124,
+              "avg_price_ticks": null,
+              "fee_total": {
+                "amountE18": {}
+              },
+              "cancel_status": 200,
+              "after_cancel_state": "terminal",
+              "after_cancel_cum": "0"
+            },
+            {
+              "attempt": 2,
+              "price": 42.62,
+              "order_id": "7233804038385707027",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4105090300",
+              "wait_ms": 15877,
+              "avg_price_ticks": "42620000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "699835794344000000"
+                },
+                "qtyScaled": "4105090300"
+              }
+            }
+          ]
+        },
+        {
+          "round": 23,
+          "buy_order_id": "6692711709278199006",
+          "sell_order_ids": [
+            "3252327758276200856"
+          ],
+          "buy_price": 42.62,
+          "sell_price": 42.64,
+          "qty": 41.060534,
+          "buy_notional": 1749.9999590799998,
+          "sell_notional": 1750.82116976,
+          "buy_ms": 6004,
+          "sell_ms": 5914,
+          "round_ms": 11918,
+          "buy_partial": false,
+          "buy_fee_total": {
+            "amountE18": {
+              "lo": "699999983632000000"
+            },
+            "qtyScaled": "4106053400"
+          },
+          "sell_fee_totals": [
+            {
+              "amountE18": {
+                "lo": "700328467904000000"
+              },
+              "qtyScaled": "4106053400"
+            }
+          ],
+          "buy_attempts": 1,
+          "sell_attempts": 1,
+          "buy_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.62,
+              "order_id": "6692711709278199006",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4106053400",
+              "wait_ms": 5532,
+              "avg_price_ticks": "42620000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "699999983632000000"
+                },
+                "qtyScaled": "4106053400"
+              }
+            }
+          ],
+          "sell_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.64,
+              "order_id": "3252327758276200856",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4106053400",
+              "wait_ms": 5460,
+              "avg_price_ticks": "42640000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "700328467904000000"
+                },
+                "qtyScaled": "4106053400"
+              }
+            }
+          ]
+        },
+        {
+          "round": 24,
+          "buy_order_id": "10375531755564085869",
+          "sell_order_ids": [
+            "5150029033322530996"
+          ],
+          "buy_price": 42.63,
+          "sell_price": 42.64,
+          "qty": 41.050903,
+          "buy_notional": 1749.99999489,
+          "sell_notional": 1750.4105039199999,
+          "buy_ms": 5903,
+          "sell_ms": 11125,
+          "round_ms": 17028,
+          "buy_partial": false,
+          "buy_fee_total": {
+            "amountE18": {
+              "lo": "699999997956000000"
+            },
+            "qtyScaled": "4105090300"
+          },
+          "sell_fee_totals": [
+            {
+              "amountE18": {
+                "lo": "700164201568000000"
+              },
+              "qtyScaled": "4105090300"
+            }
+          ],
+          "buy_attempts": 1,
+          "sell_attempts": 1,
+          "buy_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.63,
+              "order_id": "10375531755564085869",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4105090300",
+              "wait_ms": 5441,
+              "avg_price_ticks": "42630000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "699999997956000000"
+                },
+                "qtyScaled": "4105090300"
+              }
+            }
+          ],
+          "sell_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.64,
+              "order_id": "5150029033322530996",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4105090300",
+              "wait_ms": 10667,
+              "avg_price_ticks": "42640000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "700164201568000000"
+                },
+                "qtyScaled": "4105090300"
+              }
+            }
+          ]
+        },
+        {
+          "round": 25,
+          "buy_order_id": "14263228108291133223",
+          "sell_order_ids": [
+            "12547476442937287132"
+          ],
+          "buy_price": 42.63,
+          "sell_price": 42.65,
+          "qty": 41.050903,
+          "buy_notional": 1749.99999489,
+          "sell_notional": 1750.8210129499998,
+          "buy_ms": 18950,
+          "sell_ms": 66553,
+          "round_ms": 85503,
+          "buy_partial": false,
+          "buy_fee_total": {
+            "amountE18": {
+              "lo": "699999997956000000"
+            },
+            "qtyScaled": "4105090300"
+          },
+          "sell_fee_totals": [
+            {
+              "amountE18": {
+                "lo": "700328405180000000"
+              },
+              "qtyScaled": "4105090300"
+            }
+          ],
+          "buy_attempts": 1,
+          "sell_attempts": 1,
+          "buy_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.63,
+              "order_id": "14263228108291133223",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4105090300",
+              "wait_ms": 18465,
+              "avg_price_ticks": "42630000000",
+              "fee_total": {
+                "amountE18": {
+                  "lo": "699999997956000000"
+                },
+                "qtyScaled": "4105090300"
+              }
+            }
+          ],
+          "sell_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.65,
+              "order_id": "12547476442937287132",
+              "state": "timeout",
+              "status": "WORKING",
+              "cum_qty_scaled": "0",
+              "wait_ms": 63914,
+              "avg_price_ticks": null,
+              "fee_total": {
+                "amountE18": {
+                  "lo": "638985387860000000"
+                },
+                "qtyScaled": "3745518100"
+              },
+              "cancel_status": 400,
+              "after_cancel_state": "filled",
+              "after_cancel_cum": "4105090300"
+            }
+          ]
+        },
+        {
+          "round": 26,
+          "buy_order_id": "9695132415069142593",
+          "sell_order_ids": [
+            "14124022749544850910"
+          ],
+          "buy_price": 42.64,
+          "sell_price": 42.68,
+          "qty": 41.041275,
+          "buy_notional": 1749.999966,
+          "sell_notional": 762.87934932,
+          "buy_ms": 54804,
+          "sell_ms": 81848,
+          "round_ms": 141792,
+          "buy_partial": false,
+          "buy_fee_total": {
+            "amountE18": {}
+          },
+          "sell_fee_totals": [
+            {
+              "amountE18": {}
+            }
+          ],
+          "buy_attempts": 1,
+          "sell_attempts": 1,
+          "buy_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.64,
+              "order_id": "9695132415069142593",
+              "state": "filled",
+              "status": "FILLED",
+              "cum_qty_scaled": "4104127500",
+              "wait_ms": 54345,
+              "avg_price_ticks": "42640000000",
+              "fee_total": {
+                "amountE18": {}
+              }
+            }
+          ],
+          "sell_attempts_detail": [
+            {
+              "attempt": 1,
+              "price": 42.68,
+              "order_id": "14124022749544850910",
+              "state": "timeout",
+              "status": "WORKING",
+              "cum_qty_scaled": "1756407200",
+              "wait_ms": 71549,
+              "avg_price_ticks": "42680000000",
+              "fee_total": {
+                "amountE18": {}
+              },
+              "cancel_status": 200,
+              "after_cancel_state": "terminal",
+              "after_cancel_cum": "1787439900"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
