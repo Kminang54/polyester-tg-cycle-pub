@@ -275,7 +275,7 @@ async function doTrade(index, session, cfg) {
   // aman: fallback jual 90% aset klaim memberi ~$400-480 USDT, sisakan buffer ~$100+.
   // Saldo paper klaim ~$500/hari dan terakumulasi; uji dulu di W13.
   const d = Math.floor((Date.now() - Date.UTC(2026, 10, 27)) / 86400000);
-  const rounds = 12 + d; const buyUsd = 300 + 50 * d;
+  const rounds = 12 + d; const buyUsd = Math.max(100, Math.min(300 + 50 * d, Math.floor(usdt0 * 0.7 / 50) * 50)); // Deployment 4: buy daily dibatasi 70% saldo USDT agar tidak INSUFFICIENT_FUNDS sesudah reset
   const buyDebitScaled = String(Math.round(buyUsd * (10 ** cfg.ltc.quoteScale)));
   const legs = [];
   let volumeUsd = 0;
