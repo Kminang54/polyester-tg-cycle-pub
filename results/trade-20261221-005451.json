@@ -1,0 +1,43 @@
+{
+  "mode": "trade",
+  "ran_at": "2026-12-21T00:54:50.818Z",
+  "ok": 0,
+  "total": 5,
+  "results": {
+    "11": {
+      "index": 11,
+      "address": "0x2CD7aA528966645e9452FFefd01cEA9Cf1DE74B8",
+      "ok": false,
+      "step": "buy_retry",
+      "error": "order BUY tidak admissible: ERROR_CODE_INSUFFICIENT_FUNDS"
+    },
+    "12": {
+      "index": 12,
+      "address": "0x6Df8309c91A6fc8c8C896f4C5283c27a34cfcF5F",
+      "ok": false,
+      "step": "buy_retry",
+      "error": "order BUY tidak admissible: ERROR_CODE_INSUFFICIENT_FUNDS"
+    },
+    "13": {
+      "index": 13,
+      "address": "0x46Ff3dA55f292e5A4051b96518ccd8a66Cd255D5",
+      "ok": false,
+      "step": "buy_retry",
+      "error": "order BUY tidak admissible: ERROR_CODE_INSUFFICIENT_FUNDS"
+    },
+    "14": {
+      "index": 14,
+      "address": "0x4926a511B20ee9E65A694F19170196e4d9772f53",
+      "ok": false,
+      "step": "buy_retry",
+      "error": "order BUY tidak admissible: ERROR_CODE_INSUFFICIENT_FUNDS"
+    },
+    "15": {
+      "index": 15,
+      "address": "0x1c6677637f8951d4C4Cec76325Ec5641b7d668DE",
+      "ok": false,
+      "step": "buy_retry",
+      "error": "order BUY tidak admissible: ERROR_CODE_INSUFFICIENT_FUNDS"
+    }
+  }
+}
