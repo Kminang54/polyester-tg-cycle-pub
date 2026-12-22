@@ -1,0 +1,2248 @@
+{
+  "mode": "vip",
+  "ran_at": "2026-12-22T12:59:07.043Z",
+  "ok": 20,
+  "total": 20,
+  "results": {
+    "1": {
+      "index": 1,
+      "address": "0xd62E4085CA6785a5B2c5C82EDbdfaB99eeF90906",
+      "accountId": "acc_SVBtevdXJBT",
+      "ok": true,
+      "vip_status": 200,
+      "vip": {
+        "averageAop30dUsd": "112.928573189189175824",
+        "averageAopQuality": {
+          "status": "COMPLETE"
+        },
+        "effectiveFrom": "2026-12-21T20:00:00Z",
+        "evaluatedAt": "2026-12-22T12:05:19.396347Z",
+        "metricsAsOf": "2026-12-22T12:00:00Z",
+        "nextTierThresholds": {
+          "aopThresholdUsd": "250000.000000000000000000",
+          "tier": 3,
+          "volumeThresholdUsd": "1000000.000000000000000000"
+        },
+        "policyEffectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "settledVolume30dUsd": "896942.535703564571328561",
+        "settledVolumeQuality": {
+          "status": "COMPLETE"
+        },
+        "tier": 2,
+        "volumeTier": 2
+      },
+      "tiers_status": 200,
+      "tiers": {
+        "effectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "retentionThresholdBp": 9500,
+        "tiers": [
+          {
+            "makerFeeRatePercent": "0.100000000",
+            "takerFeeRatePercent": "0.150000000",
+            "volumeThresholdUsd": "0.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "50000.000000000000000000",
+            "makerFeeRatePercent": "0.080000000",
+            "takerFeeRatePercent": "0.135000000",
+            "tier": 1,
+            "volumeThresholdUsd": "100000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000.000000000000000000",
+            "makerFeeRatePercent": "0.065000000",
+            "takerFeeRatePercent": "0.120000000",
+            "tier": 2,
+            "volumeThresholdUsd": "500000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "250000.000000000000000000",
+            "makerFeeRatePercent": "0.050000000",
+            "takerFeeRatePercent": "0.105000000",
+            "tier": 3,
+            "volumeThresholdUsd": "1000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "500000.000000000000000000",
+            "makerFeeRatePercent": "0.040000000",
+            "takerFeeRatePercent": "0.090000000",
+            "tier": 4,
+            "volumeThresholdUsd": "5000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "1000000.000000000000000000",
+            "makerFeeRatePercent": "0.030000000",
+            "takerFeeRatePercent": "0.080000000",
+            "tier": 5,
+            "volumeThresholdUsd": "10000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "2500000.000000000000000000",
+            "makerFeeRatePercent": "0.020000000",
+            "takerFeeRatePercent": "0.070000000",
+            "tier": 6,
+            "volumeThresholdUsd": "25000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "5000000.000000000000000000",
+            "makerFeeRatePercent": "0.015000000",
+            "takerFeeRatePercent": "0.060000000",
+            "tier": 7,
+            "volumeThresholdUsd": "50000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "10000000.000000000000000000",
+            "makerFeeRatePercent": "0.012500000",
+            "takerFeeRatePercent": "0.055000000",
+            "tier": 8,
+            "volumeThresholdUsd": "100000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "25000000.000000000000000000",
+            "makerFeeRatePercent": "0.010000000",
+            "takerFeeRatePercent": "0.050000000",
+            "tier": 9,
+            "volumeThresholdUsd": "250000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000000.000000000000000000",
+            "makerFeeRatePercent": "0.005000000",
+            "takerFeeRatePercent": "0.045000000",
+            "tier": 10,
+            "volumeThresholdUsd": "500000000.000000000000000000"
+          }
+        ]
+      }
+    },
+    "2": {
+      "index": 2,
+      "address": "0x0a5D5cc5D62415deF8393ca07c8aab3DeBE3bb07",
+      "accountId": "acc_DyFnq6MJGuR",
+      "ok": true,
+      "vip_status": 200,
+      "vip": {
+        "averageAop30dUsd": "113.033383610738817889",
+        "averageAopQuality": {
+          "status": "COMPLETE"
+        },
+        "effectiveFrom": "2026-12-21T17:00:00Z",
+        "evaluatedAt": "2026-12-22T12:05:19.396347Z",
+        "metricsAsOf": "2026-12-22T12:00:00Z",
+        "nextTierThresholds": {
+          "aopThresholdUsd": "250000.000000000000000000",
+          "tier": 3,
+          "volumeThresholdUsd": "1000000.000000000000000000"
+        },
+        "policyEffectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "settledVolume30dUsd": "635385.945915372592811185",
+        "settledVolumeQuality": {
+          "status": "COMPLETE"
+        },
+        "tier": 2,
+        "volumeTier": 2
+      },
+      "tiers_status": 200,
+      "tiers": {
+        "effectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "retentionThresholdBp": 9500,
+        "tiers": [
+          {
+            "makerFeeRatePercent": "0.100000000",
+            "takerFeeRatePercent": "0.150000000",
+            "volumeThresholdUsd": "0.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "50000.000000000000000000",
+            "makerFeeRatePercent": "0.080000000",
+            "takerFeeRatePercent": "0.135000000",
+            "tier": 1,
+            "volumeThresholdUsd": "100000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000.000000000000000000",
+            "makerFeeRatePercent": "0.065000000",
+            "takerFeeRatePercent": "0.120000000",
+            "tier": 2,
+            "volumeThresholdUsd": "500000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "250000.000000000000000000",
+            "makerFeeRatePercent": "0.050000000",
+            "takerFeeRatePercent": "0.105000000",
+            "tier": 3,
+            "volumeThresholdUsd": "1000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "500000.000000000000000000",
+            "makerFeeRatePercent": "0.040000000",
+            "takerFeeRatePercent": "0.090000000",
+            "tier": 4,
+            "volumeThresholdUsd": "5000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "1000000.000000000000000000",
+            "makerFeeRatePercent": "0.030000000",
+            "takerFeeRatePercent": "0.080000000",
+            "tier": 5,
+            "volumeThresholdUsd": "10000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "2500000.000000000000000000",
+            "makerFeeRatePercent": "0.020000000",
+            "takerFeeRatePercent": "0.070000000",
+            "tier": 6,
+            "volumeThresholdUsd": "25000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "5000000.000000000000000000",
+            "makerFeeRatePercent": "0.015000000",
+            "takerFeeRatePercent": "0.060000000",
+            "tier": 7,
+            "volumeThresholdUsd": "50000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "10000000.000000000000000000",
+            "makerFeeRatePercent": "0.012500000",
+            "takerFeeRatePercent": "0.055000000",
+            "tier": 8,
+            "volumeThresholdUsd": "100000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "25000000.000000000000000000",
+            "makerFeeRatePercent": "0.010000000",
+            "takerFeeRatePercent": "0.050000000",
+            "tier": 9,
+            "volumeThresholdUsd": "250000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000000.000000000000000000",
+            "makerFeeRatePercent": "0.005000000",
+            "takerFeeRatePercent": "0.045000000",
+            "tier": 10,
+            "volumeThresholdUsd": "500000000.000000000000000000"
+          }
+        ]
+      }
+    },
+    "3": {
+      "index": 3,
+      "address": "0x2286380fD2C480c6d04b2401877b0fFF14f31E93",
+      "accountId": "acc_FM1JyhMUncv",
+      "ok": true,
+      "vip_status": 200,
+      "vip": {
+        "averageAop30dUsd": "115.560890191830430316",
+        "averageAopQuality": {
+          "status": "COMPLETE"
+        },
+        "effectiveFrom": "2026-12-22T03:00:00Z",
+        "evaluatedAt": "2026-12-22T12:05:19.396347Z",
+        "metricsAsOf": "2026-12-22T12:00:00Z",
+        "nextTierThresholds": {
+          "aopThresholdUsd": "250000.000000000000000000",
+          "tier": 3,
+          "volumeThresholdUsd": "1000000.000000000000000000"
+        },
+        "policyEffectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "settledVolume30dUsd": "791483.508607348641215461",
+        "settledVolumeQuality": {
+          "status": "COMPLETE"
+        },
+        "tier": 2,
+        "volumeTier": 2
+      },
+      "tiers_status": 200,
+      "tiers": {
+        "effectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "retentionThresholdBp": 9500,
+        "tiers": [
+          {
+            "makerFeeRatePercent": "0.100000000",
+            "takerFeeRatePercent": "0.150000000",
+            "volumeThresholdUsd": "0.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "50000.000000000000000000",
+            "makerFeeRatePercent": "0.080000000",
+            "takerFeeRatePercent": "0.135000000",
+            "tier": 1,
+            "volumeThresholdUsd": "100000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000.000000000000000000",
+            "makerFeeRatePercent": "0.065000000",
+            "takerFeeRatePercent": "0.120000000",
+            "tier": 2,
+            "volumeThresholdUsd": "500000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "250000.000000000000000000",
+            "makerFeeRatePercent": "0.050000000",
+            "takerFeeRatePercent": "0.105000000",
+            "tier": 3,
+            "volumeThresholdUsd": "1000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "500000.000000000000000000",
+            "makerFeeRatePercent": "0.040000000",
+            "takerFeeRatePercent": "0.090000000",
+            "tier": 4,
+            "volumeThresholdUsd": "5000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "1000000.000000000000000000",
+            "makerFeeRatePercent": "0.030000000",
+            "takerFeeRatePercent": "0.080000000",
+            "tier": 5,
+            "volumeThresholdUsd": "10000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "2500000.000000000000000000",
+            "makerFeeRatePercent": "0.020000000",
+            "takerFeeRatePercent": "0.070000000",
+            "tier": 6,
+            "volumeThresholdUsd": "25000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "5000000.000000000000000000",
+            "makerFeeRatePercent": "0.015000000",
+            "takerFeeRatePercent": "0.060000000",
+            "tier": 7,
+            "volumeThresholdUsd": "50000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "10000000.000000000000000000",
+            "makerFeeRatePercent": "0.012500000",
+            "takerFeeRatePercent": "0.055000000",
+            "tier": 8,
+            "volumeThresholdUsd": "100000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "25000000.000000000000000000",
+            "makerFeeRatePercent": "0.010000000",
+            "takerFeeRatePercent": "0.050000000",
+            "tier": 9,
+            "volumeThresholdUsd": "250000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000000.000000000000000000",
+            "makerFeeRatePercent": "0.005000000",
+            "takerFeeRatePercent": "0.045000000",
+            "tier": 10,
+            "volumeThresholdUsd": "500000000.000000000000000000"
+          }
+        ]
+      }
+    },
+    "4": {
+      "index": 4,
+      "address": "0x3b3Fa29CBcC9C70EB5A513d90CCD902FF47Ad754",
+      "accountId": "acc_Sv5FL5gT41x",
+      "ok": true,
+      "vip_status": 200,
+      "vip": {
+        "averageAop30dUsd": "112.899508542241373380",
+        "averageAopQuality": {
+          "status": "COMPLETE"
+        },
+        "effectiveFrom": "2026-12-21T15:00:00Z",
+        "evaluatedAt": "2026-12-22T12:05:19.396347Z",
+        "metricsAsOf": "2026-12-22T12:00:00Z",
+        "nextTierThresholds": {
+          "aopThresholdUsd": "250000.000000000000000000",
+          "tier": 3,
+          "volumeThresholdUsd": "1000000.000000000000000000"
+        },
+        "policyEffectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "settledVolume30dUsd": "647052.039148726240446010",
+        "settledVolumeQuality": {
+          "status": "COMPLETE"
+        },
+        "tier": 2,
+        "volumeTier": 2
+      },
+      "tiers_status": 200,
+      "tiers": {
+        "effectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "retentionThresholdBp": 9500,
+        "tiers": [
+          {
+            "makerFeeRatePercent": "0.100000000",
+            "takerFeeRatePercent": "0.150000000",
+            "volumeThresholdUsd": "0.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "50000.000000000000000000",
+            "makerFeeRatePercent": "0.080000000",
+            "takerFeeRatePercent": "0.135000000",
+            "tier": 1,
+            "volumeThresholdUsd": "100000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000.000000000000000000",
+            "makerFeeRatePercent": "0.065000000",
+            "takerFeeRatePercent": "0.120000000",
+            "tier": 2,
+            "volumeThresholdUsd": "500000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "250000.000000000000000000",
+            "makerFeeRatePercent": "0.050000000",
+            "takerFeeRatePercent": "0.105000000",
+            "tier": 3,
+            "volumeThresholdUsd": "1000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "500000.000000000000000000",
+            "makerFeeRatePercent": "0.040000000",
+            "takerFeeRatePercent": "0.090000000",
+            "tier": 4,
+            "volumeThresholdUsd": "5000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "1000000.000000000000000000",
+            "makerFeeRatePercent": "0.030000000",
+            "takerFeeRatePercent": "0.080000000",
+            "tier": 5,
+            "volumeThresholdUsd": "10000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "2500000.000000000000000000",
+            "makerFeeRatePercent": "0.020000000",
+            "takerFeeRatePercent": "0.070000000",
+            "tier": 6,
+            "volumeThresholdUsd": "25000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "5000000.000000000000000000",
+            "makerFeeRatePercent": "0.015000000",
+            "takerFeeRatePercent": "0.060000000",
+            "tier": 7,
+            "volumeThresholdUsd": "50000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "10000000.000000000000000000",
+            "makerFeeRatePercent": "0.012500000",
+            "takerFeeRatePercent": "0.055000000",
+            "tier": 8,
+            "volumeThresholdUsd": "100000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "25000000.000000000000000000",
+            "makerFeeRatePercent": "0.010000000",
+            "takerFeeRatePercent": "0.050000000",
+            "tier": 9,
+            "volumeThresholdUsd": "250000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000000.000000000000000000",
+            "makerFeeRatePercent": "0.005000000",
+            "takerFeeRatePercent": "0.045000000",
+            "tier": 10,
+            "volumeThresholdUsd": "500000000.000000000000000000"
+          }
+        ]
+      }
+    },
+    "5": {
+      "index": 5,
+      "address": "0xe04fA3033b71867dFCc4B1B26bDbD657A5F89Bc0",
+      "accountId": "acc_LNT71HND5BG",
+      "ok": true,
+      "vip_status": 200,
+      "vip": {
+        "averageAop30dUsd": "114.069256987618209970",
+        "averageAopQuality": {
+          "status": "COMPLETE"
+        },
+        "effectiveFrom": "2026-12-21T20:00:00Z",
+        "evaluatedAt": "2026-12-22T12:05:19.396347Z",
+        "metricsAsOf": "2026-12-22T12:00:00Z",
+        "nextTierThresholds": {
+          "aopThresholdUsd": "250000.000000000000000000",
+          "tier": 3,
+          "volumeThresholdUsd": "1000000.000000000000000000"
+        },
+        "policyEffectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "settledVolume30dUsd": "634665.332944702532129281",
+        "settledVolumeQuality": {
+          "status": "COMPLETE"
+        },
+        "tier": 2,
+        "volumeTier": 2
+      },
+      "tiers_status": 200,
+      "tiers": {
+        "effectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "retentionThresholdBp": 9500,
+        "tiers": [
+          {
+            "makerFeeRatePercent": "0.100000000",
+            "takerFeeRatePercent": "0.150000000",
+            "volumeThresholdUsd": "0.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "50000.000000000000000000",
+            "makerFeeRatePercent": "0.080000000",
+            "takerFeeRatePercent": "0.135000000",
+            "tier": 1,
+            "volumeThresholdUsd": "100000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000.000000000000000000",
+            "makerFeeRatePercent": "0.065000000",
+            "takerFeeRatePercent": "0.120000000",
+            "tier": 2,
+            "volumeThresholdUsd": "500000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "250000.000000000000000000",
+            "makerFeeRatePercent": "0.050000000",
+            "takerFeeRatePercent": "0.105000000",
+            "tier": 3,
+            "volumeThresholdUsd": "1000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "500000.000000000000000000",
+            "makerFeeRatePercent": "0.040000000",
+            "takerFeeRatePercent": "0.090000000",
+            "tier": 4,
+            "volumeThresholdUsd": "5000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "1000000.000000000000000000",
+            "makerFeeRatePercent": "0.030000000",
+            "takerFeeRatePercent": "0.080000000",
+            "tier": 5,
+            "volumeThresholdUsd": "10000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "2500000.000000000000000000",
+            "makerFeeRatePercent": "0.020000000",
+            "takerFeeRatePercent": "0.070000000",
+            "tier": 6,
+            "volumeThresholdUsd": "25000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "5000000.000000000000000000",
+            "makerFeeRatePercent": "0.015000000",
+            "takerFeeRatePercent": "0.060000000",
+            "tier": 7,
+            "volumeThresholdUsd": "50000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "10000000.000000000000000000",
+            "makerFeeRatePercent": "0.012500000",
+            "takerFeeRatePercent": "0.055000000",
+            "tier": 8,
+            "volumeThresholdUsd": "100000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "25000000.000000000000000000",
+            "makerFeeRatePercent": "0.010000000",
+            "takerFeeRatePercent": "0.050000000",
+            "tier": 9,
+            "volumeThresholdUsd": "250000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000000.000000000000000000",
+            "makerFeeRatePercent": "0.005000000",
+            "takerFeeRatePercent": "0.045000000",
+            "tier": 10,
+            "volumeThresholdUsd": "500000000.000000000000000000"
+          }
+        ]
+      }
+    },
+    "6": {
+      "index": 6,
+      "address": "0xA5600c61b51713D7D24f88fCD16ea47fac670e4E",
+      "accountId": "acc_JjMc835SsEa",
+      "ok": true,
+      "vip_status": 200,
+      "vip": {
+        "averageAop30dUsd": "109.841873314207180790",
+        "averageAopQuality": {
+          "status": "COMPLETE"
+        },
+        "effectiveFrom": "2026-12-21T13:00:00Z",
+        "evaluatedAt": "2026-12-22T12:05:19.396347Z",
+        "metricsAsOf": "2026-12-22T12:00:00Z",
+        "nextTierThresholds": {
+          "aopThresholdUsd": "250000.000000000000000000",
+          "tier": 3,
+          "volumeThresholdUsd": "1000000.000000000000000000"
+        },
+        "policyEffectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "settledVolume30dUsd": "678051.640194771246730606",
+        "settledVolumeQuality": {
+          "status": "COMPLETE"
+        },
+        "tier": 2,
+        "volumeTier": 2
+      },
+      "tiers_status": 200,
+      "tiers": {
+        "effectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "retentionThresholdBp": 9500,
+        "tiers": [
+          {
+            "makerFeeRatePercent": "0.100000000",
+            "takerFeeRatePercent": "0.150000000",
+            "volumeThresholdUsd": "0.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "50000.000000000000000000",
+            "makerFeeRatePercent": "0.080000000",
+            "takerFeeRatePercent": "0.135000000",
+            "tier": 1,
+            "volumeThresholdUsd": "100000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000.000000000000000000",
+            "makerFeeRatePercent": "0.065000000",
+            "takerFeeRatePercent": "0.120000000",
+            "tier": 2,
+            "volumeThresholdUsd": "500000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "250000.000000000000000000",
+            "makerFeeRatePercent": "0.050000000",
+            "takerFeeRatePercent": "0.105000000",
+            "tier": 3,
+            "volumeThresholdUsd": "1000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "500000.000000000000000000",
+            "makerFeeRatePercent": "0.040000000",
+            "takerFeeRatePercent": "0.090000000",
+            "tier": 4,
+            "volumeThresholdUsd": "5000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "1000000.000000000000000000",
+            "makerFeeRatePercent": "0.030000000",
+            "takerFeeRatePercent": "0.080000000",
+            "tier": 5,
+            "volumeThresholdUsd": "10000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "2500000.000000000000000000",
+            "makerFeeRatePercent": "0.020000000",
+            "takerFeeRatePercent": "0.070000000",
+            "tier": 6,
+            "volumeThresholdUsd": "25000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "5000000.000000000000000000",
+            "makerFeeRatePercent": "0.015000000",
+            "takerFeeRatePercent": "0.060000000",
+            "tier": 7,
+            "volumeThresholdUsd": "50000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "10000000.000000000000000000",
+            "makerFeeRatePercent": "0.012500000",
+            "takerFeeRatePercent": "0.055000000",
+            "tier": 8,
+            "volumeThresholdUsd": "100000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "25000000.000000000000000000",
+            "makerFeeRatePercent": "0.010000000",
+            "takerFeeRatePercent": "0.050000000",
+            "tier": 9,
+            "volumeThresholdUsd": "250000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000000.000000000000000000",
+            "makerFeeRatePercent": "0.005000000",
+            "takerFeeRatePercent": "0.045000000",
+            "tier": 10,
+            "volumeThresholdUsd": "500000000.000000000000000000"
+          }
+        ]
+      }
+    },
+    "7": {
+      "index": 7,
+      "address": "0x69525c83E3D4C0b5492570120175dd0dfA670B2f",
+      "accountId": "acc_cC9kKUy1CKF",
+      "ok": true,
+      "vip_status": 200,
+      "vip": {
+        "averageAop30dUsd": "112.698454489358877284",
+        "averageAopQuality": {
+          "status": "COMPLETE"
+        },
+        "effectiveFrom": "2026-12-22T04:00:00Z",
+        "evaluatedAt": "2026-12-22T12:05:19.396347Z",
+        "metricsAsOf": "2026-12-22T12:00:00Z",
+        "nextTierThresholds": {
+          "aopThresholdUsd": "250000.000000000000000000",
+          "tier": 3,
+          "volumeThresholdUsd": "1000000.000000000000000000"
+        },
+        "policyEffectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "settledVolume30dUsd": "853254.184667503837506737",
+        "settledVolumeQuality": {
+          "status": "COMPLETE"
+        },
+        "tier": 2,
+        "volumeTier": 2
+      },
+      "tiers_status": 200,
+      "tiers": {
+        "effectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "retentionThresholdBp": 9500,
+        "tiers": [
+          {
+            "makerFeeRatePercent": "0.100000000",
+            "takerFeeRatePercent": "0.150000000",
+            "volumeThresholdUsd": "0.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "50000.000000000000000000",
+            "makerFeeRatePercent": "0.080000000",
+            "takerFeeRatePercent": "0.135000000",
+            "tier": 1,
+            "volumeThresholdUsd": "100000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000.000000000000000000",
+            "makerFeeRatePercent": "0.065000000",
+            "takerFeeRatePercent": "0.120000000",
+            "tier": 2,
+            "volumeThresholdUsd": "500000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "250000.000000000000000000",
+            "makerFeeRatePercent": "0.050000000",
+            "takerFeeRatePercent": "0.105000000",
+            "tier": 3,
+            "volumeThresholdUsd": "1000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "500000.000000000000000000",
+            "makerFeeRatePercent": "0.040000000",
+            "takerFeeRatePercent": "0.090000000",
+            "tier": 4,
+            "volumeThresholdUsd": "5000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "1000000.000000000000000000",
+            "makerFeeRatePercent": "0.030000000",
+            "takerFeeRatePercent": "0.080000000",
+            "tier": 5,
+            "volumeThresholdUsd": "10000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "2500000.000000000000000000",
+            "makerFeeRatePercent": "0.020000000",
+            "takerFeeRatePercent": "0.070000000",
+            "tier": 6,
+            "volumeThresholdUsd": "25000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "5000000.000000000000000000",
+            "makerFeeRatePercent": "0.015000000",
+            "takerFeeRatePercent": "0.060000000",
+            "tier": 7,
+            "volumeThresholdUsd": "50000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "10000000.000000000000000000",
+            "makerFeeRatePercent": "0.012500000",
+            "takerFeeRatePercent": "0.055000000",
+            "tier": 8,
+            "volumeThresholdUsd": "100000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "25000000.000000000000000000",
+            "makerFeeRatePercent": "0.010000000",
+            "takerFeeRatePercent": "0.050000000",
+            "tier": 9,
+            "volumeThresholdUsd": "250000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000000.000000000000000000",
+            "makerFeeRatePercent": "0.005000000",
+            "takerFeeRatePercent": "0.045000000",
+            "tier": 10,
+            "volumeThresholdUsd": "500000000.000000000000000000"
+          }
+        ]
+      }
+    },
+    "8": {
+      "index": 8,
+      "address": "0xdaf4b464755D2ebdFefCB1fF8F8163F11Aad7f68",
+      "accountId": "acc_EPk9cMQj7SN",
+      "ok": true,
+      "vip_status": 200,
+      "vip": {
+        "averageAop30dUsd": "112.672679305900257606",
+        "averageAopQuality": {
+          "status": "COMPLETE"
+        },
+        "effectiveFrom": "2026-12-22T01:00:00Z",
+        "evaluatedAt": "2026-12-22T12:05:19.396347Z",
+        "metricsAsOf": "2026-12-22T12:00:00Z",
+        "nextTierThresholds": {
+          "aopThresholdUsd": "250000.000000000000000000",
+          "tier": 3,
+          "volumeThresholdUsd": "1000000.000000000000000000"
+        },
+        "policyEffectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "settledVolume30dUsd": "746686.172626852089979096",
+        "settledVolumeQuality": {
+          "status": "COMPLETE"
+        },
+        "tier": 2,
+        "volumeTier": 2
+      },
+      "tiers_status": 200,
+      "tiers": {
+        "effectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "retentionThresholdBp": 9500,
+        "tiers": [
+          {
+            "makerFeeRatePercent": "0.100000000",
+            "takerFeeRatePercent": "0.150000000",
+            "volumeThresholdUsd": "0.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "50000.000000000000000000",
+            "makerFeeRatePercent": "0.080000000",
+            "takerFeeRatePercent": "0.135000000",
+            "tier": 1,
+            "volumeThresholdUsd": "100000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000.000000000000000000",
+            "makerFeeRatePercent": "0.065000000",
+            "takerFeeRatePercent": "0.120000000",
+            "tier": 2,
+            "volumeThresholdUsd": "500000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "250000.000000000000000000",
+            "makerFeeRatePercent": "0.050000000",
+            "takerFeeRatePercent": "0.105000000",
+            "tier": 3,
+            "volumeThresholdUsd": "1000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "500000.000000000000000000",
+            "makerFeeRatePercent": "0.040000000",
+            "takerFeeRatePercent": "0.090000000",
+            "tier": 4,
+            "volumeThresholdUsd": "5000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "1000000.000000000000000000",
+            "makerFeeRatePercent": "0.030000000",
+            "takerFeeRatePercent": "0.080000000",
+            "tier": 5,
+            "volumeThresholdUsd": "10000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "2500000.000000000000000000",
+            "makerFeeRatePercent": "0.020000000",
+            "takerFeeRatePercent": "0.070000000",
+            "tier": 6,
+            "volumeThresholdUsd": "25000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "5000000.000000000000000000",
+            "makerFeeRatePercent": "0.015000000",
+            "takerFeeRatePercent": "0.060000000",
+            "tier": 7,
+            "volumeThresholdUsd": "50000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "10000000.000000000000000000",
+            "makerFeeRatePercent": "0.012500000",
+            "takerFeeRatePercent": "0.055000000",
+            "tier": 8,
+            "volumeThresholdUsd": "100000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "25000000.000000000000000000",
+            "makerFeeRatePercent": "0.010000000",
+            "takerFeeRatePercent": "0.050000000",
+            "tier": 9,
+            "volumeThresholdUsd": "250000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000000.000000000000000000",
+            "makerFeeRatePercent": "0.005000000",
+            "takerFeeRatePercent": "0.045000000",
+            "tier": 10,
+            "volumeThresholdUsd": "500000000.000000000000000000"
+          }
+        ]
+      }
+    },
+    "9": {
+      "index": 9,
+      "address": "0x1eEb4e5ed193a3BF9B24CbFc24063e4193b82530",
+      "accountId": "acc_27J9tY1zSex",
+      "ok": true,
+      "vip_status": 200,
+      "vip": {
+        "averageAop30dUsd": "111.070324115845684641",
+        "averageAopQuality": {
+          "status": "COMPLETE"
+        },
+        "effectiveFrom": "2026-12-21T18:00:00Z",
+        "evaluatedAt": "2026-12-22T12:05:19.396347Z",
+        "metricsAsOf": "2026-12-22T12:00:00Z",
+        "nextTierThresholds": {
+          "aopThresholdUsd": "250000.000000000000000000",
+          "tier": 3,
+          "volumeThresholdUsd": "1000000.000000000000000000"
+        },
+        "policyEffectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "settledVolume30dUsd": "692402.891743420156392849",
+        "settledVolumeQuality": {
+          "status": "COMPLETE"
+        },
+        "tier": 2,
+        "volumeTier": 2
+      },
+      "tiers_status": 200,
+      "tiers": {
+        "effectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "retentionThresholdBp": 9500,
+        "tiers": [
+          {
+            "makerFeeRatePercent": "0.100000000",
+            "takerFeeRatePercent": "0.150000000",
+            "volumeThresholdUsd": "0.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "50000.000000000000000000",
+            "makerFeeRatePercent": "0.080000000",
+            "takerFeeRatePercent": "0.135000000",
+            "tier": 1,
+            "volumeThresholdUsd": "100000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000.000000000000000000",
+            "makerFeeRatePercent": "0.065000000",
+            "takerFeeRatePercent": "0.120000000",
+            "tier": 2,
+            "volumeThresholdUsd": "500000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "250000.000000000000000000",
+            "makerFeeRatePercent": "0.050000000",
+            "takerFeeRatePercent": "0.105000000",
+            "tier": 3,
+            "volumeThresholdUsd": "1000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "500000.000000000000000000",
+            "makerFeeRatePercent": "0.040000000",
+            "takerFeeRatePercent": "0.090000000",
+            "tier": 4,
+            "volumeThresholdUsd": "5000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "1000000.000000000000000000",
+            "makerFeeRatePercent": "0.030000000",
+            "takerFeeRatePercent": "0.080000000",
+            "tier": 5,
+            "volumeThresholdUsd": "10000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "2500000.000000000000000000",
+            "makerFeeRatePercent": "0.020000000",
+            "takerFeeRatePercent": "0.070000000",
+            "tier": 6,
+            "volumeThresholdUsd": "25000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "5000000.000000000000000000",
+            "makerFeeRatePercent": "0.015000000",
+            "takerFeeRatePercent": "0.060000000",
+            "tier": 7,
+            "volumeThresholdUsd": "50000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "10000000.000000000000000000",
+            "makerFeeRatePercent": "0.012500000",
+            "takerFeeRatePercent": "0.055000000",
+            "tier": 8,
+            "volumeThresholdUsd": "100000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "25000000.000000000000000000",
+            "makerFeeRatePercent": "0.010000000",
+            "takerFeeRatePercent": "0.050000000",
+            "tier": 9,
+            "volumeThresholdUsd": "250000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000000.000000000000000000",
+            "makerFeeRatePercent": "0.005000000",
+            "takerFeeRatePercent": "0.045000000",
+            "tier": 10,
+            "volumeThresholdUsd": "500000000.000000000000000000"
+          }
+        ]
+      }
+    },
+    "10": {
+      "index": 10,
+      "address": "0xc13D27AE5d63cF3357DB47141f1dc8C1e99dEdB9",
+      "accountId": "acc_CY8wdGwH5xJ",
+      "ok": true,
+      "vip_status": 200,
+      "vip": {
+        "averageAop30dUsd": "112.144299712401472662",
+        "averageAopQuality": {
+          "status": "COMPLETE"
+        },
+        "effectiveFrom": "2026-12-21T21:00:00Z",
+        "evaluatedAt": "2026-12-22T12:05:19.396347Z",
+        "metricsAsOf": "2026-12-22T12:00:00Z",
+        "nextTierThresholds": {
+          "aopThresholdUsd": "250000.000000000000000000",
+          "tier": 3,
+          "volumeThresholdUsd": "1000000.000000000000000000"
+        },
+        "policyEffectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "settledVolume30dUsd": "691438.320237470076240190",
+        "settledVolumeQuality": {
+          "status": "COMPLETE"
+        },
+        "tier": 2,
+        "volumeTier": 2
+      },
+      "tiers_status": 200,
+      "tiers": {
+        "effectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "retentionThresholdBp": 9500,
+        "tiers": [
+          {
+            "makerFeeRatePercent": "0.100000000",
+            "takerFeeRatePercent": "0.150000000",
+            "volumeThresholdUsd": "0.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "50000.000000000000000000",
+            "makerFeeRatePercent": "0.080000000",
+            "takerFeeRatePercent": "0.135000000",
+            "tier": 1,
+            "volumeThresholdUsd": "100000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000.000000000000000000",
+            "makerFeeRatePercent": "0.065000000",
+            "takerFeeRatePercent": "0.120000000",
+            "tier": 2,
+            "volumeThresholdUsd": "500000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "250000.000000000000000000",
+            "makerFeeRatePercent": "0.050000000",
+            "takerFeeRatePercent": "0.105000000",
+            "tier": 3,
+            "volumeThresholdUsd": "1000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "500000.000000000000000000",
+            "makerFeeRatePercent": "0.040000000",
+            "takerFeeRatePercent": "0.090000000",
+            "tier": 4,
+            "volumeThresholdUsd": "5000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "1000000.000000000000000000",
+            "makerFeeRatePercent": "0.030000000",
+            "takerFeeRatePercent": "0.080000000",
+            "tier": 5,
+            "volumeThresholdUsd": "10000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "2500000.000000000000000000",
+            "makerFeeRatePercent": "0.020000000",
+            "takerFeeRatePercent": "0.070000000",
+            "tier": 6,
+            "volumeThresholdUsd": "25000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "5000000.000000000000000000",
+            "makerFeeRatePercent": "0.015000000",
+            "takerFeeRatePercent": "0.060000000",
+            "tier": 7,
+            "volumeThresholdUsd": "50000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "10000000.000000000000000000",
+            "makerFeeRatePercent": "0.012500000",
+            "takerFeeRatePercent": "0.055000000",
+            "tier": 8,
+            "volumeThresholdUsd": "100000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "25000000.000000000000000000",
+            "makerFeeRatePercent": "0.010000000",
+            "takerFeeRatePercent": "0.050000000",
+            "tier": 9,
+            "volumeThresholdUsd": "250000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000000.000000000000000000",
+            "makerFeeRatePercent": "0.005000000",
+            "takerFeeRatePercent": "0.045000000",
+            "tier": 10,
+            "volumeThresholdUsd": "500000000.000000000000000000"
+          }
+        ]
+      }
+    },
+    "11": {
+      "index": 11,
+      "address": "0x2CD7aA528966645e9452FFefd01cEA9Cf1DE74B8",
+      "accountId": "acc_AxhfgMtEfyX",
+      "ok": true,
+      "vip_status": 200,
+      "vip": {
+        "averageAop30dUsd": "110.627255002547448814",
+        "averageAopQuality": {
+          "status": "COMPLETE"
+        },
+        "effectiveFrom": "2026-12-21T14:00:00Z",
+        "evaluatedAt": "2026-12-22T12:05:19.396347Z",
+        "metricsAsOf": "2026-12-22T12:00:00Z",
+        "nextTierThresholds": {
+          "aopThresholdUsd": "250000.000000000000000000",
+          "tier": 3,
+          "volumeThresholdUsd": "1000000.000000000000000000"
+        },
+        "policyEffectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "settledVolume30dUsd": "660326.472231482159891411",
+        "settledVolumeQuality": {
+          "status": "COMPLETE"
+        },
+        "tier": 2,
+        "volumeTier": 2
+      },
+      "tiers_status": 200,
+      "tiers": {
+        "effectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "retentionThresholdBp": 9500,
+        "tiers": [
+          {
+            "makerFeeRatePercent": "0.100000000",
+            "takerFeeRatePercent": "0.150000000",
+            "volumeThresholdUsd": "0.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "50000.000000000000000000",
+            "makerFeeRatePercent": "0.080000000",
+            "takerFeeRatePercent": "0.135000000",
+            "tier": 1,
+            "volumeThresholdUsd": "100000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000.000000000000000000",
+            "makerFeeRatePercent": "0.065000000",
+            "takerFeeRatePercent": "0.120000000",
+            "tier": 2,
+            "volumeThresholdUsd": "500000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "250000.000000000000000000",
+            "makerFeeRatePercent": "0.050000000",
+            "takerFeeRatePercent": "0.105000000",
+            "tier": 3,
+            "volumeThresholdUsd": "1000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "500000.000000000000000000",
+            "makerFeeRatePercent": "0.040000000",
+            "takerFeeRatePercent": "0.090000000",
+            "tier": 4,
+            "volumeThresholdUsd": "5000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "1000000.000000000000000000",
+            "makerFeeRatePercent": "0.030000000",
+            "takerFeeRatePercent": "0.080000000",
+            "tier": 5,
+            "volumeThresholdUsd": "10000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "2500000.000000000000000000",
+            "makerFeeRatePercent": "0.020000000",
+            "takerFeeRatePercent": "0.070000000",
+            "tier": 6,
+            "volumeThresholdUsd": "25000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "5000000.000000000000000000",
+            "makerFeeRatePercent": "0.015000000",
+            "takerFeeRatePercent": "0.060000000",
+            "tier": 7,
+            "volumeThresholdUsd": "50000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "10000000.000000000000000000",
+            "makerFeeRatePercent": "0.012500000",
+            "takerFeeRatePercent": "0.055000000",
+            "tier": 8,
+            "volumeThresholdUsd": "100000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "25000000.000000000000000000",
+            "makerFeeRatePercent": "0.010000000",
+            "takerFeeRatePercent": "0.050000000",
+            "tier": 9,
+            "volumeThresholdUsd": "250000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000000.000000000000000000",
+            "makerFeeRatePercent": "0.005000000",
+            "takerFeeRatePercent": "0.045000000",
+            "tier": 10,
+            "volumeThresholdUsd": "500000000.000000000000000000"
+          }
+        ]
+      }
+    },
+    "12": {
+      "index": 12,
+      "address": "0x6Df8309c91A6fc8c8C896f4C5283c27a34cfcF5F",
+      "accountId": "acc_ZBMB3v2KeGi",
+      "ok": true,
+      "vip_status": 200,
+      "vip": {
+        "averageAop30dUsd": "110.513168546480322737",
+        "averageAopQuality": {
+          "status": "COMPLETE"
+        },
+        "effectiveFrom": "2026-12-21T13:00:00Z",
+        "evaluatedAt": "2026-12-22T12:05:19.396347Z",
+        "metricsAsOf": "2026-12-22T12:00:00Z",
+        "nextTierThresholds": {
+          "aopThresholdUsd": "250000.000000000000000000",
+          "tier": 3,
+          "volumeThresholdUsd": "1000000.000000000000000000"
+        },
+        "policyEffectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "settledVolume30dUsd": "671006.886651674175254210",
+        "settledVolumeQuality": {
+          "status": "COMPLETE"
+        },
+        "tier": 2,
+        "volumeTier": 2
+      },
+      "tiers_status": 200,
+      "tiers": {
+        "effectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "retentionThresholdBp": 9500,
+        "tiers": [
+          {
+            "makerFeeRatePercent": "0.100000000",
+            "takerFeeRatePercent": "0.150000000",
+            "volumeThresholdUsd": "0.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "50000.000000000000000000",
+            "makerFeeRatePercent": "0.080000000",
+            "takerFeeRatePercent": "0.135000000",
+            "tier": 1,
+            "volumeThresholdUsd": "100000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000.000000000000000000",
+            "makerFeeRatePercent": "0.065000000",
+            "takerFeeRatePercent": "0.120000000",
+            "tier": 2,
+            "volumeThresholdUsd": "500000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "250000.000000000000000000",
+            "makerFeeRatePercent": "0.050000000",
+            "takerFeeRatePercent": "0.105000000",
+            "tier": 3,
+            "volumeThresholdUsd": "1000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "500000.000000000000000000",
+            "makerFeeRatePercent": "0.040000000",
+            "takerFeeRatePercent": "0.090000000",
+            "tier": 4,
+            "volumeThresholdUsd": "5000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "1000000.000000000000000000",
+            "makerFeeRatePercent": "0.030000000",
+            "takerFeeRatePercent": "0.080000000",
+            "tier": 5,
+            "volumeThresholdUsd": "10000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "2500000.000000000000000000",
+            "makerFeeRatePercent": "0.020000000",
+            "takerFeeRatePercent": "0.070000000",
+            "tier": 6,
+            "volumeThresholdUsd": "25000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "5000000.000000000000000000",
+            "makerFeeRatePercent": "0.015000000",
+            "takerFeeRatePercent": "0.060000000",
+            "tier": 7,
+            "volumeThresholdUsd": "50000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "10000000.000000000000000000",
+            "makerFeeRatePercent": "0.012500000",
+            "takerFeeRatePercent": "0.055000000",
+            "tier": 8,
+            "volumeThresholdUsd": "100000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "25000000.000000000000000000",
+            "makerFeeRatePercent": "0.010000000",
+            "takerFeeRatePercent": "0.050000000",
+            "tier": 9,
+            "volumeThresholdUsd": "250000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000000.000000000000000000",
+            "makerFeeRatePercent": "0.005000000",
+            "takerFeeRatePercent": "0.045000000",
+            "tier": 10,
+            "volumeThresholdUsd": "500000000.000000000000000000"
+          }
+        ]
+      }
+    },
+    "13": {
+      "index": 13,
+      "address": "0x46Ff3dA55f292e5A4051b96518ccd8a66Cd255D5",
+      "accountId": "acc_43XBC49wEAQ",
+      "ok": true,
+      "vip_status": 200,
+      "vip": {
+        "averageAop30dUsd": "112.932633631462756739",
+        "averageAopQuality": {
+          "status": "COMPLETE"
+        },
+        "effectiveFrom": "2026-12-22T03:00:00Z",
+        "evaluatedAt": "2026-12-22T12:05:19.396347Z",
+        "metricsAsOf": "2026-12-22T12:00:00Z",
+        "nextTierThresholds": {
+          "aopThresholdUsd": "250000.000000000000000000",
+          "tier": 3,
+          "volumeThresholdUsd": "1000000.000000000000000000"
+        },
+        "policyEffectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "settledVolume30dUsd": "901518.489163405452676548",
+        "settledVolumeQuality": {
+          "status": "COMPLETE"
+        },
+        "tier": 2,
+        "volumeTier": 2
+      },
+      "tiers_status": 200,
+      "tiers": {
+        "effectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "retentionThresholdBp": 9500,
+        "tiers": [
+          {
+            "makerFeeRatePercent": "0.100000000",
+            "takerFeeRatePercent": "0.150000000",
+            "volumeThresholdUsd": "0.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "50000.000000000000000000",
+            "makerFeeRatePercent": "0.080000000",
+            "takerFeeRatePercent": "0.135000000",
+            "tier": 1,
+            "volumeThresholdUsd": "100000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000.000000000000000000",
+            "makerFeeRatePercent": "0.065000000",
+            "takerFeeRatePercent": "0.120000000",
+            "tier": 2,
+            "volumeThresholdUsd": "500000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "250000.000000000000000000",
+            "makerFeeRatePercent": "0.050000000",
+            "takerFeeRatePercent": "0.105000000",
+            "tier": 3,
+            "volumeThresholdUsd": "1000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "500000.000000000000000000",
+            "makerFeeRatePercent": "0.040000000",
+            "takerFeeRatePercent": "0.090000000",
+            "tier": 4,
+            "volumeThresholdUsd": "5000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "1000000.000000000000000000",
+            "makerFeeRatePercent": "0.030000000",
+            "takerFeeRatePercent": "0.080000000",
+            "tier": 5,
+            "volumeThresholdUsd": "10000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "2500000.000000000000000000",
+            "makerFeeRatePercent": "0.020000000",
+            "takerFeeRatePercent": "0.070000000",
+            "tier": 6,
+            "volumeThresholdUsd": "25000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "5000000.000000000000000000",
+            "makerFeeRatePercent": "0.015000000",
+            "takerFeeRatePercent": "0.060000000",
+            "tier": 7,
+            "volumeThresholdUsd": "50000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "10000000.000000000000000000",
+            "makerFeeRatePercent": "0.012500000",
+            "takerFeeRatePercent": "0.055000000",
+            "tier": 8,
+            "volumeThresholdUsd": "100000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "25000000.000000000000000000",
+            "makerFeeRatePercent": "0.010000000",
+            "takerFeeRatePercent": "0.050000000",
+            "tier": 9,
+            "volumeThresholdUsd": "250000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000000.000000000000000000",
+            "makerFeeRatePercent": "0.005000000",
+            "takerFeeRatePercent": "0.045000000",
+            "tier": 10,
+            "volumeThresholdUsd": "500000000.000000000000000000"
+          }
+        ]
+      }
+    },
+    "14": {
+      "index": 14,
+      "address": "0x4926a511B20ee9E65A694F19170196e4d9772f53",
+      "accountId": "acc_TsHWSkvuJoB",
+      "ok": true,
+      "vip_status": 200,
+      "vip": {
+        "averageAop30dUsd": "112.976224923775268126",
+        "averageAopQuality": {
+          "status": "COMPLETE"
+        },
+        "effectiveFrom": "2026-12-21T21:00:00Z",
+        "evaluatedAt": "2026-12-22T12:05:19.396347Z",
+        "metricsAsOf": "2026-12-22T12:00:00Z",
+        "nextTierThresholds": {
+          "aopThresholdUsd": "250000.000000000000000000",
+          "tier": 3,
+          "volumeThresholdUsd": "1000000.000000000000000000"
+        },
+        "policyEffectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "settledVolume30dUsd": "685051.005898685362327139",
+        "settledVolumeQuality": {
+          "status": "COMPLETE"
+        },
+        "tier": 2,
+        "volumeTier": 2
+      },
+      "tiers_status": 200,
+      "tiers": {
+        "effectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "retentionThresholdBp": 9500,
+        "tiers": [
+          {
+            "makerFeeRatePercent": "0.100000000",
+            "takerFeeRatePercent": "0.150000000",
+            "volumeThresholdUsd": "0.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "50000.000000000000000000",
+            "makerFeeRatePercent": "0.080000000",
+            "takerFeeRatePercent": "0.135000000",
+            "tier": 1,
+            "volumeThresholdUsd": "100000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000.000000000000000000",
+            "makerFeeRatePercent": "0.065000000",
+            "takerFeeRatePercent": "0.120000000",
+            "tier": 2,
+            "volumeThresholdUsd": "500000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "250000.000000000000000000",
+            "makerFeeRatePercent": "0.050000000",
+            "takerFeeRatePercent": "0.105000000",
+            "tier": 3,
+            "volumeThresholdUsd": "1000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "500000.000000000000000000",
+            "makerFeeRatePercent": "0.040000000",
+            "takerFeeRatePercent": "0.090000000",
+            "tier": 4,
+            "volumeThresholdUsd": "5000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "1000000.000000000000000000",
+            "makerFeeRatePercent": "0.030000000",
+            "takerFeeRatePercent": "0.080000000",
+            "tier": 5,
+            "volumeThresholdUsd": "10000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "2500000.000000000000000000",
+            "makerFeeRatePercent": "0.020000000",
+            "takerFeeRatePercent": "0.070000000",
+            "tier": 6,
+            "volumeThresholdUsd": "25000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "5000000.000000000000000000",
+            "makerFeeRatePercent": "0.015000000",
+            "takerFeeRatePercent": "0.060000000",
+            "tier": 7,
+            "volumeThresholdUsd": "50000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "10000000.000000000000000000",
+            "makerFeeRatePercent": "0.012500000",
+            "takerFeeRatePercent": "0.055000000",
+            "tier": 8,
+            "volumeThresholdUsd": "100000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "25000000.000000000000000000",
+            "makerFeeRatePercent": "0.010000000",
+            "takerFeeRatePercent": "0.050000000",
+            "tier": 9,
+            "volumeThresholdUsd": "250000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000000.000000000000000000",
+            "makerFeeRatePercent": "0.005000000",
+            "takerFeeRatePercent": "0.045000000",
+            "tier": 10,
+            "volumeThresholdUsd": "500000000.000000000000000000"
+          }
+        ]
+      }
+    },
+    "15": {
+      "index": 15,
+      "address": "0x1c6677637f8951d4C4Cec76325Ec5641b7d668DE",
+      "accountId": "acc_Rg1Lc5cNsFu",
+      "ok": true,
+      "vip_status": 200,
+      "vip": {
+        "averageAop30dUsd": "111.881883248673974607",
+        "averageAopQuality": {
+          "status": "COMPLETE"
+        },
+        "effectiveFrom": "2026-12-21T17:00:00Z",
+        "evaluatedAt": "2026-12-22T12:05:19.396347Z",
+        "metricsAsOf": "2026-12-22T12:00:00Z",
+        "nextTierThresholds": {
+          "aopThresholdUsd": "250000.000000000000000000",
+          "tier": 3,
+          "volumeThresholdUsd": "1000000.000000000000000000"
+        },
+        "policyEffectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "settledVolume30dUsd": "649945.293518118832686944",
+        "settledVolumeQuality": {
+          "status": "COMPLETE"
+        },
+        "tier": 2,
+        "volumeTier": 2
+      },
+      "tiers_status": 200,
+      "tiers": {
+        "effectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "retentionThresholdBp": 9500,
+        "tiers": [
+          {
+            "makerFeeRatePercent": "0.100000000",
+            "takerFeeRatePercent": "0.150000000",
+            "volumeThresholdUsd": "0.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "50000.000000000000000000",
+            "makerFeeRatePercent": "0.080000000",
+            "takerFeeRatePercent": "0.135000000",
+            "tier": 1,
+            "volumeThresholdUsd": "100000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000.000000000000000000",
+            "makerFeeRatePercent": "0.065000000",
+            "takerFeeRatePercent": "0.120000000",
+            "tier": 2,
+            "volumeThresholdUsd": "500000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "250000.000000000000000000",
+            "makerFeeRatePercent": "0.050000000",
+            "takerFeeRatePercent": "0.105000000",
+            "tier": 3,
+            "volumeThresholdUsd": "1000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "500000.000000000000000000",
+            "makerFeeRatePercent": "0.040000000",
+            "takerFeeRatePercent": "0.090000000",
+            "tier": 4,
+            "volumeThresholdUsd": "5000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "1000000.000000000000000000",
+            "makerFeeRatePercent": "0.030000000",
+            "takerFeeRatePercent": "0.080000000",
+            "tier": 5,
+            "volumeThresholdUsd": "10000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "2500000.000000000000000000",
+            "makerFeeRatePercent": "0.020000000",
+            "takerFeeRatePercent": "0.070000000",
+            "tier": 6,
+            "volumeThresholdUsd": "25000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "5000000.000000000000000000",
+            "makerFeeRatePercent": "0.015000000",
+            "takerFeeRatePercent": "0.060000000",
+            "tier": 7,
+            "volumeThresholdUsd": "50000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "10000000.000000000000000000",
+            "makerFeeRatePercent": "0.012500000",
+            "takerFeeRatePercent": "0.055000000",
+            "tier": 8,
+            "volumeThresholdUsd": "100000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "25000000.000000000000000000",
+            "makerFeeRatePercent": "0.010000000",
+            "takerFeeRatePercent": "0.050000000",
+            "tier": 9,
+            "volumeThresholdUsd": "250000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000000.000000000000000000",
+            "makerFeeRatePercent": "0.005000000",
+            "takerFeeRatePercent": "0.045000000",
+            "tier": 10,
+            "volumeThresholdUsd": "500000000.000000000000000000"
+          }
+        ]
+      }
+    },
+    "16": {
+      "index": 16,
+      "address": "0xFF5692049b1B32d3fFaa95939CA6A26E796c0398",
+      "accountId": "acc_AecbzXTgVEk",
+      "ok": true,
+      "vip_status": 200,
+      "vip": {
+        "averageAop30dUsd": "111.664408951480478251",
+        "averageAopQuality": {
+          "status": "COMPLETE"
+        },
+        "effectiveFrom": "2026-12-21T14:00:00Z",
+        "evaluatedAt": "2026-12-22T12:05:19.396347Z",
+        "metricsAsOf": "2026-12-22T12:00:00Z",
+        "nextTierThresholds": {
+          "aopThresholdUsd": "250000.000000000000000000",
+          "tier": 3,
+          "volumeThresholdUsd": "1000000.000000000000000000"
+        },
+        "policyEffectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "settledVolume30dUsd": "674461.150758951633029607",
+        "settledVolumeQuality": {
+          "status": "COMPLETE"
+        },
+        "tier": 2,
+        "volumeTier": 2
+      },
+      "tiers_status": 200,
+      "tiers": {
+        "effectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "retentionThresholdBp": 9500,
+        "tiers": [
+          {
+            "makerFeeRatePercent": "0.100000000",
+            "takerFeeRatePercent": "0.150000000",
+            "volumeThresholdUsd": "0.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "50000.000000000000000000",
+            "makerFeeRatePercent": "0.080000000",
+            "takerFeeRatePercent": "0.135000000",
+            "tier": 1,
+            "volumeThresholdUsd": "100000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000.000000000000000000",
+            "makerFeeRatePercent": "0.065000000",
+            "takerFeeRatePercent": "0.120000000",
+            "tier": 2,
+            "volumeThresholdUsd": "500000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "250000.000000000000000000",
+            "makerFeeRatePercent": "0.050000000",
+            "takerFeeRatePercent": "0.105000000",
+            "tier": 3,
+            "volumeThresholdUsd": "1000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "500000.000000000000000000",
+            "makerFeeRatePercent": "0.040000000",
+            "takerFeeRatePercent": "0.090000000",
+            "tier": 4,
+            "volumeThresholdUsd": "5000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "1000000.000000000000000000",
+            "makerFeeRatePercent": "0.030000000",
+            "takerFeeRatePercent": "0.080000000",
+            "tier": 5,
+            "volumeThresholdUsd": "10000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "2500000.000000000000000000",
+            "makerFeeRatePercent": "0.020000000",
+            "takerFeeRatePercent": "0.070000000",
+            "tier": 6,
+            "volumeThresholdUsd": "25000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "5000000.000000000000000000",
+            "makerFeeRatePercent": "0.015000000",
+            "takerFeeRatePercent": "0.060000000",
+            "tier": 7,
+            "volumeThresholdUsd": "50000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "10000000.000000000000000000",
+            "makerFeeRatePercent": "0.012500000",
+            "takerFeeRatePercent": "0.055000000",
+            "tier": 8,
+            "volumeThresholdUsd": "100000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "25000000.000000000000000000",
+            "makerFeeRatePercent": "0.010000000",
+            "takerFeeRatePercent": "0.050000000",
+            "tier": 9,
+            "volumeThresholdUsd": "250000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000000.000000000000000000",
+            "makerFeeRatePercent": "0.005000000",
+            "takerFeeRatePercent": "0.045000000",
+            "tier": 10,
+            "volumeThresholdUsd": "500000000.000000000000000000"
+          }
+        ]
+      }
+    },
+    "17": {
+      "index": 17,
+      "address": "0x800b518437169b014C94ab5FE0862DEEC1f844d2",
+      "accountId": "acc_RvNmgq7JNzk",
+      "ok": true,
+      "vip_status": 200,
+      "vip": {
+        "averageAop30dUsd": "114.567031103507064537",
+        "averageAopQuality": {
+          "status": "COMPLETE"
+        },
+        "effectiveFrom": "2026-12-22T07:00:00Z",
+        "evaluatedAt": "2026-12-22T12:05:19.396347Z",
+        "metricsAsOf": "2026-12-22T12:00:00Z",
+        "nextTierThresholds": {
+          "aopThresholdUsd": "250000.000000000000000000",
+          "tier": 3,
+          "volumeThresholdUsd": "1000000.000000000000000000"
+        },
+        "policyEffectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "settledVolume30dUsd": "867456.263903321265599695",
+        "settledVolumeQuality": {
+          "status": "COMPLETE"
+        },
+        "tier": 2,
+        "volumeTier": 2
+      },
+      "tiers_status": 200,
+      "tiers": {
+        "effectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "retentionThresholdBp": 9500,
+        "tiers": [
+          {
+            "makerFeeRatePercent": "0.100000000",
+            "takerFeeRatePercent": "0.150000000",
+            "volumeThresholdUsd": "0.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "50000.000000000000000000",
+            "makerFeeRatePercent": "0.080000000",
+            "takerFeeRatePercent": "0.135000000",
+            "tier": 1,
+            "volumeThresholdUsd": "100000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000.000000000000000000",
+            "makerFeeRatePercent": "0.065000000",
+            "takerFeeRatePercent": "0.120000000",
+            "tier": 2,
+            "volumeThresholdUsd": "500000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "250000.000000000000000000",
+            "makerFeeRatePercent": "0.050000000",
+            "takerFeeRatePercent": "0.105000000",
+            "tier": 3,
+            "volumeThresholdUsd": "1000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "500000.000000000000000000",
+            "makerFeeRatePercent": "0.040000000",
+            "takerFeeRatePercent": "0.090000000",
+            "tier": 4,
+            "volumeThresholdUsd": "5000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "1000000.000000000000000000",
+            "makerFeeRatePercent": "0.030000000",
+            "takerFeeRatePercent": "0.080000000",
+            "tier": 5,
+            "volumeThresholdUsd": "10000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "2500000.000000000000000000",
+            "makerFeeRatePercent": "0.020000000",
+            "takerFeeRatePercent": "0.070000000",
+            "tier": 6,
+            "volumeThresholdUsd": "25000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "5000000.000000000000000000",
+            "makerFeeRatePercent": "0.015000000",
+            "takerFeeRatePercent": "0.060000000",
+            "tier": 7,
+            "volumeThresholdUsd": "50000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "10000000.000000000000000000",
+            "makerFeeRatePercent": "0.012500000",
+            "takerFeeRatePercent": "0.055000000",
+            "tier": 8,
+            "volumeThresholdUsd": "100000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "25000000.000000000000000000",
+            "makerFeeRatePercent": "0.010000000",
+            "takerFeeRatePercent": "0.050000000",
+            "tier": 9,
+            "volumeThresholdUsd": "250000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000000.000000000000000000",
+            "makerFeeRatePercent": "0.005000000",
+            "takerFeeRatePercent": "0.045000000",
+            "tier": 10,
+            "volumeThresholdUsd": "500000000.000000000000000000"
+          }
+        ]
+      }
+    },
+    "18": {
+      "index": 18,
+      "address": "0x48EA49AAEf6D09A959FDB824c9b53DCf7adEa3Bf",
+      "accountId": "acc_Gp8TrNDmiwS",
+      "ok": true,
+      "vip_status": 200,
+      "vip": {
+        "averageAop30dUsd": "112.188888240227420591",
+        "averageAopQuality": {
+          "status": "COMPLETE"
+        },
+        "effectiveFrom": "2026-12-21T16:00:00Z",
+        "evaluatedAt": "2026-12-22T12:05:19.396347Z",
+        "metricsAsOf": "2026-12-22T12:00:00Z",
+        "nextTierThresholds": {
+          "aopThresholdUsd": "250000.000000000000000000",
+          "tier": 3,
+          "volumeThresholdUsd": "1000000.000000000000000000"
+        },
+        "policyEffectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "settledVolume30dUsd": "644876.633871496369217424",
+        "settledVolumeQuality": {
+          "status": "COMPLETE"
+        },
+        "tier": 2,
+        "volumeTier": 2
+      },
+      "tiers_status": 200,
+      "tiers": {
+        "effectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "retentionThresholdBp": 9500,
+        "tiers": [
+          {
+            "makerFeeRatePercent": "0.100000000",
+            "takerFeeRatePercent": "0.150000000",
+            "volumeThresholdUsd": "0.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "50000.000000000000000000",
+            "makerFeeRatePercent": "0.080000000",
+            "takerFeeRatePercent": "0.135000000",
+            "tier": 1,
+            "volumeThresholdUsd": "100000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000.000000000000000000",
+            "makerFeeRatePercent": "0.065000000",
+            "takerFeeRatePercent": "0.120000000",
+            "tier": 2,
+            "volumeThresholdUsd": "500000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "250000.000000000000000000",
+            "makerFeeRatePercent": "0.050000000",
+            "takerFeeRatePercent": "0.105000000",
+            "tier": 3,
+            "volumeThresholdUsd": "1000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "500000.000000000000000000",
+            "makerFeeRatePercent": "0.040000000",
+            "takerFeeRatePercent": "0.090000000",
+            "tier": 4,
+            "volumeThresholdUsd": "5000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "1000000.000000000000000000",
+            "makerFeeRatePercent": "0.030000000",
+            "takerFeeRatePercent": "0.080000000",
+            "tier": 5,
+            "volumeThresholdUsd": "10000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "2500000.000000000000000000",
+            "makerFeeRatePercent": "0.020000000",
+            "takerFeeRatePercent": "0.070000000",
+            "tier": 6,
+            "volumeThresholdUsd": "25000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "5000000.000000000000000000",
+            "makerFeeRatePercent": "0.015000000",
+            "takerFeeRatePercent": "0.060000000",
+            "tier": 7,
+            "volumeThresholdUsd": "50000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "10000000.000000000000000000",
+            "makerFeeRatePercent": "0.012500000",
+            "takerFeeRatePercent": "0.055000000",
+            "tier": 8,
+            "volumeThresholdUsd": "100000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "25000000.000000000000000000",
+            "makerFeeRatePercent": "0.010000000",
+            "takerFeeRatePercent": "0.050000000",
+            "tier": 9,
+            "volumeThresholdUsd": "250000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000000.000000000000000000",
+            "makerFeeRatePercent": "0.005000000",
+            "takerFeeRatePercent": "0.045000000",
+            "tier": 10,
+            "volumeThresholdUsd": "500000000.000000000000000000"
+          }
+        ]
+      }
+    },
+    "19": {
+      "index": 19,
+      "address": "0x48398B5202f1C84A5CFe1f8439004Eea32031E54",
+      "accountId": "acc_43RfbKm9pjr",
+      "ok": true,
+      "vip_status": 200,
+      "vip": {
+        "averageAop30dUsd": "113.633156439660668314",
+        "averageAopQuality": {
+          "status": "COMPLETE"
+        },
+        "effectiveFrom": "2026-12-21T20:00:00Z",
+        "evaluatedAt": "2026-12-22T12:05:19.396347Z",
+        "metricsAsOf": "2026-12-22T12:00:00Z",
+        "nextTierThresholds": {
+          "aopThresholdUsd": "250000.000000000000000000",
+          "tier": 3,
+          "volumeThresholdUsd": "1000000.000000000000000000"
+        },
+        "policyEffectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "settledVolume30dUsd": "668104.135996189637161138",
+        "settledVolumeQuality": {
+          "status": "COMPLETE"
+        },
+        "tier": 2,
+        "volumeTier": 2
+      },
+      "tiers_status": 200,
+      "tiers": {
+        "effectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "retentionThresholdBp": 9500,
+        "tiers": [
+          {
+            "makerFeeRatePercent": "0.100000000",
+            "takerFeeRatePercent": "0.150000000",
+            "volumeThresholdUsd": "0.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "50000.000000000000000000",
+            "makerFeeRatePercent": "0.080000000",
+            "takerFeeRatePercent": "0.135000000",
+            "tier": 1,
+            "volumeThresholdUsd": "100000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000.000000000000000000",
+            "makerFeeRatePercent": "0.065000000",
+            "takerFeeRatePercent": "0.120000000",
+            "tier": 2,
+            "volumeThresholdUsd": "500000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "250000.000000000000000000",
+            "makerFeeRatePercent": "0.050000000",
+            "takerFeeRatePercent": "0.105000000",
+            "tier": 3,
+            "volumeThresholdUsd": "1000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "500000.000000000000000000",
+            "makerFeeRatePercent": "0.040000000",
+            "takerFeeRatePercent": "0.090000000",
+            "tier": 4,
+            "volumeThresholdUsd": "5000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "1000000.000000000000000000",
+            "makerFeeRatePercent": "0.030000000",
+            "takerFeeRatePercent": "0.080000000",
+            "tier": 5,
+            "volumeThresholdUsd": "10000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "2500000.000000000000000000",
+            "makerFeeRatePercent": "0.020000000",
+            "takerFeeRatePercent": "0.070000000",
+            "tier": 6,
+            "volumeThresholdUsd": "25000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "5000000.000000000000000000",
+            "makerFeeRatePercent": "0.015000000",
+            "takerFeeRatePercent": "0.060000000",
+            "tier": 7,
+            "volumeThresholdUsd": "50000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "10000000.000000000000000000",
+            "makerFeeRatePercent": "0.012500000",
+            "takerFeeRatePercent": "0.055000000",
+            "tier": 8,
+            "volumeThresholdUsd": "100000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "25000000.000000000000000000",
+            "makerFeeRatePercent": "0.010000000",
+            "takerFeeRatePercent": "0.050000000",
+            "tier": 9,
+            "volumeThresholdUsd": "250000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000000.000000000000000000",
+            "makerFeeRatePercent": "0.005000000",
+            "takerFeeRatePercent": "0.045000000",
+            "tier": 10,
+            "volumeThresholdUsd": "500000000.000000000000000000"
+          }
+        ]
+      }
+    },
+    "20": {
+      "index": 20,
+      "address": "0x1fe0a331f2837319D0c9A4cabE1E73e6bad84906",
+      "accountId": "acc_MQfFP9Bzep3",
+      "ok": true,
+      "vip_status": 200,
+      "vip": {
+        "averageAop30dUsd": "112.658980555394076198",
+        "averageAopQuality": {
+          "status": "COMPLETE"
+        },
+        "effectiveFrom": "2026-12-21T16:00:00Z",
+        "evaluatedAt": "2026-12-22T12:05:19.396347Z",
+        "metricsAsOf": "2026-12-22T12:00:00Z",
+        "nextTierThresholds": {
+          "aopThresholdUsd": "250000.000000000000000000",
+          "tier": 3,
+          "volumeThresholdUsd": "1000000.000000000000000000"
+        },
+        "policyEffectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "settledVolume30dUsd": "640988.545389429076102101",
+        "settledVolumeQuality": {
+          "status": "COMPLETE"
+        },
+        "tier": 2,
+        "volumeTier": 2
+      },
+      "tiers_status": 200,
+      "tiers": {
+        "effectiveFrom": "2026-08-11T00:00:00Z",
+        "policyVersion": "1",
+        "retentionThresholdBp": 9500,
+        "tiers": [
+          {
+            "makerFeeRatePercent": "0.100000000",
+            "takerFeeRatePercent": "0.150000000",
+            "volumeThresholdUsd": "0.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "50000.000000000000000000",
+            "makerFeeRatePercent": "0.080000000",
+            "takerFeeRatePercent": "0.135000000",
+            "tier": 1,
+            "volumeThresholdUsd": "100000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000.000000000000000000",
+            "makerFeeRatePercent": "0.065000000",
+            "takerFeeRatePercent": "0.120000000",
+            "tier": 2,
+            "volumeThresholdUsd": "500000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "250000.000000000000000000",
+            "makerFeeRatePercent": "0.050000000",
+            "takerFeeRatePercent": "0.105000000",
+            "tier": 3,
+            "volumeThresholdUsd": "1000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "500000.000000000000000000",
+            "makerFeeRatePercent": "0.040000000",
+            "takerFeeRatePercent": "0.090000000",
+            "tier": 4,
+            "volumeThresholdUsd": "5000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "1000000.000000000000000000",
+            "makerFeeRatePercent": "0.030000000",
+            "takerFeeRatePercent": "0.080000000",
+            "tier": 5,
+            "volumeThresholdUsd": "10000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "2500000.000000000000000000",
+            "makerFeeRatePercent": "0.020000000",
+            "takerFeeRatePercent": "0.070000000",
+            "tier": 6,
+            "volumeThresholdUsd": "25000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "5000000.000000000000000000",
+            "makerFeeRatePercent": "0.015000000",
+            "takerFeeRatePercent": "0.060000000",
+            "tier": 7,
+            "volumeThresholdUsd": "50000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "10000000.000000000000000000",
+            "makerFeeRatePercent": "0.012500000",
+            "takerFeeRatePercent": "0.055000000",
+            "tier": 8,
+            "volumeThresholdUsd": "100000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "25000000.000000000000000000",
+            "makerFeeRatePercent": "0.010000000",
+            "takerFeeRatePercent": "0.050000000",
+            "tier": 9,
+            "volumeThresholdUsd": "250000000.000000000000000000"
+          },
+          {
+            "aopThresholdUsd": "100000000.000000000000000000",
+            "makerFeeRatePercent": "0.005000000",
+            "takerFeeRatePercent": "0.045000000",
+            "tier": 10,
+            "volumeThresholdUsd": "500000000.000000000000000000"
+          }
+        ]
+      }
+    }
+  }
+}
