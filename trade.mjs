@@ -349,7 +349,7 @@ async function doTrade(index, session, cfg) {
 
 async function main() {
   const mode = process.env.MODE || 'trade';
-  if (mode !== 'trade' && mode !== 'balances' && mode !== 'rewards' && mode !== 'vip' && mode !== 'fees' && mode !== 'grind' && mode !== 'grindtest' && mode !== 'cancelall' && mode !== 'checkpoints') throw new Error('MODE tidak dikenal: ' + mode);
+  if (mode !== 'trade' && mode !== 'balances' && mode !== 'rewards' && mode !== 'vip' && mode !== 'fees' && mode !== 'grind' && mode !== 'grindtest' && mode !== 'cancelall' && mode !== 'checkpoints' && mode !== 'sellall') throw new Error('MODE tidak dikenal: ' + mode);
   let passphrase = process.env.POLYESTER_PASSPHRASE || process.env.WALLET_PASSPHRASE || null;
   if (!passphrase && fs.existsSync('passphrase.txt')) passphrase = fs.readFileSync('passphrase.txt', 'utf8').trim();
   if (!passphrase) throw new Error('POLYESTER_PASSPHRASE belum di-set');
