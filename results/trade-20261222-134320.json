@@ -1,0 +1,1312 @@
+{
+  "mode": "sellall",
+  "ran_at": "2026-12-22T13:43:19.122Z",
+  "ok": 19,
+  "total": 20,
+  "results": {
+    "1": {
+      "index": 1,
+      "address": "0xd62E4085CA6785a5B2c5C82EDbdfaB99eeF90906",
+      "ok": true,
+      "step": "sellall",
+      "sold": {
+        "ok": true,
+        "sold": [
+          {
+            "asset": "LTC",
+            "qty": 1.921041,
+            "order_id": "11183828355944343836"
+          },
+          {
+            "asset": "BTC",
+            "qty": 0.01063319,
+            "order_id": "13514600152846442353"
+          },
+          {
+            "asset": "ETH",
+            "qty": 0.321334,
+            "order_id": "13888790231967280648"
+          },
+          {
+            "asset": "SOL",
+            "qty": 8.264718,
+            "order_id": "14491671482372199324"
+          }
+        ]
+      },
+      "balances_after": {
+        "USDT": 3229.6263231582134,
+        "USDC": 5.05,
+        "XRP": 3.227253,
+        "SOL": 0.083482,
+        "LTC": 0.019405,
+        "ETH": 0.003246,
+        "BTC": 0.00010741,
+        "ARB": 0,
+        "AVAX": 0,
+        "BCH": 0,
+        "BNB": 0,
+        "BONK": 0,
+        "DOGE": 0,
+        "ETC": 0,
+        "HYPE": 0,
+        "POL": 0,
+        "SHIB": 0,
+        "TRX": 0,
+        "WLD": 0,
+        "XAUT": 0,
+        "ZEC": 0,
+        "tAVAX": 0,
+        "tBCH": 0,
+        "tBNB": 0,
+        "tBTC": 0,
+        "tDOGE": 0,
+        "tETC": 0,
+        "tETH": 0,
+        "tHYPE": 0,
+        "tLTC": 0,
+        "tPOL": 0,
+        "tSOL": 0,
+        "tTRX": 0,
+        "tXRP": 0,
+        "tZEC": 0
+      }
+    },
+    "2": {
+      "index": 2,
+      "address": "0x0a5D5cc5D62415deF8393ca07c8aab3DeBE3bb07",
+      "ok": true,
+      "step": "sellall",
+      "sold": {
+        "ok": true,
+        "sold": [
+          {
+            "asset": "LTC",
+            "qty": 0.7281449999999999,
+            "order_id": "8974583744448556141"
+          }
+        ]
+      },
+      "balances_after": {
+        "USDT": 221.74909986388755,
+        "USDC": 5.05,
+        "XRP": 3.227253,
+        "SOL": 0.083482,
+        "LTC": 0.007355,
+        "ETH": 0.003246,
+        "BTC": 0.00010741,
+        "ARB": 0,
+        "AVAX": 0,
+        "BCH": 0,
+        "BNB": 0,
+        "BONK": 0,
+        "DOGE": 0,
+        "ETC": 0,
+        "HYPE": 0,
+        "POL": 0,
+        "SHIB": 0,
+        "TRX": 0,
+        "WLD": 0,
+        "XAUT": 0,
+        "ZEC": 0,
+        "tAVAX": 0,
+        "tBCH": 0,
+        "tBNB": 0,
+        "tBTC": 0,
+        "tDOGE": 0,
+        "tETC": 0,
+        "tETH": 0,
+        "tHYPE": 0,
+        "tLTC": 0,
+        "tPOL": 0,
+        "tSOL": 0,
+        "tTRX": 0,
+        "tXRP": 0,
+        "tZEC": 0
+      }
+    },
+    "3": {
+      "index": 3,
+      "address": "0x2286380fD2C480c6d04b2401877b0fFF14f31E93",
+      "ok": true,
+      "step": "sellall",
+      "sold": {
+        "ok": true,
+        "sold": [
+          {
+            "asset": "LTC",
+            "qty": 0.237168,
+            "order_id": "16381810359843217243"
+          },
+          {
+            "asset": "BTC",
+            "qty": 0.01063319,
+            "order_id": "16869414150937740553"
+          },
+          {
+            "asset": "ETH",
+            "qty": 0.321334,
+            "order_id": "14542445502469114355"
+          },
+          {
+            "asset": "SOL",
+            "qty": 8.264718,
+            "order_id": "1475295004688201998"
+          }
+        ]
+      },
+      "balances_after": {
+        "USDT": 3329.199636903025,
+        "USDC": 5.05,
+        "XRP": 3.227253,
+        "SOL": 0.083482,
+        "ETH": 0.003246,
+        "LTC": 0.002396,
+        "BTC": 0.00010741,
+        "ARB": 0,
+        "AVAX": 0,
+        "BCH": 0,
+        "BNB": 0,
+        "BONK": 0,
+        "DOGE": 0,
+        "ETC": 0,
+        "HYPE": 0,
+        "POL": 0,
+        "SHIB": 0,
+        "TRX": 0,
+        "WLD": 0,
+        "XAUT": 0,
+        "ZEC": 0,
+        "tAVAX": 0,
+        "tBCH": 0,
+        "tBNB": 0,
+        "tBTC": 0,
+        "tDOGE": 0,
+        "tETC": 0,
+        "tETH": 0,
+        "tHYPE": 0,
+        "tLTC": 0,
+        "tPOL": 0,
+        "tSOL": 0,
+        "tTRX": 0,
+        "tXRP": 0,
+        "tZEC": 0
+      }
+    },
+    "4": {
+      "index": 4,
+      "address": "0x3b3Fa29CBcC9C70EB5A513d90CCD902FF47Ad754",
+      "ok": true,
+      "step": "sellall",
+      "sold": {
+        "ok": true,
+        "sold": [
+          {
+            "asset": "LTC",
+            "qty": 15.262993999999999,
+            "order_id": "311141360445080646"
+          },
+          {
+            "asset": "BTC",
+            "qty": 0.01063319,
+            "order_id": "18086365707162227509"
+          },
+          {
+            "asset": "ETH",
+            "qty": 0.321334,
+            "order_id": "9184291018913429209"
+          },
+          {
+            "asset": "SOL",
+            "qty": 8.264718,
+            "order_id": "18305519668868612616"
+          }
+        ]
+      },
+      "balances_after": {
+        "USDT": 3320.3316079545466,
+        "USDC": 5.05,
+        "XRP": 3.227253,
+        "LTC": 0.154172,
+        "SOL": 0.083482,
+        "ETH": 0.003246,
+        "BTC": 0.00010741,
+        "ARB": 0,
+        "AVAX": 0,
+        "BCH": 0,
+        "BNB": 0,
+        "BONK": 0,
+        "DOGE": 0,
+        "ETC": 0,
+        "HYPE": 0,
+        "POL": 0,
+        "SHIB": 0,
+        "TRX": 0,
+        "WLD": 0,
+        "XAUT": 0,
+        "ZEC": 0,
+        "tAVAX": 0,
+        "tBCH": 0,
+        "tBNB": 0,
+        "tBTC": 0,
+        "tDOGE": 0,
+        "tETC": 0,
+        "tETH": 0,
+        "tHYPE": 0,
+        "tLTC": 0,
+        "tPOL": 0,
+        "tSOL": 0,
+        "tTRX": 0,
+        "tXRP": 0,
+        "tZEC": 0
+      }
+    },
+    "5": {
+      "index": 5,
+      "address": "0xe04fA3033b71867dFCc4B1B26bDbD657A5F89Bc0",
+      "ok": false,
+      "step": "sellall",
+      "sold": {
+        "ok": false,
+        "error": "tidak ada aset klaim yang bisa dijual ke USDT"
+      },
+      "balances_after": {
+        "USDT": 195.085166193232,
+        "USDC": 5.05,
+        "XRP": 3.227253,
+        "SOL": 0.083482,
+        "ETH": 0.003246,
+        "LTC": 0.003093,
+        "BTC": 0.00010741,
+        "ARB": 0,
+        "AVAX": 0,
+        "BCH": 0,
+        "BNB": 0,
+        "BONK": 0,
+        "DOGE": 0,
+        "ETC": 0,
+        "HYPE": 0,
+        "POL": 0,
+        "SHIB": 0,
+        "TRX": 0,
+        "WLD": 0,
+        "XAUT": 0,
+        "ZEC": 0,
+        "tAVAX": 0,
+        "tBCH": 0,
+        "tBNB": 0,
+        "tBTC": 0,
+        "tDOGE": 0,
+        "tETC": 0,
+        "tETH": 0,
+        "tHYPE": 0,
+        "tLTC": 0,
+        "tPOL": 0,
+        "tSOL": 0,
+        "tTRX": 0,
+        "tXRP": 0,
+        "tZEC": 0
+      }
+    },
+    "6": {
+      "index": 6,
+      "address": "0xA5600c61b51713D7D24f88fCD16ea47fac670e4E",
+      "ok": true,
+      "step": "sellall",
+      "sold": {
+        "ok": true,
+        "sold": [
+          {
+            "asset": "LTC",
+            "qty": 15.17424,
+            "order_id": "11685370078317657521"
+          },
+          {
+            "asset": "BTC",
+            "qty": 0.01063319,
+            "order_id": "11308209415914901135"
+          },
+          {
+            "asset": "ETH",
+            "qty": 0.321334,
+            "order_id": "1936254517135807459"
+          },
+          {
+            "asset": "SOL",
+            "qty": 8.264718,
+            "order_id": "14471978664261004505"
+          }
+        ]
+      },
+      "balances_after": {
+        "USDT": 3312.514067411707,
+        "USDC": 5.05,
+        "XRP": 3.227253,
+        "LTC": 0.153276,
+        "SOL": 0.083482,
+        "ETH": 0.003246,
+        "BTC": 0.00010741,
+        "ARB": 0,
+        "AVAX": 0,
+        "BCH": 0,
+        "BNB": 0,
+        "BONK": 0,
+        "DOGE": 0,
+        "ETC": 0,
+        "HYPE": 0,
+        "POL": 0,
+        "SHIB": 0,
+        "TRX": 0,
+        "WLD": 0,
+        "XAUT": 0,
+        "ZEC": 0,
+        "tAVAX": 0,
+        "tBCH": 0,
+        "tBNB": 0,
+        "tBTC": 0,
+        "tDOGE": 0,
+        "tETC": 0,
+        "tETH": 0,
+        "tHYPE": 0,
+        "tLTC": 0,
+        "tPOL": 0,
+        "tSOL": 0,
+        "tTRX": 0,
+        "tXRP": 0,
+        "tZEC": 0
+      }
+    },
+    "7": {
+      "index": 7,
+      "address": "0x69525c83E3D4C0b5492570120175dd0dfA670B2f",
+      "ok": true,
+      "step": "sellall",
+      "sold": {
+        "ok": true,
+        "sold": [
+          {
+            "asset": "LTC",
+            "qty": 2.190808,
+            "order_id": "14873670205793382109"
+          },
+          {
+            "asset": "BTC",
+            "qty": 0.01063319,
+            "order_id": "830543462267534951"
+          },
+          {
+            "asset": "ETH",
+            "qty": 0.321334,
+            "order_id": "11191295941951503171"
+          },
+          {
+            "asset": "SOL",
+            "qty": 8.264718,
+            "order_id": "10289214374704116013"
+          }
+        ]
+      },
+      "balances_after": {
+        "USDT": 3204.0165262912287,
+        "USDC": 5.05,
+        "XRP": 3.227253,
+        "SOL": 0.083482,
+        "LTC": 0.02213,
+        "ETH": 0.003246,
+        "BTC": 0.00010741,
+        "ARB": 0,
+        "AVAX": 0,
+        "BCH": 0,
+        "BNB": 0,
+        "BONK": 0,
+        "DOGE": 0,
+        "ETC": 0,
+        "HYPE": 0,
+        "POL": 0,
+        "SHIB": 0,
+        "TRX": 0,
+        "WLD": 0,
+        "XAUT": 0,
+        "ZEC": 0,
+        "tAVAX": 0,
+        "tBCH": 0,
+        "tBNB": 0,
+        "tBTC": 0,
+        "tDOGE": 0,
+        "tETC": 0,
+        "tETH": 0,
+        "tHYPE": 0,
+        "tLTC": 0,
+        "tPOL": 0,
+        "tSOL": 0,
+        "tTRX": 0,
+        "tXRP": 0,
+        "tZEC": 0
+      }
+    },
+    "8": {
+      "index": 8,
+      "address": "0xdaf4b464755D2ebdFefCB1fF8F8163F11Aad7f68",
+      "ok": true,
+      "step": "sellall",
+      "sold": {
+        "ok": true,
+        "sold": [
+          {
+            "asset": "BTC",
+            "qty": 0.01063319,
+            "order_id": "15922414755708402294"
+          },
+          {
+            "asset": "ETH",
+            "qty": 0.321334,
+            "order_id": "11277906185727951721"
+          },
+          {
+            "asset": "SOL",
+            "qty": 8.264718,
+            "order_id": "16552135208704328720"
+          }
+        ]
+      },
+      "balances_after": {
+        "USDT": 2014.9242085439187,
+        "USDC": 5.05,
+        "XRP": 3.227253,
+        "SOL": 0.083482,
+        "LTC": 0.04296,
+        "ETH": 0.003246,
+        "BTC": 0.00010741,
+        "ARB": 0,
+        "AVAX": 0,
+        "BCH": 0,
+        "BNB": 0,
+        "BONK": 0,
+        "DOGE": 0,
+        "ETC": 0,
+        "HYPE": 0,
+        "POL": 0,
+        "SHIB": 0,
+        "TRX": 0,
+        "WLD": 0,
+        "XAUT": 0,
+        "ZEC": 0,
+        "tAVAX": 0,
+        "tBCH": 0,
+        "tBNB": 0,
+        "tBTC": 0,
+        "tDOGE": 0,
+        "tETC": 0,
+        "tETH": 0,
+        "tHYPE": 0,
+        "tLTC": 0,
+        "tPOL": 0,
+        "tSOL": 0,
+        "tTRX": 0,
+        "tXRP": 0,
+        "tZEC": 0
+      }
+    },
+    "9": {
+      "index": 9,
+      "address": "0x1eEb4e5ed193a3BF9B24CbFc24063e4193b82530",
+      "ok": true,
+      "step": "sellall",
+      "sold": {
+        "ok": true,
+        "sold": [
+          {
+            "asset": "LTC",
+            "qty": 15.329559999999999,
+            "order_id": "10192050372574830943"
+          },
+          {
+            "asset": "BTC",
+            "qty": 0.01063319,
+            "order_id": "11845561662071177985"
+          },
+          {
+            "asset": "ETH",
+            "qty": 0.321334,
+            "order_id": "6261422125182888688"
+          },
+          {
+            "asset": "SOL",
+            "qty": 8.264718,
+            "order_id": "14438976778356760744"
+          }
+        ]
+      },
+      "balances_after": {
+        "USDT": 3330.2918458227546,
+        "USDC": 5.05,
+        "XRP": 3.227253,
+        "LTC": 0.154845,
+        "SOL": 0.083482,
+        "ETH": 0.003246,
+        "BTC": 0.00010741,
+        "ARB": 0,
+        "AVAX": 0,
+        "BCH": 0,
+        "BNB": 0,
+        "BONK": 0,
+        "DOGE": 0,
+        "ETC": 0,
+        "HYPE": 0,
+        "POL": 0,
+        "SHIB": 0,
+        "TRX": 0,
+        "WLD": 0,
+        "XAUT": 0,
+        "ZEC": 0,
+        "tAVAX": 0,
+        "tBCH": 0,
+        "tBNB": 0,
+        "tBTC": 0,
+        "tDOGE": 0,
+        "tETC": 0,
+        "tETH": 0,
+        "tHYPE": 0,
+        "tLTC": 0,
+        "tPOL": 0,
+        "tSOL": 0,
+        "tTRX": 0,
+        "tXRP": 0,
+        "tZEC": 0
+      }
+    },
+    "10": {
+      "index": 10,
+      "address": "0xc13D27AE5d63cF3357DB47141f1dc8C1e99dEdB9",
+      "ok": true,
+      "step": "sellall",
+      "sold": {
+        "ok": true,
+        "sold": [
+          {
+            "asset": "LTC",
+            "qty": 15.338068,
+            "order_id": "8812906909347793910"
+          },
+          {
+            "asset": "BTC",
+            "qty": 0.01063319,
+            "order_id": "6604457695391626469"
+          },
+          {
+            "asset": "ETH",
+            "qty": 0.321334,
+            "order_id": "6685191558833374194"
+          },
+          {
+            "asset": "SOL",
+            "qty": 8.264718,
+            "order_id": "171816743180220445"
+          }
+        ]
+      },
+      "balances_after": {
+        "USDT": 3329.203391271164,
+        "USDC": 5.05,
+        "XRP": 3.227253,
+        "LTC": 0.15493,
+        "SOL": 0.083482,
+        "ETH": 0.003246,
+        "BTC": 0.00010741,
+        "ARB": 0,
+        "AVAX": 0,
+        "BCH": 0,
+        "BNB": 0,
+        "BONK": 0,
+        "DOGE": 0,
+        "ETC": 0,
+        "HYPE": 0,
+        "POL": 0,
+        "SHIB": 0,
+        "TRX": 0,
+        "WLD": 0,
+        "XAUT": 0,
+        "ZEC": 0,
+        "tAVAX": 0,
+        "tBCH": 0,
+        "tBNB": 0,
+        "tBTC": 0,
+        "tDOGE": 0,
+        "tETC": 0,
+        "tETH": 0,
+        "tHYPE": 0,
+        "tLTC": 0,
+        "tPOL": 0,
+        "tSOL": 0,
+        "tTRX": 0,
+        "tXRP": 0,
+        "tZEC": 0
+      }
+    },
+    "11": {
+      "index": 11,
+      "address": "0x2CD7aA528966645e9452FFefd01cEA9Cf1DE74B8",
+      "ok": true,
+      "step": "sellall",
+      "sold": {
+        "ok": true,
+        "sold": [
+          {
+            "asset": "LTC",
+            "qty": 15.198875999999998,
+            "order_id": "9670064779453944594"
+          },
+          {
+            "asset": "BTC",
+            "qty": 0.01063319,
+            "order_id": "12477054988868153401"
+          },
+          {
+            "asset": "ETH",
+            "qty": 0.321334,
+            "order_id": "17514488148240929917"
+          },
+          {
+            "asset": "SOL",
+            "qty": 8.264718,
+            "order_id": "9455359324330769039"
+          }
+        ]
+      },
+      "balances_after": {
+        "USDT": 3316.7413478857566,
+        "USDC": 5.05,
+        "XRP": 3.227253,
+        "LTC": 0.153525,
+        "SOL": 0.083482,
+        "ETH": 0.003246,
+        "BTC": 0.00010741,
+        "ARB": 0,
+        "AVAX": 0,
+        "BCH": 0,
+        "BNB": 0,
+        "BONK": 0,
+        "DOGE": 0,
+        "ETC": 0,
+        "HYPE": 0,
+        "POL": 0,
+        "SHIB": 0,
+        "TRX": 0,
+        "WLD": 0,
+        "XAUT": 0,
+        "ZEC": 0,
+        "tAVAX": 0,
+        "tBCH": 0,
+        "tBNB": 0,
+        "tBTC": 0,
+        "tDOGE": 0,
+        "tETC": 0,
+        "tETH": 0,
+        "tHYPE": 0,
+        "tLTC": 0,
+        "tPOL": 0,
+        "tSOL": 0,
+        "tTRX": 0,
+        "tXRP": 0,
+        "tZEC": 0
+      }
+    },
+    "12": {
+      "index": 12,
+      "address": "0x6Df8309c91A6fc8c8C896f4C5283c27a34cfcF5F",
+      "ok": true,
+      "step": "sellall",
+      "sold": {
+        "ok": true,
+        "sold": [
+          {
+            "asset": "LTC",
+            "qty": 15.238683,
+            "order_id": "3817060934697902912"
+          },
+          {
+            "asset": "BTC",
+            "qty": 0.01063319,
+            "order_id": "14499840639658118085"
+          },
+          {
+            "asset": "ETH",
+            "qty": 0.321334,
+            "order_id": "5653527360415760633"
+          },
+          {
+            "asset": "SOL",
+            "qty": 8.264718,
+            "order_id": "12129753443685572081"
+          }
+        ]
+      },
+      "balances_after": {
+        "USDT": 3325.0890564963443,
+        "USDC": 5.05,
+        "XRP": 3.227253,
+        "LTC": 0.153927,
+        "SOL": 0.083482,
+        "ETH": 0.003246,
+        "BTC": 0.00010741,
+        "ARB": 0,
+        "AVAX": 0,
+        "BCH": 0,
+        "BNB": 0,
+        "BONK": 0,
+        "DOGE": 0,
+        "ETC": 0,
+        "HYPE": 0,
+        "POL": 0,
+        "SHIB": 0,
+        "TRX": 0,
+        "WLD": 0,
+        "XAUT": 0,
+        "ZEC": 0,
+        "tAVAX": 0,
+        "tBCH": 0,
+        "tBNB": 0,
+        "tBTC": 0,
+        "tDOGE": 0,
+        "tETC": 0,
+        "tETH": 0,
+        "tHYPE": 0,
+        "tLTC": 0,
+        "tPOL": 0,
+        "tSOL": 0,
+        "tTRX": 0,
+        "tXRP": 0,
+        "tZEC": 0
+      }
+    },
+    "13": {
+      "index": 13,
+      "address": "0x46Ff3dA55f292e5A4051b96518ccd8a66Cd255D5",
+      "ok": true,
+      "step": "sellall",
+      "sold": {
+        "ok": true,
+        "sold": [
+          {
+            "asset": "LTC",
+            "qty": 2.197686,
+            "order_id": "11235479184061030450"
+          },
+          {
+            "asset": "BTC",
+            "qty": 0.01063319,
+            "order_id": "8780001331319085828"
+          },
+          {
+            "asset": "ETH",
+            "qty": 0.321334,
+            "order_id": "17089616551545617115"
+          },
+          {
+            "asset": "SOL",
+            "qty": 8.264718,
+            "order_id": "16379985035114298096"
+          }
+        ]
+      },
+      "balances_after": {
+        "USDT": 3202.672247711184,
+        "USDC": 5.05,
+        "XRP": 3.227253,
+        "SOL": 0.083482,
+        "LTC": 0.022199,
+        "ETH": 0.003246,
+        "BTC": 0.00010741,
+        "ARB": 0,
+        "AVAX": 0,
+        "BCH": 0,
+        "BNB": 0,
+        "BONK": 0,
+        "DOGE": 0,
+        "ETC": 0,
+        "HYPE": 0,
+        "POL": 0,
+        "SHIB": 0,
+        "TRX": 0,
+        "WLD": 0,
+        "XAUT": 0,
+        "ZEC": 0,
+        "tAVAX": 0,
+        "tBCH": 0,
+        "tBNB": 0,
+        "tBTC": 0,
+        "tDOGE": 0,
+        "tETC": 0,
+        "tETH": 0,
+        "tHYPE": 0,
+        "tLTC": 0,
+        "tPOL": 0,
+        "tSOL": 0,
+        "tTRX": 0,
+        "tXRP": 0,
+        "tZEC": 0
+      }
+    },
+    "14": {
+      "index": 14,
+      "address": "0x4926a511B20ee9E65A694F19170196e4d9772f53",
+      "ok": true,
+      "step": "sellall",
+      "sold": {
+        "ok": true,
+        "sold": [
+          {
+            "asset": "LTC",
+            "qty": 15.284877,
+            "order_id": "3759072947278736363"
+          },
+          {
+            "asset": "BTC",
+            "qty": 0.01063319,
+            "order_id": "2223944515296470365"
+          },
+          {
+            "asset": "ETH",
+            "qty": 0.321334,
+            "order_id": "11556447014144913072"
+          },
+          {
+            "asset": "SOL",
+            "qty": 8.264718,
+            "order_id": "4038520628552913548"
+          }
+        ]
+      },
+      "balances_after": {
+        "USDT": 3327.0454099655767,
+        "USDC": 5.05,
+        "XRP": 3.227253,
+        "LTC": 0.154393,
+        "SOL": 0.083482,
+        "ETH": 0.003246,
+        "BTC": 0.00010741,
+        "ARB": 0,
+        "AVAX": 0,
+        "BCH": 0,
+        "BNB": 0,
+        "BONK": 0,
+        "DOGE": 0,
+        "ETC": 0,
+        "HYPE": 0,
+        "POL": 0,
+        "SHIB": 0,
+        "TRX": 0,
+        "WLD": 0,
+        "XAUT": 0,
+        "ZEC": 0,
+        "tAVAX": 0,
+        "tBCH": 0,
+        "tBNB": 0,
+        "tBTC": 0,
+        "tDOGE": 0,
+        "tETC": 0,
+        "tETH": 0,
+        "tHYPE": 0,
+        "tLTC": 0,
+        "tPOL": 0,
+        "tSOL": 0,
+        "tTRX": 0,
+        "tXRP": 0,
+        "tZEC": 0
+      }
+    },
+    "15": {
+      "index": 15,
+      "address": "0x1c6677637f8951d4C4Cec76325Ec5641b7d668DE",
+      "ok": true,
+      "step": "sellall",
+      "sold": {
+        "ok": true,
+        "sold": [
+          {
+            "asset": "LTC",
+            "qty": 15.335669,
+            "order_id": "16172224950124858435"
+          },
+          {
+            "asset": "BTC",
+            "qty": 0.01063319,
+            "order_id": "8451786445846545229"
+          },
+          {
+            "asset": "ETH",
+            "qty": 0.321334,
+            "order_id": "8665256846089252629"
+          },
+          {
+            "asset": "SOL",
+            "qty": 8.264718,
+            "order_id": "13156779866870847164"
+          }
+        ]
+      },
+      "balances_after": {
+        "USDT": 3330.823647374662,
+        "USDC": 5.05,
+        "XRP": 3.227253,
+        "LTC": 0.154906,
+        "SOL": 0.083482,
+        "ETH": 0.003246,
+        "BTC": 0.00010741,
+        "ARB": 0,
+        "AVAX": 0,
+        "BCH": 0,
+        "BNB": 0,
+        "BONK": 0,
+        "DOGE": 0,
+        "ETC": 0,
+        "HYPE": 0,
+        "POL": 0,
+        "SHIB": 0,
+        "TRX": 0,
+        "WLD": 0,
+        "XAUT": 0,
+        "ZEC": 0,
+        "tAVAX": 0,
+        "tBCH": 0,
+        "tBNB": 0,
+        "tBTC": 0,
+        "tDOGE": 0,
+        "tETC": 0,
+        "tETH": 0,
+        "tHYPE": 0,
+        "tLTC": 0,
+        "tPOL": 0,
+        "tSOL": 0,
+        "tTRX": 0,
+        "tXRP": 0,
+        "tZEC": 0
+      }
+    },
+    "16": {
+      "index": 16,
+      "address": "0xFF5692049b1B32d3fFaa95939CA6A26E796c0398",
+      "ok": true,
+      "step": "sellall",
+      "sold": {
+        "ok": true,
+        "sold": [
+          {
+            "asset": "LTC",
+            "qty": 15.240984999999998,
+            "order_id": "14890902379022443590"
+          },
+          {
+            "asset": "BTC",
+            "qty": 0.01063319,
+            "order_id": "14910651213722199620"
+          },
+          {
+            "asset": "ETH",
+            "qty": 0.321334,
+            "order_id": "3311728812835831418"
+          },
+          {
+            "asset": "SOL",
+            "qty": 8.264718,
+            "order_id": "9151593042852689801"
+          }
+        ]
+      },
+      "balances_after": {
+        "USDT": 3325.109902678741,
+        "USDC": 5.05,
+        "XRP": 3.227253,
+        "LTC": 0.15395,
+        "SOL": 0.083482,
+        "ETH": 0.003246,
+        "BTC": 0.00010741,
+        "ARB": 0,
+        "AVAX": 0,
+        "BCH": 0,
+        "BNB": 0,
+        "BONK": 0,
+        "DOGE": 0,
+        "ETC": 0,
+        "HYPE": 0,
+        "POL": 0,
+        "SHIB": 0,
+        "TRX": 0,
+        "WLD": 0,
+        "XAUT": 0,
+        "ZEC": 0,
+        "tAVAX": 0,
+        "tBCH": 0,
+        "tBNB": 0,
+        "tBTC": 0,
+        "tDOGE": 0,
+        "tETC": 0,
+        "tETH": 0,
+        "tHYPE": 0,
+        "tLTC": 0,
+        "tPOL": 0,
+        "tSOL": 0,
+        "tTRX": 0,
+        "tXRP": 0,
+        "tZEC": 0
+      }
+    },
+    "17": {
+      "index": 17,
+      "address": "0x800b518437169b014C94ab5FE0862DEEC1f844d2",
+      "ok": true,
+      "step": "sellall",
+      "sold": {
+        "ok": true,
+        "sold": [
+          {
+            "asset": "LTC",
+            "qty": 0.21928299999999998,
+            "order_id": "14650256749092516758"
+          },
+          {
+            "asset": "BTC",
+            "qty": 0.01063319,
+            "order_id": "14471670803159423771"
+          },
+          {
+            "asset": "ETH",
+            "qty": 0.321334,
+            "order_id": "4496414397408709727"
+          },
+          {
+            "asset": "SOL",
+            "qty": 8.264718,
+            "order_id": "5639075213955732770"
+          }
+        ]
+      },
+      "balances_after": {
+        "USDT": 3180.4878180941782,
+        "USDC": 5.05,
+        "XRP": 3.227253,
+        "SOL": 0.083482,
+        "ETH": 0.003246,
+        "LTC": 0.002215,
+        "BTC": 0.00010741,
+        "ARB": 0,
+        "AVAX": 0,
+        "BCH": 0,
+        "BNB": 0,
+        "BONK": 0,
+        "DOGE": 0,
+        "ETC": 0,
+        "HYPE": 0,
+        "POL": 0,
+        "SHIB": 0,
+        "TRX": 0,
+        "WLD": 0,
+        "XAUT": 0,
+        "ZEC": 0,
+        "tAVAX": 0,
+        "tBCH": 0,
+        "tBNB": 0,
+        "tBTC": 0,
+        "tDOGE": 0,
+        "tETC": 0,
+        "tETH": 0,
+        "tHYPE": 0,
+        "tLTC": 0,
+        "tPOL": 0,
+        "tSOL": 0,
+        "tTRX": 0,
+        "tXRP": 0,
+        "tZEC": 0
+      }
+    },
+    "18": {
+      "index": 18,
+      "address": "0x48EA49AAEf6D09A959FDB824c9b53DCf7adEa3Bf",
+      "ok": true,
+      "step": "sellall",
+      "sold": {
+        "ok": true,
+        "sold": [
+          {
+            "asset": "LTC",
+            "qty": 15.328519,
+            "order_id": "309640789767306048"
+          },
+          {
+            "asset": "BTC",
+            "qty": 0.01063319,
+            "order_id": "10000489956148629532"
+          },
+          {
+            "asset": "ETH",
+            "qty": 0.321334,
+            "order_id": "1672361790144383163"
+          },
+          {
+            "asset": "SOL",
+            "qty": 8.264718,
+            "order_id": "7252942022959701999"
+          }
+        ]
+      },
+      "balances_after": {
+        "USDT": 3328.3509786290947,
+        "USDC": 5.05,
+        "XRP": 3.227253,
+        "LTC": 0.154834,
+        "SOL": 0.083482,
+        "ETH": 0.003246,
+        "BTC": 0.00010741,
+        "ARB": 0,
+        "AVAX": 0,
+        "BCH": 0,
+        "BNB": 0,
+        "BONK": 0,
+        "DOGE": 0,
+        "ETC": 0,
+        "HYPE": 0,
+        "POL": 0,
+        "SHIB": 0,
+        "TRX": 0,
+        "WLD": 0,
+        "XAUT": 0,
+        "ZEC": 0,
+        "tAVAX": 0,
+        "tBCH": 0,
+        "tBNB": 0,
+        "tBTC": 0,
+        "tDOGE": 0,
+        "tETC": 0,
+        "tETH": 0,
+        "tHYPE": 0,
+        "tLTC": 0,
+        "tPOL": 0,
+        "tSOL": 0,
+        "tTRX": 0,
+        "tXRP": 0,
+        "tZEC": 0
+      }
+    },
+    "19": {
+      "index": 19,
+      "address": "0x48398B5202f1C84A5CFe1f8439004Eea32031E54",
+      "ok": true,
+      "step": "sellall",
+      "sold": {
+        "ok": true,
+        "sold": [
+          {
+            "asset": "LTC",
+            "qty": 15.328671,
+            "order_id": "3640126318289842213"
+          },
+          {
+            "asset": "BTC",
+            "qty": 0.01063319,
+            "order_id": "5944449651492391980"
+          },
+          {
+            "asset": "ETH",
+            "qty": 0.321334,
+            "order_id": "11242542657973622464"
+          },
+          {
+            "asset": "SOL",
+            "qty": 8.264718,
+            "order_id": "10410120224030181907"
+          }
+        ]
+      },
+      "balances_after": {
+        "USDT": 3334.558897594774,
+        "USDC": 5.05,
+        "XRP": 3.227253,
+        "LTC": 0.154836,
+        "SOL": 0.083482,
+        "ETH": 0.003246,
+        "BTC": 0.00010741,
+        "ARB": 0,
+        "AVAX": 0,
+        "BCH": 0,
+        "BNB": 0,
+        "BONK": 0,
+        "DOGE": 0,
+        "ETC": 0,
+        "HYPE": 0,
+        "POL": 0,
+        "SHIB": 0,
+        "TRX": 0,
+        "WLD": 0,
+        "XAUT": 0,
+        "ZEC": 0,
+        "tAVAX": 0,
+        "tBCH": 0,
+        "tBNB": 0,
+        "tBTC": 0,
+        "tDOGE": 0,
+        "tETC": 0,
+        "tETH": 0,
+        "tHYPE": 0,
+        "tLTC": 0,
+        "tPOL": 0,
+        "tSOL": 0,
+        "tTRX": 0,
+        "tXRP": 0,
+        "tZEC": 0
+      }
+    },
+    "20": {
+      "index": 20,
+      "address": "0x1fe0a331f2837319D0c9A4cabE1E73e6bad84906",
+      "ok": true,
+      "step": "sellall",
+      "sold": {
+        "ok": true,
+        "sold": [
+          {
+            "asset": "LTC",
+            "qty": 0.730745,
+            "order_id": "14909748340586357196"
+          }
+        ]
+      },
+      "balances_after": {
+        "USDT": 1025.7530059576577,
+        "USDC": 5.05,
+        "XRP": 3.227253,
+        "SOL": 0.083482,
+        "LTC": 0.007382,
+        "ETH": 0.003246,
+        "BTC": 0.00010741,
+        "ARB": 0,
+        "AVAX": 0,
+        "BCH": 0,
+        "BNB": 0,
+        "BONK": 0,
+        "DOGE": 0,
+        "ETC": 0,
+        "HYPE": 0,
+        "POL": 0,
+        "SHIB": 0,
+        "TRX": 0,
+        "WLD": 0,
+        "XAUT": 0,
+        "ZEC": 0,
+        "tAVAX": 0,
+        "tBCH": 0,
+        "tBNB": 0,
+        "tBTC": 0,
+        "tDOGE": 0,
+        "tETC": 0,
+        "tETH": 0,
+        "tHYPE": 0,
+        "tLTC": 0,
+        "tPOL": 0,
+        "tSOL": 0,
+        "tTRX": 0,
+        "tXRP": 0,
+        "tZEC": 0
+      }
+    }
+  }
+}
