@@ -30,7 +30,20 @@ jobs:
           POLYESTER_PASSPHRASE: ${{ secrets.POLYESTER_PASSPHRASE }}
           MODE: ${{ inputs.mode }}
           WALLETS: ${{ inputs.wallets }}
-        run: node trade.mjs
+        run: |
+          if [ "$MODE" = "grind" ] && echo "$WALLETS" | grep -q ','; then
+            i=0
+            for w in $(echo "$WALLETS" | tr ',' ' '); do
+              mkdir -p "run$w" && cp trade.mjs wallets-bundle.b64 "run$w/"
+              ( cd "run$w" && sleep $((i*35)) && WALLETS="$w" node trade.mjs > "../grind$w.log" 2>&1 ) &
+              i=$((i+1))
+            done
+            wait
+            for w in $(echo "$WALLETS" | tr ',' ' '); do echo "===== W$w ====="; tail -5 "grind$w.log"; done
+            python3 -c "import json,glob; rs=[]; [rs.extend(json.load(open(f)).get('results',[])) for f in sorted(glob.glob('run*/results.json'))]; json.dump({'mode':'grind','results':rs}, open('results.json','w'), indent=2)"
+          else
+            node trade.mjs
+          fi
       - name: Upload hasil
         uses: actions/upload-artifact@v4
         with:
