@@ -1,0 +1,17 @@
+{
+  "mode": "discord-start",
+  "ran_at": "2026-12-24T23:47:27.545Z",
+  "ok": 1,
+  "total": 1,
+  "results": {
+    "21": {
+      "index": 21,
+      "address": "0x66cc113B24C42163B24A687b0F5307DBc20051cF",
+      "ok": true,
+      "account_id": "acc_WKMXmZcR7Gs",
+      "challenge_code": "POLY-34YH73P9ME",
+      "expires_at": "2026-12-25T00:02:27.445874Z",
+      "status": "PENDING_USER_ACTION"
+    }
+  }
+}
