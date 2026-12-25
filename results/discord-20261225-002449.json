@@ -1,0 +1,355 @@
+{
+  "mode": "discord-finish",
+  "ran_at": "2026-12-25T00:24:49.126Z",
+  "ok": 10,
+  "total": 10,
+  "results": {
+    "21": {
+      "index": 21,
+      "address": "0x66cc113B24C42163B24A687b0F5307DBc20051cF",
+      "ok": true,
+      "account_id": "acc_WKMXmZcR7Gs",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_4feb28e65beb2a150f08180ce9ba394d",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "HYPE",
+            "amount_e18": null
+          },
+          {
+            "asset": "ETC",
+            "amount_e18": null
+          },
+          {
+            "asset": "TRX",
+            "amount_e18": null
+          },
+          {
+            "asset": "POL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "22": {
+      "index": 22,
+      "address": "0xc09C052BF41483804c91EaE9a26CEB0eDdbd525e",
+      "ok": true,
+      "account_id": "acc_EJBiPZR2PLE",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_4aee578652a2d4b6409f257132884827",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "HYPE",
+            "amount_e18": null
+          },
+          {
+            "asset": "ETC",
+            "amount_e18": null
+          },
+          {
+            "asset": "TRX",
+            "amount_e18": null
+          },
+          {
+            "asset": "POL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "23": {
+      "index": 23,
+      "address": "0xEf48FfA14310Ae581Fd2eEa2b491067576116C11",
+      "ok": true,
+      "account_id": "acc_cd7yiq9qpa4",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_b50c9f57254ec5112c281f6fc9763c61",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "HYPE",
+            "amount_e18": null
+          },
+          {
+            "asset": "ETC",
+            "amount_e18": null
+          },
+          {
+            "asset": "TRX",
+            "amount_e18": null
+          },
+          {
+            "asset": "POL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "24": {
+      "index": 24,
+      "address": "0x9b427A9b5C8e3c55eC9d90e288AFB7ce150F6AbF",
+      "ok": true,
+      "account_id": "acc_ddekZNKqVeU",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_3517f348ce78c17f83d05ae8a5b77550",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "HYPE",
+            "amount_e18": null
+          },
+          {
+            "asset": "ETC",
+            "amount_e18": null
+          },
+          {
+            "asset": "TRX",
+            "amount_e18": null
+          },
+          {
+            "asset": "POL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "25": {
+      "index": 25,
+      "address": "0x7115e6eDC8f0FbE8d822ddE578B3bFAC69D5c1B5",
+      "ok": true,
+      "account_id": "acc_QvFuCXKX75V",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_fcc83cfbdc271db2c08b60a3df461805",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "HYPE",
+            "amount_e18": null
+          },
+          {
+            "asset": "ETC",
+            "amount_e18": null
+          },
+          {
+            "asset": "TRX",
+            "amount_e18": null
+          },
+          {
+            "asset": "POL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "26": {
+      "index": 26,
+      "address": "0xF9A1b29E792CF9D9FcE9E48505A1D0045B7B150e",
+      "ok": true,
+      "account_id": "acc_Dg8geSX6wZm",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_10881a9e3b56b98c256c1ca79f151d0c",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "HYPE",
+            "amount_e18": null
+          },
+          {
+            "asset": "ETC",
+            "amount_e18": null
+          },
+          {
+            "asset": "TRX",
+            "amount_e18": null
+          },
+          {
+            "asset": "POL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "27": {
+      "index": 27,
+      "address": "0x298A4477917674b6e86ba92d2332Ccf7D99748e5",
+      "ok": true,
+      "account_id": "acc_QkJaZkMFoc8",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_1f5155ba1dc7fe7daceb388dcc7034b1",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "HYPE",
+            "amount_e18": null
+          },
+          {
+            "asset": "ETC",
+            "amount_e18": null
+          },
+          {
+            "asset": "TRX",
+            "amount_e18": null
+          },
+          {
+            "asset": "POL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "28": {
+      "index": 28,
+      "address": "0xd3E3E2Fb0A0d9FFE9e1fb57997a43BA4E7c5A3FA",
+      "ok": true,
+      "account_id": "acc_jjimtgtN7E1",
+      "verified": true,
+      "claim": {
+        "already": true,
+        "rewards": [
+          {
+            "asset": "HYPE",
+            "amount_e18": null
+          },
+          {
+            "asset": "ETC",
+            "amount_e18": null
+          },
+          {
+            "asset": "TRX",
+            "amount_e18": null
+          },
+          {
+            "asset": "POL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "29": {
+      "index": 29,
+      "address": "0xcDaF73798d4a4f16E3Ba4DEdD5b2624f245FFFAE",
+      "ok": true,
+      "account_id": "acc_NqK3w7VzVTB",
+      "verified": true,
+      "claim": {
+        "already": true,
+        "rewards": [
+          {
+            "asset": "HYPE",
+            "amount_e18": null
+          },
+          {
+            "asset": "ETC",
+            "amount_e18": null
+          },
+          {
+            "asset": "TRX",
+            "amount_e18": null
+          },
+          {
+            "asset": "POL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "30": {
+      "index": 30,
+      "address": "0xAdf559811C4384519030d3c792fB92f887a55530",
+      "ok": true,
+      "account_id": "acc_fvKETx4i2uL",
+      "verified": true,
+      "claim": {
+        "already": true,
+        "rewards": [
+          {
+            "asset": "HYPE",
+            "amount_e18": null
+          },
+          {
+            "asset": "ETC",
+            "amount_e18": null
+          },
+          {
+            "asset": "TRX",
+            "amount_e18": null
+          },
+          {
+            "asset": "POL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    }
+  }
+}
