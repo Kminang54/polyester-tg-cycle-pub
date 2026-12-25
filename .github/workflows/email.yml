@@ -1,0 +1,38 @@
+name: Polyester — email grind
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'email-grind | grind | claim | test | sellall'
+        required: false
+        default: 'email-grind'
+      rounds:
+        description: 'Round per putaran'
+        required: false
+        default: '350'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: polyester-email-grind
+  cancel-in-progress: false
+
+jobs:
+  email-grind:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Jalankan grind akun email
+        env:
+          WALLET_PASSPHRASE: ${{ secrets.WALLET_PASSPHRASE }}
+          POLYESTER_PASSPHRASE: ${{ secrets.POLYESTER_PASSPHRASE }}
+          MODE: ${{ inputs.mode }}
+          ROUNDS: ${{ inputs.rounds }}
+          LOOP_MINUTES: '345'
+        run: node email_grind.mjs
