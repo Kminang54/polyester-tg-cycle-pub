@@ -1,0 +1,98 @@
+{
+  "mode": "discord-start",
+  "ran_at": "2026-12-25T00:11:19.065Z",
+  "ok": 10,
+  "total": 10,
+  "results": {
+    "21": {
+      "index": 21,
+      "address": "0x66cc113B24C42163B24A687b0F5307DBc20051cF",
+      "ok": true,
+      "account_id": "acc_WKMXmZcR7Gs",
+      "challenge_code": "POLY-KV9446Z1W6",
+      "expires_at": "2026-12-25T00:20:55.524713Z",
+      "status": "PENDING_USER_ACTION"
+    },
+    "22": {
+      "index": 22,
+      "address": "0xc09C052BF41483804c91EaE9a26CEB0eDdbd525e",
+      "ok": true,
+      "account_id": "acc_EJBiPZR2PLE",
+      "challenge_code": "POLY-E72S2PZL7D",
+      "expires_at": "2026-12-25T00:21:31.432108Z",
+      "status": "PENDING_USER_ACTION"
+    },
+    "23": {
+      "index": 23,
+      "address": "0xEf48FfA14310Ae581Fd2eEa2b491067576116C11",
+      "ok": true,
+      "account_id": "acc_cd7yiq9qpa4",
+      "challenge_code": "POLY-9M92V7H4J2",
+      "expires_at": "2026-12-25T00:22:07.339391Z",
+      "status": "PENDING_USER_ACTION"
+    },
+    "24": {
+      "index": 24,
+      "address": "0x9b427A9b5C8e3c55eC9d90e288AFB7ce150F6AbF",
+      "ok": true,
+      "account_id": "acc_ddekZNKqVeU",
+      "challenge_code": "POLY-QEYBVPPNAZ",
+      "expires_at": "2026-12-25T00:22:43.381904Z",
+      "status": "PENDING_USER_ACTION"
+    },
+    "25": {
+      "index": 25,
+      "address": "0x7115e6eDC8f0FbE8d822ddE578B3bFAC69D5c1B5",
+      "ok": true,
+      "account_id": "acc_QvFuCXKX75V",
+      "challenge_code": "POLY-G3EDQDC5AT",
+      "expires_at": "2026-12-25T00:23:19.280962Z",
+      "status": "PENDING_USER_ACTION"
+    },
+    "26": {
+      "index": 26,
+      "address": "0xF9A1b29E792CF9D9FcE9E48505A1D0045B7B150e",
+      "ok": true,
+      "account_id": "acc_Dg8geSX6wZm",
+      "challenge_code": "POLY-119KH89UL5",
+      "expires_at": "2026-12-25T00:23:55.249572Z",
+      "status": "PENDING_USER_ACTION"
+    },
+    "27": {
+      "index": 27,
+      "address": "0x298A4477917674b6e86ba92d2332Ccf7D99748e5",
+      "ok": true,
+      "account_id": "acc_QkJaZkMFoc8",
+      "challenge_code": "POLY-Q5JUGMMA4L",
+      "expires_at": "2026-12-25T00:24:31.255653Z",
+      "status": "PENDING_USER_ACTION"
+    },
+    "28": {
+      "index": 28,
+      "address": "0xd3E3E2Fb0A0d9FFE9e1fb57997a43BA4E7c5A3FA",
+      "ok": true,
+      "account_id": "acc_jjimtgtN7E1",
+      "challenge_code": "POLY-SLHQ1HNJPN",
+      "expires_at": "2026-12-25T00:25:07.124280Z",
+      "status": "PENDING_USER_ACTION"
+    },
+    "29": {
+      "index": 29,
+      "address": "0xcDaF73798d4a4f16E3Ba4DEdD5b2624f245FFFAE",
+      "ok": true,
+      "account_id": "acc_NqK3w7VzVTB",
+      "challenge_code": "POLY-4L5GV966MV",
+      "expires_at": "2026-12-25T00:25:43.028807Z",
+      "status": "PENDING_USER_ACTION"
+    },
+    "30": {
+      "index": 30,
+      "address": "0xAdf559811C4384519030d3c792fB92f887a55530",
+      "ok": true,
+      "account_id": "acc_fvKETx4i2uL",
+      "challenge_code": "POLY-ESMCCWERUT",
+      "expires_at": "2026-12-25T00:26:18.943286Z",
+      "status": "PENDING_USER_ACTION"
+    }
+  }
+}
