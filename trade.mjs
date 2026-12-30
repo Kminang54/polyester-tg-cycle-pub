@@ -367,6 +367,27 @@ async function doUsername(index, session) {
     const nameRejected = /taken|reserved|already|exist|unique|invalid|too short|too long/.test(errText);
     if (!nameRejected) break;
   }
+  if (!before && attempts.some((a) => a.status === 403 && /FEATURE_LOCKED|not unlocked/i.test(a.error || ''))) {
+    const gen = curlJson('POST', '/v1/auth/profile/username-options:generate', { token, body: {} });
+    console.log(`W${index} generate username options -> HTTP ${gen.status}${gen.status === 200 ? ' ' + JSON.stringify(gen.json?.usernames || []) : ' ' + gen.text}`);
+    if (gen.status === 200 && gen.json?.offerToken) {
+      const claim = curlJson('POST', '/v1/auth/profile/username:claim-generated', { token, body: { offerToken: gen.json.offerToken, optionIndex: 0 } });
+      const generated = claim.json?.username || (gen.json.usernames || [])[0] || null;
+      console.log(`W${index} claim generated ${generated} -> HTTP ${claim.status}${claim.status === 200 ? '' : ' ' + claim.text}`);
+      attempts.push({ name: 'generated:' + generated, status: claim.status, error: claim.status === 200 ? null : claim.text });
+      if (claim.status === 200) {
+        const prof1 = curlJson('GET', '/v1/auth/profile', { token });
+        const patch2 = curlJson('PATCH', '/v1/auth/profile', { token, body: { username: target } });
+        console.log(`W${index} PATCH sesudah generated username=${target} -> HTTP ${patch2.status}${patch2.status === 200 ? '' : ' ' + patch2.text}`);
+        attempts.push({ name: target + ' (sesudah generated)', status: patch2.status, error: patch2.status === 200 ? null : patch2.text });
+        const me2 = curlJson('GET', '/v1/auth/me', { token });
+        const after2 = (me2.status === 200 && me2.json?.username) || generated;
+        return { index, address, accountId, target, username_before: before, username_after: after2, generated_username: generated, username_unlocked: prof1.json?.usernameUnlocked ?? null, next_username_change_at: prof1.json?.nextUsernameChangeAt ?? null, attempts, ok: !!after2 && after2.toLowerCase() === target.toLowerCase(), step: 'generated_then_patch', error: patch2.status === 200 ? undefined : `PATCH sesudah generated HTTP ${patch2.status}: ${patch2.text}` };
+      }
+    } else {
+      attempts.push({ name: 'generate-options', status: gen.status, error: gen.text });
+    }
+  }
   return { index, address, accountId, target, username_before: before, username_after: before, username_unlocked: unlocked, next_username_change_at: nextChangeAt, profile_status: prof0.status, attempts, ok: false, step: 'patch', error: attempts.map((a) => `${a.name}: HTTP ${a.status} ${a.error || ''}`).join(' | ') };
 }
 function parseWallets(spec, all) {
