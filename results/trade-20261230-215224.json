@@ -1,0 +1,39 @@
+{
+  "mode": "username",
+  "ran_at": "2026-12-30T21:52:23.239Z",
+  "ok": 0,
+  "total": 1,
+  "results": {
+    "1": {
+      "index": 1,
+      "address": "0xd62E4085CA6785a5B2c5C82EDbdfaB99eeF90906",
+      "accountId": "acc_SVBtevdXJBT",
+      "target": "singkatcerita",
+      "username_before": null,
+      "username_after": "BrookOcean",
+      "generated_username": "BrookOcean",
+      "username_unlocked": null,
+      "next_username_change_at": null,
+      "attempts": [
+        {
+          "name": "singkatcerita",
+          "status": 403,
+          "error": "{\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\",\"status\":403,\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\"}"
+        },
+        {
+          "name": "generated:BrookOcean",
+          "status": 200,
+          "error": null
+        },
+        {
+          "name": "singkatcerita (sesudah generated)",
+          "status": 403,
+          "error": "{\"status\":403,\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\",\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\"}"
+        }
+      ],
+      "ok": false,
+      "step": "generated_then_patch",
+      "error": "PATCH sesudah generated HTTP 403: {\"status\":403,\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\",\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\"}"
+    }
+  }
+}
