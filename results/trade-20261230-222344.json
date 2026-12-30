@@ -1,0 +1,349 @@
+{
+  "mode": "username",
+  "ran_at": "2026-12-30T22:23:43.441Z",
+  "ok": 0,
+  "total": 11,
+  "results": {
+    "12": {
+      "index": 12,
+      "address": "0x6Df8309c91A6fc8c8C896f4C5283c27a34cfcF5F",
+      "accountId": "acc_ZBMB3v2KeGi",
+      "target": "santihipi",
+      "username_before": null,
+      "username_after": "PatternFrame",
+      "generated_username": "PatternFrame",
+      "username_unlocked": null,
+      "next_username_change_at": null,
+      "attempts": [
+        {
+          "name": "santihipi",
+          "status": 403,
+          "error": "{\"title\":\"Username Feature Locked\",\"status\":403,\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\",\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\"}"
+        },
+        {
+          "name": "generated:PatternFrame",
+          "status": 200,
+          "error": null
+        },
+        {
+          "name": "santihipi (sesudah generated)",
+          "status": 403,
+          "error": "{\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\",\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\",\"status\":403}"
+        }
+      ],
+      "ok": false,
+      "step": "generated_then_patch",
+      "error": "PATCH sesudah generated HTTP 403: {\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\",\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\",\"status\":403}"
+    },
+    "13": {
+      "index": 13,
+      "address": "0x46Ff3dA55f292e5A4051b96518ccd8a66Cd255D5",
+      "accountId": "acc_43XBC49wEAQ",
+      "target": "fronfron705",
+      "username_before": null,
+      "username_after": "SteadyMacaroon",
+      "generated_username": "SteadyMacaroon",
+      "username_unlocked": null,
+      "next_username_change_at": null,
+      "attempts": [
+        {
+          "name": "fronfron705",
+          "status": 403,
+          "error": "{\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\",\"status\":403,\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\"}"
+        },
+        {
+          "name": "generated:SteadyMacaroon",
+          "status": 200,
+          "error": null
+        },
+        {
+          "name": "fronfron705 (sesudah generated)",
+          "status": 403,
+          "error": "{\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\",\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\",\"status\":403}"
+        }
+      ],
+      "ok": false,
+      "step": "generated_then_patch",
+      "error": "PATCH sesudah generated HTTP 403: {\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\",\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\",\"status\":403}"
+    },
+    "14": {
+      "index": 14,
+      "address": "0x4926a511B20ee9E65A694F19170196e4d9772f53",
+      "accountId": "acc_TsHWSkvuJoB",
+      "target": "alifahsultan13",
+      "username_before": null,
+      "username_after": "CourageousReferee",
+      "generated_username": "CourageousReferee",
+      "username_unlocked": null,
+      "next_username_change_at": null,
+      "attempts": [
+        {
+          "name": "alifahsultan13",
+          "status": 403,
+          "error": "{\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\",\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\",\"status\":403,\"detail\":\"username feature not unlocked for this account\"}"
+        },
+        {
+          "name": "generated:CourageousReferee",
+          "status": 200,
+          "error": null
+        },
+        {
+          "name": "alifahsultan13 (sesudah generated)",
+          "status": 403,
+          "error": "{\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\",\"status\":403,\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\"}"
+        }
+      ],
+      "ok": false,
+      "step": "generated_then_patch",
+      "error": "PATCH sesudah generated HTTP 403: {\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\",\"status\":403,\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\"}"
+    },
+    "15": {
+      "index": 15,
+      "address": "0x1c6677637f8951d4C4Cec76325Ec5641b7d668DE",
+      "accountId": "acc_Rg1Lc5cNsFu",
+      "target": "rentotbb29",
+      "username_before": null,
+      "username_after": "HarmoniousCause",
+      "generated_username": "HarmoniousCause",
+      "username_unlocked": null,
+      "next_username_change_at": null,
+      "attempts": [
+        {
+          "name": "rentotbb29",
+          "status": 403,
+          "error": "{\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\",\"status\":403,\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\"}"
+        },
+        {
+          "name": "generated:HarmoniousCause",
+          "status": 200,
+          "error": null
+        },
+        {
+          "name": "rentotbb29 (sesudah generated)",
+          "status": 403,
+          "error": "{\"title\":\"Username Feature Locked\",\"status\":403,\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\",\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\"}"
+        }
+      ],
+      "ok": false,
+      "step": "generated_then_patch",
+      "error": "PATCH sesudah generated HTTP 403: {\"title\":\"Username Feature Locked\",\"status\":403,\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\",\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\"}"
+    },
+    "16": {
+      "index": 16,
+      "address": "0xFF5692049b1B32d3fFaa95939CA6A26E796c0398",
+      "accountId": "acc_AecbzXTgVEk",
+      "target": "jualg7611",
+      "username_before": null,
+      "username_after": "WoodedCupboard",
+      "generated_username": "WoodedCupboard",
+      "username_unlocked": null,
+      "next_username_change_at": null,
+      "attempts": [
+        {
+          "name": "jualg7611",
+          "status": 403,
+          "error": "{\"status\":403,\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\",\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\"}"
+        },
+        {
+          "name": "generated:WoodedCupboard",
+          "status": 200,
+          "error": null
+        },
+        {
+          "name": "jualg7611 (sesudah generated)",
+          "status": 403,
+          "error": "{\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\",\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\",\"status\":403,\"detail\":\"username feature not unlocked for this account\"}"
+        }
+      ],
+      "ok": false,
+      "step": "generated_then_patch",
+      "error": "PATCH sesudah generated HTTP 403: {\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\",\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\",\"status\":403,\"detail\":\"username feature not unlocked for this account\"}"
+    },
+    "17": {
+      "index": 17,
+      "address": "0x800b518437169b014C94ab5FE0862DEEC1f844d2",
+      "accountId": "acc_RvNmgq7JNzk",
+      "target": "aambegeb",
+      "username_before": null,
+      "username_after": "SilkLayer",
+      "generated_username": "SilkLayer",
+      "username_unlocked": null,
+      "next_username_change_at": null,
+      "attempts": [
+        {
+          "name": "aambegeb",
+          "status": 403,
+          "error": "{\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\",\"status\":403,\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\"}"
+        },
+        {
+          "name": "generated:SilkLayer",
+          "status": 200,
+          "error": null
+        },
+        {
+          "name": "aambegeb (sesudah generated)",
+          "status": 403,
+          "error": "{\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\",\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\",\"status\":403,\"detail\":\"username feature not unlocked for this account\"}"
+        }
+      ],
+      "ok": false,
+      "step": "generated_then_patch",
+      "error": "PATCH sesudah generated HTTP 403: {\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\",\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\",\"status\":403,\"detail\":\"username feature not unlocked for this account\"}"
+    },
+    "18": {
+      "index": 18,
+      "address": "0x48EA49AAEf6D09A959FDB824c9b53DCf7adEa3Bf",
+      "accountId": "acc_Gp8TrNDmiwS",
+      "target": "earningmen10",
+      "username_before": null,
+      "username_after": "RoanSeptember",
+      "generated_username": "RoanSeptember",
+      "username_unlocked": null,
+      "next_username_change_at": null,
+      "attempts": [
+        {
+          "name": "earningmen10",
+          "status": 403,
+          "error": "{\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\",\"status\":403,\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\"}"
+        },
+        {
+          "name": "generated:RoanSeptember",
+          "status": 200,
+          "error": null
+        },
+        {
+          "name": "earningmen10 (sesudah generated)",
+          "status": 403,
+          "error": "{\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\",\"status\":403,\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\"}"
+        }
+      ],
+      "ok": false,
+      "step": "generated_then_patch",
+      "error": "PATCH sesudah generated HTTP 403: {\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\",\"status\":403,\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\"}"
+    },
+    "19": {
+      "index": 19,
+      "address": "0x48398B5202f1C84A5CFe1f8439004Eea32031E54",
+      "accountId": "acc_43RfbKm9pjr",
+      "target": "yoyomamen48",
+      "username_before": null,
+      "username_after": "SleepyShape",
+      "generated_username": "SleepyShape",
+      "username_unlocked": null,
+      "next_username_change_at": null,
+      "attempts": [
+        {
+          "name": "yoyomamen48",
+          "status": 403,
+          "error": "{\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\",\"status\":403,\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\"}"
+        },
+        {
+          "name": "generated:SleepyShape",
+          "status": 200,
+          "error": null
+        },
+        {
+          "name": "yoyomamen48 (sesudah generated)",
+          "status": 403,
+          "error": "{\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\",\"status\":403,\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\"}"
+        }
+      ],
+      "ok": false,
+      "step": "generated_then_patch",
+      "error": "PATCH sesudah generated HTTP 403: {\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\",\"status\":403,\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\"}"
+    },
+    "20": {
+      "index": 20,
+      "address": "0x1fe0a331f2837319D0c9A4cabE1E73e6bad84906",
+      "accountId": "acc_MQfFP9Bzep3",
+      "target": "uyahu80",
+      "username_before": null,
+      "username_after": "CanaryBolt",
+      "generated_username": "CanaryBolt",
+      "username_unlocked": null,
+      "next_username_change_at": null,
+      "attempts": [
+        {
+          "name": "uyahu80",
+          "status": 403,
+          "error": "{\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\",\"status\":403,\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\"}"
+        },
+        {
+          "name": "generated:CanaryBolt",
+          "status": 200,
+          "error": null
+        },
+        {
+          "name": "uyahu80 (sesudah generated)",
+          "status": 403,
+          "error": "{\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\",\"status\":403,\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\"}"
+        }
+      ],
+      "ok": false,
+      "step": "generated_then_patch",
+      "error": "PATCH sesudah generated HTTP 403: {\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\",\"status\":403,\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\"}"
+    },
+    "21": {
+      "index": 21,
+      "address": "0x66cc113B24C42163B24A687b0F5307DBc20051cF",
+      "accountId": "acc_WKMXmZcR7Gs",
+      "target": "uyahhuyahh",
+      "username_before": null,
+      "username_after": "AmethystSaffron",
+      "generated_username": "AmethystSaffron",
+      "username_unlocked": null,
+      "next_username_change_at": null,
+      "attempts": [
+        {
+          "name": "uyahhuyahh",
+          "status": 403,
+          "error": "{\"title\":\"Username Feature Locked\",\"status\":403,\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\",\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\"}"
+        },
+        {
+          "name": "generated:AmethystSaffron",
+          "status": 200,
+          "error": null
+        },
+        {
+          "name": "uyahhuyahh (sesudah generated)",
+          "status": 403,
+          "error": "{\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\",\"status\":403,\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\"}"
+        }
+      ],
+      "ok": false,
+      "step": "generated_then_patch",
+      "error": "PATCH sesudah generated HTTP 403: {\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\",\"status\":403,\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\"}"
+    },
+    "22": {
+      "index": 22,
+      "address": "0xc09C052BF41483804c91EaE9a26CEB0eDdbd525e",
+      "accountId": "acc_EJBiPZR2PLE",
+      "target": "yuyay842",
+      "username_before": null,
+      "username_after": "CrystalRelative",
+      "generated_username": "CrystalRelative",
+      "username_unlocked": null,
+      "next_username_change_at": null,
+      "attempts": [
+        {
+          "name": "yuyay842",
+          "status": 403,
+          "error": "{\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\",\"status\":403,\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\"}"
+        },
+        {
+          "name": "generated:CrystalRelative",
+          "status": 200,
+          "error": null
+        },
+        {
+          "name": "yuyay842 (sesudah generated)",
+          "status": 403,
+          "error": "{\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\",\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\",\"status\":403}"
+        }
+      ],
+      "ok": false,
+      "step": "generated_then_patch",
+      "error": "PATCH sesudah generated HTTP 403: {\"detail\":\"username feature not unlocked for this account\",\"code\":\"AUTH_USERNAME_FEATURE_LOCKED\",\"type\":\"https://polyester.dev/problems/auth-username-feature-locked\",\"title\":\"Username Feature Locked\",\"status\":403}"
+    }
+  }
+}
