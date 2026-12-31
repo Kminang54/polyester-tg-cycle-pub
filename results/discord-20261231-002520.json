@@ -1,0 +1,938 @@
+{
+  "mode": "discord-finish",
+  "ran_at": "2026-12-31T00:25:19.091Z",
+  "ok": 30,
+  "total": 30,
+  "results": {
+    "1": {
+      "index": 1,
+      "address": "0xd62E4085CA6785a5B2c5C82EDbdfaB99eeF90906",
+      "ok": true,
+      "account_id": "acc_SVBtevdXJBT",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_49d63d7d48eba9caf8b9e765e22ef7b0",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "BTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "SOL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "2": {
+      "index": 2,
+      "address": "0x0a5D5cc5D62415deF8393ca07c8aab3DeBE3bb07",
+      "ok": true,
+      "account_id": "acc_DyFnq6MJGuR",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_d81c2b3363a1860614d8664f18e5a635",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "BTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "SOL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "3": {
+      "index": 3,
+      "address": "0x2286380fD2C480c6d04b2401877b0fFF14f31E93",
+      "ok": true,
+      "account_id": "acc_FM1JyhMUncv",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_a6414be3080bbce35174cf6ca29ea38b",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "BTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "SOL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "4": {
+      "index": 4,
+      "address": "0x3b3Fa29CBcC9C70EB5A513d90CCD902FF47Ad754",
+      "ok": true,
+      "account_id": "acc_Sv5FL5gT41x",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_27d9ccbaef830cd7891fdf77ac6eb01e",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "BTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "SOL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "5": {
+      "index": 5,
+      "address": "0xe04fA3033b71867dFCc4B1B26bDbD657A5F89Bc0",
+      "ok": true,
+      "account_id": "acc_LNT71HND5BG",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_25867474269a2e20b6ea85572b0bf396",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "BTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "SOL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "6": {
+      "index": 6,
+      "address": "0xA5600c61b51713D7D24f88fCD16ea47fac670e4E",
+      "ok": true,
+      "account_id": "acc_JjMc835SsEa",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_28a76dad5956cf22e3b7dc70ca87dc7e",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "BTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "SOL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "7": {
+      "index": 7,
+      "address": "0x69525c83E3D4C0b5492570120175dd0dfA670B2f",
+      "ok": true,
+      "account_id": "acc_cC9kKUy1CKF",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_e5866f139171b5129b75306158bf831e",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "BTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "SOL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "8": {
+      "index": 8,
+      "address": "0xdaf4b464755D2ebdFefCB1fF8F8163F11Aad7f68",
+      "ok": true,
+      "account_id": "acc_EPk9cMQj7SN",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_7cd338669a07af91ab79623e032a49e0",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "BTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "SOL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "9": {
+      "index": 9,
+      "address": "0x1eEb4e5ed193a3BF9B24CbFc24063e4193b82530",
+      "ok": true,
+      "account_id": "acc_27J9tY1zSex",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_2912ac577aa6b3f24c719388311b1ca0",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "BTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "SOL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "10": {
+      "index": 10,
+      "address": "0xc13D27AE5d63cF3357DB47141f1dc8C1e99dEdB9",
+      "ok": true,
+      "account_id": "acc_CY8wdGwH5xJ",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_32f79c93fd2abc7225180ed26b397afb",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "BTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "SOL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "11": {
+      "index": 11,
+      "address": "0x2CD7aA528966645e9452FFefd01cEA9Cf1DE74B8",
+      "ok": true,
+      "account_id": "acc_AxhfgMtEfyX",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_1d5835d42121616f48e587d71e2ca136",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "BTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "SOL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "12": {
+      "index": 12,
+      "address": "0x6Df8309c91A6fc8c8C896f4C5283c27a34cfcF5F",
+      "ok": true,
+      "account_id": "acc_ZBMB3v2KeGi",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_b069329bd2007d6944419a9cad8327a3",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "BTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "SOL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "13": {
+      "index": 13,
+      "address": "0x46Ff3dA55f292e5A4051b96518ccd8a66Cd255D5",
+      "ok": true,
+      "account_id": "acc_43XBC49wEAQ",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_16e25ab21d4d3aba6d512ac5c1f694ea",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "BTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "SOL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "14": {
+      "index": 14,
+      "address": "0x4926a511B20ee9E65A694F19170196e4d9772f53",
+      "ok": true,
+      "account_id": "acc_TsHWSkvuJoB",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_2af3c95e78eeed98d35babb8ce9cef19",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "BTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "SOL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "15": {
+      "index": 15,
+      "address": "0x1c6677637f8951d4C4Cec76325Ec5641b7d668DE",
+      "ok": true,
+      "account_id": "acc_Rg1Lc5cNsFu",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_c75621d44f4f13020ea792fbfb75e550",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "BTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "SOL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "16": {
+      "index": 16,
+      "address": "0xFF5692049b1B32d3fFaa95939CA6A26E796c0398",
+      "ok": true,
+      "account_id": "acc_AecbzXTgVEk",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_365ebd50d9e4a7eaa300abaecaf849dd",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "BTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "SOL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "17": {
+      "index": 17,
+      "address": "0x800b518437169b014C94ab5FE0862DEEC1f844d2",
+      "ok": true,
+      "account_id": "acc_RvNmgq7JNzk",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_dfc5e61979b9d1ee87f4c237d5e5e6b7",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "BTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "SOL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "18": {
+      "index": 18,
+      "address": "0x48EA49AAEf6D09A959FDB824c9b53DCf7adEa3Bf",
+      "ok": true,
+      "account_id": "acc_Gp8TrNDmiwS",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_a233a038c0c7ca82305ccd792391d35a",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "BTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "SOL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "19": {
+      "index": 19,
+      "address": "0x48398B5202f1C84A5CFe1f8439004Eea32031E54",
+      "ok": true,
+      "account_id": "acc_43RfbKm9pjr",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_df620cb50b572bb08a0509e24be872b7",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "BTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "SOL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "20": {
+      "index": 20,
+      "address": "0x1fe0a331f2837319D0c9A4cabE1E73e6bad84906",
+      "ok": true,
+      "account_id": "acc_MQfFP9Bzep3",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_6b86d170d7471e40b6f92bdf349f346d",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "BTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "SOL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "21": {
+      "index": 21,
+      "address": "0x66cc113B24C42163B24A687b0F5307DBc20051cF",
+      "ok": true,
+      "account_id": "acc_WKMXmZcR7Gs",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_c5d0c8b3e5756b368ef9d9d0d37d2b88",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "BTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "SOL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "22": {
+      "index": 22,
+      "address": "0xc09C052BF41483804c91EaE9a26CEB0eDdbd525e",
+      "ok": true,
+      "account_id": "acc_EJBiPZR2PLE",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_1c0f77af7f9ed828d1fd9ceeb7740448",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "BTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "SOL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "23": {
+      "index": 23,
+      "address": "0xEf48FfA14310Ae581Fd2eEa2b491067576116C11",
+      "ok": true,
+      "account_id": "acc_cd7yiq9qpa4",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_0f634bf82fc955d8a31f401228277cfe",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "BTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "SOL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "24": {
+      "index": 24,
+      "address": "0x9b427A9b5C8e3c55eC9d90e288AFB7ce150F6AbF",
+      "ok": true,
+      "account_id": "acc_ddekZNKqVeU",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_2592b7a0e28806c24b3b447240c4df3e",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "BTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "SOL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "25": {
+      "index": 25,
+      "address": "0x7115e6eDC8f0FbE8d822ddE578B3bFAC69D5c1B5",
+      "ok": true,
+      "account_id": "acc_QvFuCXKX75V",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_c6f70e7526618502e7a143e7c58ffde8",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "BTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "SOL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "26": {
+      "index": 26,
+      "address": "0xF9A1b29E792CF9D9FcE9E48505A1D0045B7B150e",
+      "ok": true,
+      "account_id": "acc_Dg8geSX6wZm",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_d5203f74916fc709def8cc112e2af2ce",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "BTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "SOL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "27": {
+      "index": 27,
+      "address": "0x298A4477917674b6e86ba92d2332Ccf7D99748e5",
+      "ok": true,
+      "account_id": "acc_QkJaZkMFoc8",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_196bb906de85ec30fdd3a064bcff990a",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "BTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "SOL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "28": {
+      "index": 28,
+      "address": "0xd3E3E2Fb0A0d9FFE9e1fb57997a43BA4E7c5A3FA",
+      "ok": true,
+      "account_id": "acc_jjimtgtN7E1",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_91d257989a07a857ed8fdf791099bea9",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "BTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "SOL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "29": {
+      "index": 29,
+      "address": "0xcDaF73798d4a4f16E3Ba4DEdD5b2624f245FFFAE",
+      "ok": true,
+      "account_id": "acc_NqK3w7VzVTB",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_bdf7fad8266fdeaf81d9761c2e4b395b",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "BTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "SOL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    },
+    "30": {
+      "index": 30,
+      "address": "0xAdf559811C4384519030d3c792fB92f887a55530",
+      "ok": true,
+      "account_id": "acc_fvKETx4i2uL",
+      "verified": true,
+      "claim": {
+        "claim_id": "dcl_7f19f054511ebdfe358838e132046830",
+        "state": "CLAIMED",
+        "rewards": [
+          {
+            "asset": "USDC",
+            "amount_e18": null
+          },
+          {
+            "asset": "BTC",
+            "amount_e18": null
+          },
+          {
+            "asset": "SOL",
+            "amount_e18": null
+          },
+          {
+            "asset": "USDT",
+            "amount_e18": null
+          }
+        ]
+      },
+      "unlinked": false,
+      "unlink_note": "Discord tidak bisa di-unlink (permanen)"
+    }
+  }
+}
